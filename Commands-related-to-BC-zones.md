@@ -1,0 +1,19 @@
+Several commands allow to access specific BC zones while bypassing day/status restrictions and other restrictions:
+
+* **/asylum** (minutes) to enter asylum. If you are a patient, you need to specify a number of minutes for your short-term or ong-term stay in the asylum. 
+
+* **/chess (difficulty)** to start the chess game. You must specify difficulty (/chess 1 = easy, /chess 2 = normal, /chess 3 = hard).
+
+* **/college** to enter college
+
+* **/game** (minigamehere) to launch a minigame 
+
+  Available minigames: carrot, cleaning, dojo, drinks, hurdle, kidnap, puppy, rhythm, training, whippony.
+
+  Training is the trainer version of the hurdle game. 
+
+  You need to click on the maid in the Maid Quarters for the cleaning, drinks and rhythm games.
+
+* **/keydeposit **(hours) to keep your keys safe in the vault
+
+* **/timercell** (minutes) to stay randomly tied in the isolation cell. More than 60 minutes is possible.
