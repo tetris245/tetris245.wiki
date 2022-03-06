@@ -1,4 +1,4 @@
-**/diaper**corresponds to the BC-Diaper-Wetter script created by Firefly - see https://github.com/mrbakucamp/BC-Diaper-Wetter - Thanks for the permission :) - This script allows to play an ABDL game when you wear one or two layers of diapers (only bulky and poofy versions).
+**/diaper** corresponds to the BC-Diaper-Wetter script created by Firefly - see https://github.com/mrbakucamp/BC-Diaper-Wetter - Thanks for the permission :) - This script allows to play an ABDL game when you wear one or two layers of diapers (only bulky and poofy versions).
 
 ## Most used options
 Used without parameters, the command will give info about the most used options:
