@@ -3,7 +3,7 @@ This command corresponds to the BC-Diaper-Wetter script created by Firefly - see
 ## Most used options
 Used without parameters, the command will give info about the most used options:
 
-* **/diaper start **to enable the script
+* **/diaper start** to enable the script
 * **/diaper stop** to disable the script
 * **/diaper tick** to force a tick
  
