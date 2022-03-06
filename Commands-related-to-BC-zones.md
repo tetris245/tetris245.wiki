@@ -1,4 +1,4 @@
-Several commands allow to access specific BC zones while bypassing day/status restrictions and other restrictions:
+Several commands allow to access specific BC zones while bypassing day/status conditions and other restrictions:
 
 * **/asylum** (minutes) to enter asylum. If you are a patient, you need to specify a number of minutes for your short-term or ong-term stay in the asylum. 
 
