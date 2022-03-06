@@ -14,6 +14,6 @@ Several commands allow to access specific BC zones while bypassing day/status re
 
   You need to click on the maid in the Maid Quarters for the cleaning, drinks and rhythm games.
 
-* **/keydeposit **(hours) to keep your keys safe in the vault
+* **/keydeposit** (hours) to keep your keys safe in the vault
 
 * **/timercell** (minutes) to stay randomly tied in the isolation cell. More than 60 minutes is possible.
