@@ -9,7 +9,7 @@ Used without parameters, the command will give info about the most used options:
  
 * **/diaper change1** (targetname) to get new clean normal diapers
 * **/diaper change2** (targetname) to get new clean chastity diapers
-* **/diaper change3** (targetname) to get new clean both diapers
+* **/diaper change3** (targetname) to get new clean normal and chastity diapers
 
 Only the /diaper change commands can be used by other players than the diapered player.
 
