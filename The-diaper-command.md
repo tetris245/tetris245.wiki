@@ -18,11 +18,11 @@ Only the /diaper change commands can be used by other players than the diapered 
 
 These options need to be used before activating the script with /diaper start:
 
-* **/diaper setdesperation **(value between 0 and 3) for desperation level, normally controlled by having a milk bottle used on you. Default is 0 
+* **/diaper setdesperation** (value between 0 and 3) for desperation level, normally controlled by having a milk bottle used on you. Default is 0 
 * **/diaper setregression** (value between 0 and 3) for regression level, normally controlled by wearing Nursery Milk for an extended period of time. Default is 0   
 * **/diaper settimer** (minutes) to change the wet/mess timer. Default is 30 minutes. 
 * **/diaper setwetchance** (value between 0 and 1) to control how often you will wet. Default is 0.5
-* **/diaper setmesschance **(value between 0 and 1) to control how often you will mess. Make sure this is lower than wetchance. Default is 0.3
+* **/diaper setmesschance** (value between 0 and 1) to control how often you will mess. Make sure this is lower than wetchance. Default is 0.3
 * **/diaper setwet1** (value between 0 and 2) for wet level of normal diapers. Default is 0 
 * **/diaper setwet2** (value between 0 and 2) for wet level of chastity diapers. Default is 0 
 * **/diaper setmess1** (value between 0 and 2) for mess level of normal diapers. Default is 0 
