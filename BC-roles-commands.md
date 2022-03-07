@@ -1,4 +1,4 @@
-Two commands allow to change the roles you want to play or leave in the Bondage Club, the changes can be checked in your profile:
+Two commands allow to change the roles you want to play or quit in the Bondage Club, the changes can be checked in your profile:
 
 * **/roleplay** (rolehere) to start a role
 
