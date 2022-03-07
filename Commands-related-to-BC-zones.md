@@ -1,6 +1,6 @@
 Several commands allow to access specific BC zones while bypassing day/status conditions and other restrictions:
 
-* **/asylum** (minutes) to enter asylum. If you are a patient, you need to specify a number of minutes for your short-term or long-term stay in the asylum. More than 1 day (1080 minutes) is possible.
+* **/asylum** (minutes) to enter asylum. If you are a patient, you need to specify a number of minutes for your short-term or long-term stay in the asylum. More than 1 day (1440 minutes) is possible.
 
 * **/chess** (difficulty) to start the chess game. You must specify difficulty (/chess 1 = easy, /chess 2 = normal, /chess 3 = hard).
 
