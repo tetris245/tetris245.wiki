@@ -7,6 +7,7 @@ Two commands allow to change the roles you want to play or quit in the Bondage C
   - oraclea, oraclec, oraclem, oraclev, patient, permanentpatient, sagea, sagec, sagem, sagev
 
   The last character for the oracle and sage roles corresponds to a specific magic school house: 
+  
   a = House Amplector, c = House Corporis, m = House Maiestas, v = House Vincula.
 
   Be careful with the clubslave role, you will be forced to complete the club slave contract.
