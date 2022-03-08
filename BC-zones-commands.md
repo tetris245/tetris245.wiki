@@ -16,4 +16,6 @@ Several commands allow to access specific BC zones while bypassing day/status co
 
 * **/keydeposit** (hours) to keep your keys safe in the vault. More than 7 days (168 hours) is possible.
 
+* **/store** to leave chatroom and go to store. You will be able to see and buy hidden items.
+ 
 * **/timercell** (minutes) to stay randomly tied in the isolation cell. More than 60 minutes is possible.
