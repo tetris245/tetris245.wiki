@@ -6,7 +6,7 @@ Several commands give a limited or extended help when you are helpless in the Bo
 
 * **/leave** to leave a room even if your bondage prevents this action.
 
-* **/resetdifficulty** to quit a difficulty mode other than the regular mode. You can then select a new mode in your profile, but it can happen you need to repeat the procedure during 7 days when relogging.
+* **/resetdifficulty** to quit a difficulty mode other than the regular mode. You can then select a new mode in your profile, but it can happen you need to repeat the procedure during 7 days after relogging.
 
 * **/safewordspecific** to remove a specific item on any player. You will have 5 seconds to click on target and select area. If you are successful, the item will be removed, otherwise you need to retry.
 
