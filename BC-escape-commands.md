@@ -1,6 +1,6 @@
 Several commands give a limited or extended help when you are helpless in the Bondage Club. Some of these commands can be used on any player.
 
-# Limited help 
+## Limited help 
 
 * **/boost** to boost your escape and bondage skills during one hour. The effect is similar to the maid quarters drink and can be checked in your profile.
 
@@ -10,6 +10,6 @@ Several commands give a limited or extended help when you are helpless in the Bo
 
 * **/safewordspecific** to remove a specific item on any player. You will have 5 seconds to click on target and select area. If you are successful, the item will be removed, otherwise you need to retry.
 
-# Extended help
+## Extended help
 
 (...)
