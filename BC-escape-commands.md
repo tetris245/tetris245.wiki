@@ -1,4 +1,4 @@
-Several commands give a limited or extended help when you are helpless in the Bondage Club.
+Several commands give a limited or extended help when you are helpless in the Bondage Club. Some of these commands can be used on any player.
 
 # Limited help 
 
