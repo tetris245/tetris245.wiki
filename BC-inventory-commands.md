@@ -1,4 +1,4 @@
-Three commanmds allow to extend or reduce the number of clothes and items you own:
+Three commands allow to extend or reduce the number of clothes and items you own:
 
 * **/giveeverything** to get all clothes and items, including hidden ones
 
