@@ -6,7 +6,7 @@ Several commands are related to bondage:
 
   It is actually the combination of several commands: /restrain (see below), /naked, /underwear and /clothes (see [BC clothing commands](https://github.com/tetris245/tetris245/wiki/BC-clothing-commands)).
 
-* **/restrain** (targetname) to put the specified player in random bondage without changing her clothes
+* **/restrain** (targetname) to put the specified player in random bondage without changing the clothes
 
 * **/solidity** (value) to change the solidity of your most current bindings. The value must be between 1 and 99. 
 
