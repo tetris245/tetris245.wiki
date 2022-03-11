@@ -1,0 +1,16 @@
+Several commands are related to bondage:
+
+* **/pet** to become a fully restrained pet girl. The type of pet and bondage is random.
+
++ **/randomize** (targetname) to put the specified player in random bondage, after having randomly changed underwear and clothes. 
+
+  It is actually the combination of the several commands: /restrain (see below), /naked, /underwear and /clothes (see [BC clothing commands].
+
+* **/restrain** (targetname) to put the specified player in random bondage without changing her clothes
+
+* **/solidity** (value) to change the solidity of your most current bindings. The value must be between 1 and 99. 
+
+  When low values will make your escape more easy, high values will make it impossible!
+
+  Note: this command does not change the solidity of some modular items whose the difficulty is actually the sum of hardcoded values for each module.
+ 
