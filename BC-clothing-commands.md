@@ -18,6 +18,6 @@ This command has several options:
 
 * **/outfit save1** or **/outfit save2** or **/outfit save3** to temporarily save an outfit of another player in the game memory. You will have 5 seconds to click on target. If you are successful, the outfit will be saved, otherwise you need to retry. These saves last only 1 login session.
 
-* **/outfit load1** or **/outfit load2** or **/load save3** to apply the corresponding saved outfit on yourself or another player. You will have 5 seconds to click on target. If you are successful, the outfit will be loaded, otherwise you need to retry.
+* **/outfit load1** or **/outfit load2** or **/outfit load3** to apply the corresponding saved outfit on yourself or another player. You will have 5 seconds to click on target. If you are successful, the outfit will be loaded, otherwise you need to retry.
 
 
