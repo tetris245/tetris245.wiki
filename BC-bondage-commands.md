@@ -4,7 +4,7 @@ Several commands are related to bondage:
 
 + **/randomize** (targetname) to put the specified player in random bondage, after having randomly changed underwear and clothes. 
 
-  It is actually the combination of several commands: /restrain (see below), /naked, /underwear and /clothes (see [BC clothing commands].
+  It is actually the combination of several commands: /restrain (see below), /naked, /underwear and /clothes (see [BC clothing commands](https://github.com/tetris245/tetris245/wiki/BC-clothing-commands)).
 
 * **/restrain** (targetname) to put the specified player in random bondage without changing her clothes
 
