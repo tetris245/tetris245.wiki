@@ -10,6 +10,6 @@ Two commands can be used only if you are administrator of the chat room:
 
   BCX automatically adds most of the hidden backgrounds and puts them after the non-hidoden backgrounds with the [Hidden] tag. However, it ignores the asylum backgrounds and a few hidden backgrounds, such as the hypnotic backgrounds. What is worse is the removal of the asylum backgrounds by BCX if you activate it after the /background command.
 
-  For an optimal using of both BCX and QAM features about backgrounds, it is recommended to **activate BCX before using the /background command/**.
+  For an optimal using of both BCX and QAM features about backgrounds, it is recommended to **activate BCX before using the /background command**.
 
   
