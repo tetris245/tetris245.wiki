@@ -4,7 +4,7 @@ Two commands can be used only if you are administrator of the chat room:
 
 * **/background** to extend the list of backgrounds that can be used to create or change a chat room in the main part of the game. It includes the asylum backgrounds and all the hidden backgrounds such as the Pandora backgrounds.
 
-  This command does nçt modify the limited list of backgrounds available in your private room (to play with NPC characters) or in the asylum.
+  This command does nçt modify the limited list of backgrounds available in your private room (to play with NPC) or in the asylum.
 
   **Important tip for BCX users**
 
