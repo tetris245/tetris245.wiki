@@ -1,4 +1,16 @@
-Two commands allow to change the roles you want to play or quit in the Bondage Club, the changes can be checked in your profile:
+Four commands are related !o the roles you want to play or quit in the Bondage Club, the changes can be checked in your profile:
+
+* **/becomeownlover** to become your own lover. A warning for a possible glitch is included, you need to confirm with /becomeownlover yes.
+
+  After 7 days, you can use this command again to make evolve the relationship (dated to engaged, engaged to married).
+
+  The relationship can only be broken by going to the Management.
+
+* **/becomeownowner** to become your own owner. 
+
+  After 7 days, it is not possible to leave the trial period, due to game restrictions linked to extreme mode preventing an owner to break the relationship with a sub.
+
+  The relationship can only be broken by going to the Management.
 
 * **/roleplay** (rolehere) to start a role
 
