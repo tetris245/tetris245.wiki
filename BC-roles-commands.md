@@ -1,4 +1,4 @@
-Four commands are related !o the roles you want to play or quit in the Bondage Club, the changes can be checked in your profile:
+Four commands are related to the roles you want to play or quit in the Bondage Club, the changes can be checked in your profile:
 
 * **/becomeownlover** to become your own lover. A warning for a possible glitch is included, you need to confirm with /becomeownlover yes.
 
