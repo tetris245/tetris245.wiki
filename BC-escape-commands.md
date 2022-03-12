@@ -4,6 +4,8 @@ Several commands give a limited or extended help when you are helpless in the Bo
 
 * **/boost** to boost your escape and bondage skills during one hour. The effect is similar to the maid quarters drink and can be checked in your profile.
 
+* **/collarremove** or **/removecollar** to temporarily remove the slave collar. It will reappear if you leave the room or relog.
+
 * **/leave** to leave a room even if the room is locked or your bondage prevents this action.
 
 * **/resetdifficulty** to quit a difficulty mode other than the regular mode. A warning is included, you need to confirm with /resetdifficulty yes
