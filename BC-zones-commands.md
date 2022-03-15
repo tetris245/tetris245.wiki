@@ -6,8 +6,6 @@ Several commands allow to access specific BC zones while bypassing day/status co
 
 * **/chess** (difficulty) to start the chess game. You must specify difficulty (/chess 1 = easy, /chess 2 = normal, /chess 3 = hard).
 
-* **/clubhelp** to display the list of standard BC commands (+ the BCE commands if you have enabled this addon)
-
 * **/college** to enter college
 
 * **/game** (minigamehere) to launch a minigame 
