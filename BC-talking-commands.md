@@ -14,7 +14,7 @@ Several commands are related to talking:
 
   Do not enable this mode when the talkgag light or heavy mode is activated, first disable the talkgag light/heavy mode.
 
-* /talkgag (mode) to enable/disable a gagtalk mode. It can be light or heavy.
+* **/talkgag** (mode) to enable/disable a gagtalk mode. It can be light or heavy.
 
   Remember to only use one at a time! Besides, these modes are incompatible with the /talkbaby mode. 
 
