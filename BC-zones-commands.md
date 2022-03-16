@@ -20,7 +20,7 @@ Several commands allow to access specific BC zones while bypassing day/status co
 
 * **/keydeposit** (hours) to keep your keys safe in the vault. More than 7 days (168 hours) is possible.
 
-* **/patreoncheats** to access the patreon cheats screen inside the club. 
+* **/patreoncheats** to access the patreon cheats screen inside the club 
 
   By default after booting, all the official cheats are enabled, except the college uniform cheat, no matter you use a full release or a beta version.
 
