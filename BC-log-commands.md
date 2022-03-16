@@ -6,4 +6,6 @@ Two commands are related to log in/out:
 
   Important: You need to select the "Return to chatrooms on relog" case in the Immersion settings. It can also be useful to select the "Auto-remake rooms" case.
 
+  This relog procedure keeps BCX and BCE enabled if they were active before using it. It is not a full relog.
+
   Note: This command does not work in version 1.2, it will be fixed in version 1.3.
