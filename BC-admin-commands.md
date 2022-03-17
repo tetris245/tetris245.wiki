@@ -6,7 +6,7 @@ Two commands can be used only if you are administrator of the chat room:
 
   This command does nçt modify the limited list of backgrounds available in your private room (to play with NPC) or in the asylum.
 
-  **Important tip for BCX users**
+  **Important tip for BCX users** (https://github.com/Jomshir98/bondage-club-extended)
 
   BCX automatically adds most of the hidden backgrounds and puts them after the standard backgrounds with the [Hidden] tag. However, it ignores the asylum backgrounds and a few hidden backgrounds, such as the hypnotic backgrounds. What is worse is the removal of the asylum backgrounds by BCX if you activate it after the /background command.
 
