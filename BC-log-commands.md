@@ -6,6 +6,6 @@ Two commands are related to log in/out:
 
   Important: You need to select the "Return to chatrooms on relog" case in the Immersion settings. It can also be useful to select the "Auto-remake rooms" case.
 
-  This relog procedure keeps the BCX (https://github.com/Jomshir98/bondage-club-extended) and BCE (https://sidiousious.gitlab.io/bce/) addons enabled if they were active before using it. It is not equivalent to a page refresh or a complete log out/in (as when you leave the club and log in again). 
+  This relog procedure is not equivalent to a page refresh or a complete log out/in (as when you leave the club and log in again). It keeps the BCX (https://github.com/Jomshir98/bondage-club-extended) and BCE (https://sidiousious.gitlab.io/bce/) addons enabled if they were active before using it.
 
   Note: This command does not work in version 1.2, it will be fixed in version 1.3.
