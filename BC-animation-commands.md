@@ -20,9 +20,18 @@ Several commands allow to use animations in the game:
   - hair
   - reset or stop to stop the animation - note: the color does not back to its default value.
 
+* **/pose2** (posehere) (targetname) to change the pose of any player
 
+  This command is also used for a series of poses with the exercise option. Some options can be used only on yourself.
 
+  Availables poses are:
+  - armsfree, boxtied, cuffed, elbowtied, exercise, kneel1, kneel2, legsclosed, legsfree, legsopen, onhorse
+  - pet, sleep, spreadarms1, spreadarms2, spreadeagle1, spreadeagle2, spreadlegs, stand, suspension, tapedhands
+  - Only on yourself: jump, roof
 
+   Note: Many poses are based and/or inspired by the BCE addon https://sidiousious.gitlab.io/bce/ - the name pose2 has been choosen to avoid conflict with this addon. 
+
+* **/speak** or **/mouth** or **/speech** to enable mouth animation when talking in chat
 
   
 
