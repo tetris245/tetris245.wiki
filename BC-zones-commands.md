@@ -16,7 +16,7 @@ Several commands allow to access specific BC zones while bypassing day/status co
 
   You need to click on the maid in the Maid Quarters for the cleaning, drinks and rhythm games.
 
-* (only in future 1.3 version) **/ggts** (minutes) to enter ggts training in asylum at some level for a specified time. More than 180 minutes is possible. Level must be between 1 and 6.
+* (only in future 1.3 version) **/ggts** (minutes) (level) to enter ggts training in asylum at some level for a specified time. More than 180 minutes is possible. Level must be between 1 and 6.
 
 * **/keydeposit** (hours) to keep your keys safe in the vault. More than 7 days (168 hours) is possible.
 
