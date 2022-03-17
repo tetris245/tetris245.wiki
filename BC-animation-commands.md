@@ -8,5 +8,5 @@ Several commands allow to use animations in the game:
   - happy, iced, kiss1, kiss2, kiss3, laugh, lick, lipbite, narroweyes, neutral, openeyes, openmouth, pout
   - raisebrows, resetbrows, sad, smile, smirk, spanked, wink, worried
 
-  Note: These anims and poses are based and/or inspired by the BCE addon https://sidiousious.gitlab.io/bce/ - the names anim2 has been choosen to avoid conflict with this addon. The QAM anims are launched by a command, they are not triggered by a specific action or word.
+  Note: These anims are based and/or inspired by the BCE addon https://sidiousious.gitlab.io/bce/ - the names anim2 has been choosen to avoid conflict with this addon. The QAM anims are launched by a command, they are not triggered by a specific action or word.
 
