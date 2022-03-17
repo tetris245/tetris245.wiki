@@ -15,10 +15,10 @@ Several commands allow to use animations in the game:
   You will have 5 seconds to click on target and select area. If you are successful, the animation will start, otherwise you need to retry.
 
   Available options are: 
- - custom or set or select for the area of your choice
- - eyes
- - hair
- - reset or stop to stop the animation - note: the color does not back to its default value.
+  - custom or set or select for the area of your choice
+  - eyes
+  - hair
+  - reset or stop to stop the animation - note: the color does not back to its default value.
 
 
 
