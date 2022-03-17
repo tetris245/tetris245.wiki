@@ -22,7 +22,7 @@ Several commands allow to use animations in the game:
 
 * **/pose2** (posehere) (targetname) to change the pose of any player
 
-  This command is also used for a series of poses with the exercise option. Some options can be used only on yourself.
+  This command is also used for a series of poses with the exercise option. Some poses can be used only on yourself.
 
   Availables poses are:
   - armsfree, boxtied, cuffed, elbowtied, exercise, kneel1, kneel2, legsclosed, legsfree, legsopen, onhorse
