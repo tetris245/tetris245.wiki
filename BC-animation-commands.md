@@ -10,7 +10,7 @@ Several commands allow to use animations in the game:
 
   Note: These anims are based and/or inspired by the BCE addon https://sidiousious.gitlab.io/bce/ - the name anim2 has been choosen to avoid conflict with this addon. The QAM anims are launched by a command, they are not triggered by a specific action or word.
 
-* **/colorchanger** (option) to generate an animation with color changing on a part of any character. Only 1 target can be active at a time. 
+* **/colorchanger** (option) to generate an animation with color changing on a part of any character. Only one target can be active at a time. 
 
   You will have 5 seconds to click on target and select area. If you are successful, the animation will start, otherwise you need to retry.
 
