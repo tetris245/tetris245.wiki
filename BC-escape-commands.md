@@ -4,7 +4,9 @@ Several commands give a limited or extended help when you are helpless in the Bo
 
 * **/boost** to boost your escape and bondage skills during one hour. The effect is similar to the maid quarters drink and can be checked in your profile.
 
-* **/collarremove** or **/removecollar** to temporarily remove the slave collar. It will reappear if you leave the room or relog.
+* **/collarremov**e or **/removecollar** to temporarily remove the slave/owner collar
+
+  The item will reappear if you leave the current chat room and enter another room, or when relogging.
 
 * **/leave** to leave a room even if the room is locked or your bondage prevents this action.
 
