@@ -1,10 +1,6 @@
 ## Inventory commands
 
-Three commands are related to your inventory:
-
-* **/collarremov**e or **/removecollar** to temporarily remove the slave/owner collar
-
-  The item will reappear if you leave the current chat room and enter another room, or when relogging.
+Two commands are related to your inventory:
 
 * **/giveeverything** to get all clothes and items, including those you can normally have only after a specific action in the game, or that are hidden
 
