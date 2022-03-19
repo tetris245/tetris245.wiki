@@ -58,7 +58,7 @@ Two commands allow to increase your stats in the game, the changes can be checke
 
 * **/maxstatistics** to get max statistics, especially for your skills, reputation and money.
 
-  However, some things need to be changed manually - see the role commands
+  However, some things need to be changed manually - see the roles commands
 
 * **/money** (valuehere) to change the value corresponding to the money you own. 
 
