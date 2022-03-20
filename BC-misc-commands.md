@@ -46,7 +46,9 @@ Two help commands are available:
 
 ## Log commands
 
-Two commands are related to log in/out:
+Three commands are related to log in/out:
+
+* (only in future version 1.3) **/bcename** to reactivate your BCE nickname after automatic or manual relog
 
 * **/login**  (accountname) (password) to log in another account corresponding to another character
 
