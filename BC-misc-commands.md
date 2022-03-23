@@ -58,6 +58,6 @@ Three commands are related to log in/out:
 
   This relog procedure is not equivalent to a page refresh or a complete log out/in (as when you leave the club and log in again). It keeps the BCX and BCE addons enabled if they were active before using it.
 
-  It is also different from the BCE relog function as it bypasses the Relog screen. For this reason, the BCE relog function will fail when you use QAM. Just don't enable the feature in the BCE settings!
+  It is also different from the BCE relog function as it bypasses the Relog screen. For this reason, the BCE relog function will fail when you use QAM. Just don't enable it in the BCE settings!
 
   Note: This command does not work in version 1.2, it will be fixed in version 1.3.
