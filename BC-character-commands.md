@@ -10,11 +10,13 @@ Two commands are related to your inventory:
 
 ## Name command 
  
-(only in future version 1.3) **/name** (newnamehere) to change the name of your character. It can be combined with the similar BCE feature.
+(only in future version 1.3) **/name** (newnamehere) to change the name of your character. 
 
   The normal characters (also from non-English alphabets), numbers and spaces are accepted by this command.
 
   The new name will be preserved after a manual or automatic relog, but not after a page refresh or a complete log out/in (as when you leave the club and log in again).
+
+  Note: It can be combined with the similar BCE feature but please note that a previous QAM name can be displayed by BCE as "Official name", what can be source of confusion. Also avoid to use numbers in the QAM name when you use also the BCE feature, because it can lead to removal of numbers by BCE and even 'undefined' name. This problem will be resolved when BCE will accept numbers in the nickname.
 
 ## Roles commands
 
