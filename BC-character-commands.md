@@ -12,6 +12,8 @@ Two commands are related to your inventory:
  
 (only in future version 1.3) **/name** (newnamehere) to change the name of your character. It can be combined with the similar BCE feature.
 
+  The normal characters (also from non-English alphabets), numbers and spaces are accepted by this command.
+
   The new name will be preserved after a manual or automatic relog, but not after a page refresh or a complete log out/in (as when you leave the club and log in again).
 
 ## Roles commands
