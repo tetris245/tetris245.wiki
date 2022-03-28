@@ -8,7 +8,7 @@ Several commands are related to clothes.
 
 * **/underwear** (targetname) to put the specified player in random underwear
 
-* **/wardrobe** (targetname) to access the wardrobe of the specified player, even if your bondage or a rule prevents this action. Your own outfits can be used on this player, but you can also use the other features of the wardrobe.
+* **/wardrobe** (targetname) to access the wardrobe of the specified player, even if your bondage or a rule prevents this action. Your own outfits can be used on this player when his permissions allow it, but you can also use the other features of the wardrobe, including the extra features added by BCX.
 
 ## The outfit command
 
