@@ -24,6 +24,8 @@ Several commands allow to access specific BC zones while bypassing day/status co
 
   By default after booting, all the official cheats are enabled, except the college uniform cheat, no matter you use a full release or a beta version.
 
+* (only in future version 1.3) **/prison** (minutes) to stay in Pandora prison for a specified time. More than 60 minutes is possible.
+
 * **/store** to leave chatroom and go to store. You will be able to see and buy hidden items.
  
 * **/timercell** (minutes) to stay randomly tied in the isolation cell. More than 60 minutes is possible.
