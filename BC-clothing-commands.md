@@ -10,6 +10,10 @@ Several commands are related to clothes.
 
 * **/wardrobe** (targetname) to access the wardrobe of the specified player, even if your bondage or a rule prevents this action. Your own outfits can be used on this player when his permissions allow it, but you can also use the other features of the wardrobe, including the extra features added by BCX.
 
+## The diaper command
+
+   See [BC diaper command](https://github.com/tetris245/tetris245/wiki/BC-diaper-command)).
+
 ## The outfit command
 
 This command has several options:
