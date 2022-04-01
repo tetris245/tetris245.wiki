@@ -22,6 +22,10 @@ Two commands are related to your inventory:
   * a previous QAM name will be displayed by BCE as "Official name", what can be source of confusion (but also of fun in rp)
   * avoid to use numbers in the QAM name, because it can lead to removal of numbers by BCE and even 'undefined' name after a soft relog. This problem will be resolved when BCE will accept numbers in the nickname.
 
+## Profile command
+ 
+(only in future version 1.3) **/profile** (targetname) to have direct access to the profile description of any player in the chat room
+
 ## Roles commands
 
 Four commands are related to the roles you want to play or quit in the Bondage Club, the changes can be checked in your profile:
