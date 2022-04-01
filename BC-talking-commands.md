@@ -19,3 +19,5 @@ Several commands are related to talking:
   Remember to only use one at a time! Besides, these modes are incompatible with the /talkbaby mode. 
 
   Always disable the current mode before enabling another mode!
+
+* **/whisper** (targetname) to set whisper target
