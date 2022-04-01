@@ -4,7 +4,7 @@ Several commands are directly related to the chat room:
 
 * **/autokick** to enable/disable an automatic kicking of too recent new players corresponding to 0 day old accounts
 
-  You need to be administrator of the chat room to use this command
+  You need to be administrator of the chat room to use this command.
 
 * **/erase** to erase the chat. To get the chat icons back, change the zoom of the page.
 
