@@ -8,7 +8,7 @@ Two commands are related to your inventory:
 
    A warning is included, you need to confirm with /resetinventory yes
 
-## Name anf profile commands (only in future version 1.3)
+## Name and profile commands (only in future version 1.3)
  
 * **/name** (newnamehere) to change the name of your character in most chat messages corresponding to your actions.
 
