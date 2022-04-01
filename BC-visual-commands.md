@@ -1,4 +1,4 @@
-Several commands allow to use animations in the game:
+Several commands are related to animations in the game or game background:
 
 * **/anim2** (animhere) to get a change on your facial expression
 
@@ -9,6 +9,18 @@ Several commands allow to use animations in the game:
   - raisebrows, resetbrows, sad, smile, smirk, spanked, wink, worried
 
   Note: These anims are based and/or inspired by the BCE addon https://sidiousious.gitlab.io/bce/ - the name anim2 has been choosen to avoid conflict with this addon. The QAM anims are launched by a command, they are not triggered by a specific action or word.
+
+* **/background** to extend the list of backgrounds that can be used to create or change a chat room in the main part of the game. It includes the asylum backgrounds and all the hidden backgrounds such as the Pandora backgrounds.
+
+  You need to be administrator of the chat room to use this command, which does nçt modify the limited list of backgrounds available in your private room (to play with NPC) or in the asylum. 
+
+  **Important tip for BCX users** (https://github.com/Jomshir98/bondage-club-extended)
+
+  BCX automatically adds most of the hidden backgrounds and puts them after the standard backgrounds with the [Hidden] tag. However, it ignores the asylum backgrounds and a few hidden backgrounds, such as the hypnotic backgrounds. What is worse is the removal of the asylum backgrounds by BCX if you activate it after the /background command.
+
+  For an optimal using of both BCX and QAM features about backgrounds, it is recommended to **activate BCX before using the /background command**.
+
+
 
 * **/colorchanger** (option) to generate an animation with color changing on a part of any character. Only one target can be active at a time. 
 
