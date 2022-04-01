@@ -1,5 +1,7 @@
 Several commands are related to talking:
 
+* **/action** (stuffhere) or **/a** (stuffhere) to insert an action
+
 * **/babytalk** (stuffhere) or **/b** (stuffhere) to speak once as a baby
 
 * **/gagheavy** (stuffhere) or **/gv** (stuffhere) to speak once in heavy gag talk
