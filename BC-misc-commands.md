@@ -41,8 +41,7 @@ Two help commands are available:
 * **/clubhelp** to display the list of standard BC commands (+ the BCE commands https://sidiousious.gitlab.io/bce/ if you have enabled this addon)
 
 * **/help** to display the list of QAM commands
-
-
+  (only in future version 1.3) Syntax becomes /help (category). Available categories: bondage, character, clothing, escape, misc, pleasure, talking, visual, zones.
 
 ## Log commands
 
