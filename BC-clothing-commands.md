@@ -12,7 +12,7 @@ Several commands are related to clothes.
 
 ## The diaper command
 
-   See [BC diaper command](https://github.com/tetris245/tetris245/wiki/BC-diaper-command)).
+   See [BC diaper command](https://github.com/tetris245/tetris245/wiki/BC-diaper-command).
 
 ## The outfit command
 
