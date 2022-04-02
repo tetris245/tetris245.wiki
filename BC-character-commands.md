@@ -8,7 +8,7 @@ Two commands are related to your inventory:
 
    A warning is included, you need to confirm with /resetinventory yes
 
-## Name and profile commands (only in future version 1.3)
+## Name command (only in future version 1.3)
  
 * **/name** (newnamehere) to change the name of your character in most chat messages corresponding to your actions.
 
@@ -21,6 +21,8 @@ Two commands are related to your inventory:
   The QAM /name command can be combined with the similar BCE feature but
   - a previous QAM name will be displayed by BCE as "Official name", what can be source of confusion (but also of fun in rp)
   - avoid to use numbers in the QAM name, because it can lead to removal of numbers by BCE and even 'undefined' name after a soft relog. This problem will be resolved when BCE will accept numbers in the nickname.
+
+## Profile command (only in future version 1.3)
 
 * **/profile** (targetname) to have direct access to the profile description of any player in the chat room
 
@@ -61,7 +63,6 @@ Four commands are related to the roles you want to play or quit in the Bondage C
   - magician to cease being sage or oracle
   - management or mistress to cease being mistress or club mistress
   - sorority or maid to cease being maid or headmaid
-
 
 ## Stats commands
 
