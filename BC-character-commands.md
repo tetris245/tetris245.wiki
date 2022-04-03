@@ -8,9 +8,9 @@ Two commands are related to your inventory:
 
    A warning is included, you need to confirm with /resetinventory yes
 
-## Name command (only in future version 1.3)
+## Name command 
  
-  **/name** (newnamehere) to change the name of your character in most chat messages corresponding to your actions.
+(only in future version 1.3)  **/name** (newnamehere) to change the name of your character in most chat messages corresponding to your actions.
 
   Normal characters (also from non-English alphabets), numbers and spaces are accepted by this command.
 
