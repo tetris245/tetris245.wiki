@@ -4,6 +4,8 @@ Two commands are related to your inventory:
 
 * **/giveeverything** to get all clothes and items, including those you can normally have only after a specific action in the game, or that are hidden
 
+  Note: Even if you have all the items of the game, a few interesting items can't normally be used even on yourself: suitcase, wooden maid tray, wooden paddle for example. However, you can use them on yourself with the /unrestrict command - see [BC misc commands](https://github.com/tetris245/tetris245/wiki/BC-misc-commands).
+
 * **/resetinventory** to remove from your inventory all the clothes and items that are not provided when playing the first time.
 
    A warning is included, you need to confirm with /resetinventory yes
