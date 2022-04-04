@@ -23,3 +23,7 @@ Three commands are related to log in/out:
   It is also different from the BCE relog function as it bypasses the Relog screen. For this reason, the BCE relog function will fail when you use QAM. Just don't enable it in the BCE settings!
 
   Note: This command does not work in version 1.2, it will be fixed in version 1.3.
+
+## The unrestrict command
+
+(....)
