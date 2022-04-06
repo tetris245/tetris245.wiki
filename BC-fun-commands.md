@@ -1,4 +1,4 @@
-Two commands are related to fun, pain and pleasure:
+Several commands are related to fun, pain and pleasure:
 
 * **/arousal** (valuehere) to change your arousal level, even with a locked meter.
 
