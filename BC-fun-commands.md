@@ -6,4 +6,4 @@ Several commands are related to fun, pain and pleasure:
 
 * **/cum** to have directly an orgasm, even if you are in deny mode.
 
-* (only in future version 1.3) **/superdice** (sides) to roll a superdice. 5ides can vary between 2 and 999999999.
+* (only in future version 1.3) **/superdice** (sides) to roll a superdice. Sides can vary between 2 and 999999999.
