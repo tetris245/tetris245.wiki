@@ -10,7 +10,7 @@ Several commands are related to animations in the game or game background:
 
   Note: These anims are based and/or inspired by the BCE addon https://sidiousious.gitlab.io/bce/ - the name anim2 has been choosen to avoid conflict with this addon. The QAM anims are launched by a command, they are not triggered by a specific action or word.
 
-* **/background** to extend the list of backgrounds that can be used to create or change a chat room in the main part of the game. It includes the asylum backgrounds and all the hidden backgrounds such as the Pandora backgrounds.
+* **/background** to extend the list of backgrounds that can be used to create or change a chat room in the main part of the game. It includes the asylum backgrounds and many hidden backgrounds such as the Pandora backgrounds. However, the Platform backgrounds can't be used with this command.
 
   Note: This command will be renamed **/bg1** in version 1.3.
 
