@@ -24,7 +24,7 @@ Several commands are related to animations in the game or game background:
 
 * (only in future version 1.3) **/bg2** (number) to use the hidden Platform backgrounds. Number must be between 1 and 44. Use /bg2 0 to get the list of these backgrounds.
 
-  You need to be administrator of the chat room to use this command
+  You need to be administrator of the chat room to use this command.
   
 * **/colorchanger** (option) to generate an animation with color changing on a part of any character. Only one target can be active at a time. 
 
