@@ -14,7 +14,7 @@ Several commands are related to animations in the game or game background:
 
   Note: This command will be renamed **/bg1** in version 1.3.
 
-  You need to be administrator of the chat room to use this command, which does nçt modify the limited list of backgrounds available in your private room (to play with NPC) or in the asylum. 
+  You need to be administrator of the chat room to use this command, which does not modify the limited list of backgrounds available in your private room (to play with NPC) or in the asylum. 
 
   **Important tip for BCX users** (https://github.com/Jomshir98/bondage-club-extended)
 
