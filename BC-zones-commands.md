@@ -29,3 +29,5 @@ Several commands allow to access specific BC zones while bypassing day/status co
 * **/store** to leave chatroom and go to store. You will be able to see and buy hidden items.
  
 * **/timercell** (minutes) to stay randomly tied in the isolation cell. More than 60 minutes is possible.
+
+  Note: The random bondage will be removed in version 1.3. Tip: use bondage commands before!
