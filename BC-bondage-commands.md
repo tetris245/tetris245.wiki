@@ -20,5 +20,4 @@ Several commands are related to bondage:
 
   Note: this command does not change the solidity of some modular items whose the difficulty is actually the sum of hardcoded values for each module.
 
-* **/timercell** (minutes) to stay randomly tied in the isolation cell. More than 60 minutes is possible.
  
