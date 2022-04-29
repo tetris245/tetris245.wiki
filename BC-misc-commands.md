@@ -24,6 +24,6 @@ Three commands are related to log in/out:
 
   Note: This command does not work in version 1.2, it will be fixed in version 1.3.
 
-## The unrestrict command
+## Unrestrict command
 
 (....)
