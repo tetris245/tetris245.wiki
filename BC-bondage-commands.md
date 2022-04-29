@@ -33,6 +33,6 @@ The syntax is different according the used lock, which is specified by a number 
 
 * **/lock** (targetname) (locktype) (r) for this lock: 9 Five Minutes
 
-   The _r _parameter can be used to allow automatic removal of the item when the lock timer runs out. 
+   The **r** parameter can be used to allow automatic removal of the item when the lock timer runs out. 
 
 (...)
