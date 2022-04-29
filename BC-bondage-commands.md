@@ -1,12 +1,6 @@
 Several commands are related to bondage:
 
-* (only in future version 1.3) **/lock** (targetname) (locktype) (r) to add locks on all lockable items for the specified player.
-
-   The lock type is specified by a number between 1 and 9: 1 Metal - 2 Exclusive - 3 Intricate - 4 High Security - 5 Pandora - 6 Mistress - 7 Lover - 8 Owner - 9 Five Minutes. 
-
-   The r parameter can be used with lock type 9 to allow automatic removal of the item when the lock timer runs out. 
-
-   This command will not change the lock on already locked items. It will not work on another player for lover locks if you are not lover or owner of the specified player. It will not work on another player for owner locks if you are not owner of the specified player.
+## Simple commands
 
 * **/pet** to become a fully restrained pet girl. The type of pet and bondage is random.
 
@@ -22,4 +16,23 @@ Several commands are related to bondage:
 
   Note: this command does not change the solidity of some modular items whose the difficulty is actually the sum of hardcoded values for each module.
 
- 
+
+## Lock command
+
+(only in future version 1.3)
+
+This command allows to add locks on all lockable items for the specified player.
+
+It will not change the lock on already locked items. It will not work on another player for lover locks if you are not lover or owner of the specified player. It will not work on another player for owner locks if you are not owner of the specified player.
+
+The syntax is different according the used lock, which is specified by a number between 1 and 16.
+
+* **/lock** (targetname) (locktype) for these 8 locks:
+
+  1 Metal - 2 Exclusive - 3 Intricate - 4 High Security - 5 Pandora - 6 Mistress - 7 Lover - 8 Owner 
+
+* **/lock** (targetname) (locktype) (r) for this lock: 9 Five Minutes
+
+   The r parameter can be used to allow automatic removal of the item when the lock timer runs out. 
+
+(...)
