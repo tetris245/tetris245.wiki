@@ -1,8 +1,10 @@
 Several commands are related to bondage:
 
-* (only in future version 1.3) **/lock** (targetname) (locktype) to add locks on all lockable items for the specified player.
+* (only in future version 1.3) **/lock** (targetname) (locktype) (r) to add locks on all lockable items for the specified player.
 
-   The lock type is specified by a number between 1 and 9: 1 - Metal 2 - Exclusive 3 - Intricate 4 - High Security 5 - Pandora 6 - Mistress 7 - Lover 8 - Owner 9 - 5 Minutes.
+   The lock type is specified by a number between 1 and 9: 1 Metal - 2 Exclusive - 3 Intricate - 4 High Security - 5 Pandora - 6 Mistress - 7 Lover - 8 Owner - 9 Five Minutes. 
+
+   The r parameter can be used with lock type 9 to allow automatic removal of the item when the lock timer runs out. 
 
    This command will not change the lock on already locked items. It will not work on another player for lover locks if you are not lover or owner of the specified player. It will not work on another player for owner locks if you are not owner of the specified player.
 
