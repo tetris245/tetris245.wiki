@@ -69,7 +69,7 @@ The syntax is different according the used lock, at all concerned parameters (ex
 
   The **r** parameter can be used to allow automatic removal of the item when when the correct password is entered or the lock timer runs out.
   
-Note for the lock ****types 13 to 16:
+**Note for the lock types 13 to 16:**
 
 It is very important to respect the order of the parameters as indicated above. if you need to 'skip' the optional 'h' and/or 'i' parameters, just use another character than 'h' or 'i'.
 
