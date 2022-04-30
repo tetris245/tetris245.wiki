@@ -67,7 +67,7 @@ The syntax is different according the used lock, at all concerned parameters (ex
 
   The **i** parameter can be used to enable random input of time from everyone else. 
 
-  The **r** parameter can be used to allow automatic removal of the item when the lock timer runs out.
+  The **r** parameter can be used to allow automatic removal of the item when when the correct password is entered or the lock timer runs out.
   
 Note for the lock ****types 13 to 16:
 
