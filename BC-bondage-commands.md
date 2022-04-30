@@ -21,11 +21,11 @@ Several commands are related to bondage:
 
 (only in future version 1.3)
 
-This command allows to add locks on all lockable items for the specified player. The lock type is specified by a number between 1 and 16.
+This command allows to add locks on all lockable items for yourself or another player. The lock type is specified by a number between 1 and 16.
 
 It will not change the lock on already locked items. It will not work on another player for lover locks if you are not lover or owner of the specified player. It will not work on another player for owner locks if you are not owner of the specified player.
 
-The syntax is different according the used lock.
+The syntax is different according the used lock, at all concerned parameters (except the hint for locks with password) can be defined.
 
 * **/lock** (targetname) (locktype) for these 8 locks:
 
@@ -39,5 +39,44 @@ The syntax is different according the used lock.
 
   The code must be between 0 and 9999.
 
+* **/lock** (targetname) (locktype) (password) (r) for these locks: 11 Safeword - 12 Password
 
-(...)
+  The password must use only standard characters from the English alphabet. Its length is limited to 8 characters.
+
+  The **r** parameter can be used to allow automatic removal of the item when the correct password is entered. 
+
+* **/lock ** (targetname) (locktype) (time) (h) (i) (r) for these locks:
+
+  13 Mistress Timer - 14 Lover Timer - 15 Owner Timer
+
+  The maximum time is 240 minutes (= 4 hours) for the Mistress Timer lock, 10080 minutes (= 7 days) for the Lover Timer and Owner Timer locks.
+
+  The **h** parameter can be used to hide the time remaining or being added. 
+
+  The **i** parameter can be used to enable random input of time from everyone else. 
+
+  The **r** parameter can be used to allow automatic removal of the item when the lock timer runs out. 
+
+* **/lock ** (targetname) (locktype) (password) (time) (h) (i) (r) for this lock: 16 Timer Password
+
+  The password must use only standard characters from the English alphabet. Its length is limited to 8 characters.
+
+  The maximum time is 240 minutes (= 4 hours).
+
+  The **h** parameter can be used to hide the time remaining or being added. 
+
+  The **i** parameter can be used to enable random input of time from everyone else. 
+
+  The **r** parameter can be used to allow automatic removal of the item when the lock timer runs out.
+  
+Note for the types 13 to 16:
+
+It is very important to respect the order of the parameters as indicated above. if you need to 'skip' the optional 'h' and/or 'i' parameters, just use another character than 'h' or 'i'.
+
+Example for the lock type 16 with parameter 'r', but without the parameters 'h' and 'i':
+
+/lock Nemesea 16 test 120 b b r
+
+
+
+
