@@ -21,11 +21,11 @@ Several commands are related to bondage:
 
 (only in future version 1.3)
 
-This command allows to add locks on all lockable items for the specified player.
+This command allows to add locks on all lockable items for the specified player. The lock type is specified by a number between 1 and 16.
 
 It will not change the lock on already locked items. It will not work on another player for lover locks if you are not lover or owner of the specified player. It will not work on another player for owner locks if you are not owner of the specified player.
 
-The syntax is different according the used lock, which is specified by a number between 1 and 16.
+The syntax is different according the used lock.
 
 * **/lock** (targetname) (locktype) for these 8 locks:
 
@@ -33,6 +33,11 @@ The syntax is different according the used lock, which is specified by a number 
 
 * **/lock** (targetname) (locktype) (r) for this lock: 9 Five Minutes
 
-   The **r** parameter can be used to allow automatic removal of the item when the lock timer runs out. 
+  The **r** parameter can be used to allow automatic removal of the item when the lock timer runs out. 
+
+* **/lock** (targetname) (locktype) (code) for this lock: 10 Combination
+
+  The code must be between 0 and 9999.
+
 
 (...)
