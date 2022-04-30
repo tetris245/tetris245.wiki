@@ -25,7 +25,7 @@ This command allows to add locks on all lockable items for yourself or another p
 
 It will not change the lock on already locked items. It will not work on another player for lover locks if you are not lover or owner of the specified player. It will not work on another player for owner locks if you are not owner of the specified player.
 
-The syntax is different according the used lock, at all concerned parameters (except the hint for locks with password) can be defined.
+The syntax is different according the used lock, as all concerned parameters (except the hint for locks with password) can be defined.
 
 * **/lock** (targetname) (locktype) for these 8 locks:
 
