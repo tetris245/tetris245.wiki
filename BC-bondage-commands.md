@@ -45,7 +45,7 @@ The syntax is different according the used lock, at all concerned parameters (ex
 
   The **r** parameter can be used to allow automatic removal of the item when the correct password is entered. 
 
-* **/lock ** (targetname) (locktype) (time) (h) (i) (r) for these locks:
+* **/lock** (targetname) (locktype) (time) (h) (i) (r) for these locks:
 
   13 Mistress Timer - 14 Lover Timer - 15 Owner Timer
 
@@ -57,7 +57,7 @@ The syntax is different according the used lock, at all concerned parameters (ex
 
   The **r** parameter can be used to allow automatic removal of the item when the lock timer runs out. 
 
-* **/lock ** (targetname) (locktype) (password) (time) (h) (i) (r) for this lock: 16 Timer Password
+* **/lock** (targetname) (locktype) (password) (time) (h) (i) (r) for this lock: 16 Timer Password
 
   The password must use only standard characters from the English alphabet. Its length is limited to 8 characters.
 
@@ -69,7 +69,7 @@ The syntax is different according the used lock, at all concerned parameters (ex
 
   The **r** parameter can be used to allow automatic removal of the item when the lock timer runs out.
   
-Note for the types 13 to 16:
+Note for the lock ****types 13 to 16:
 
 It is very important to respect the order of the parameters as indicated above. if you need to 'skip' the optional 'h' and/or 'i' parameters, just use another character than 'h' or 'i'.
 
