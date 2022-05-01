@@ -44,6 +44,6 @@ Several commands give a limited or extended help when you are helpless in the Bo
 
   This command can't remove items protected by owner or lover locks, except if you use it on yourself. It can't remove the slave collar.
 
-* (only in future version 1.3) **/unlock** (targetname) to remove all locks.
+* (only in future version 1.3) **/unlock** (targetname) (locktype) to remove all locks or only a specified type of lock on yourself or another player. The lock type is specified by a number between 1 and 16. 
 
-  This command can't remove owner or lover locks, except if you use it on yourself.
+  This command can't remove lover or owner locks, except if you use it on yourself or are the lover/owner.
