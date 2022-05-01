@@ -71,7 +71,7 @@ The syntax is different according the used lock, as all concerned parameters (ex
   
 **Note for the lock types 13 to 16:**
 
-It is very important to respect the order of the parameters as indicated above. if you need to 'skip' the optional 'h' and/or 'i' parameters, just use another character than 'h' or 'i'.
+It is very important to respect the order of the parameters as indicated above. If you need to 'skip' the optional 'h' and/or 'i' parameters, just use another character than 'h' or 'i'.
 
 Example for the lock type 16 with parameter 'r', but without the parameters 'h' and 'i':
 
