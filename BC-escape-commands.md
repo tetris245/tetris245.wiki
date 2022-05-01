@@ -24,13 +24,13 @@ Several commands give a limited or extended help when you are helpless in the Bo
 
   You will have 5 seconds to click on target and select area. If you are successful, the item will be removed, otherwise you need to retry. 
 
-  This command can't remove items protected by owner or lover locks, except if you use it on yourself.
+  This command can't remove items protected by lover or owner locks, except if you use it on yourself or are the lover/owner.
 
 ## Extended help
 
 * **/release** (targetname) to remove all bindings on a specified player.
 
-  This command can't remove items protected by owner or lover locks, except if you use it on yourself.
+  This command can't remove items protected by lover or owner locks, except if you use it on yourself or are the lover/owner.
 
 * **/solidity** (value) to change the solidity of your most current bindings. The value must be between 1 and 99. 
 
@@ -42,7 +42,7 @@ Several commands give a limited or extended help when you are helpless in the Bo
 
 * **/totalrelease** (targetname) to remove all bindings, collar, harness, chastity, toys on a specified player.
 
-  This command can't remove items protected by owner or lover locks, except if you use it on yourself. It can't remove the slave collar.
+  This command can't remove items protected by lover or owner locks, except if you use it on yourself or are the lover/owner. It can't remove the slave collar.
 
 * (only in future version 1.3) **/unlock** (targetname) (locktype) to remove all locks or only a specified type of lock on yourself or another player. The lock type is specified by a number between 1 and 16. 
 
