@@ -22,7 +22,7 @@ Several commands are related to animations in the game or game background:
 
   For an optimal using of both BCX and QAM features about backgrounds, it is recommended to **activate BCX before using the /background command**.
 
-* (only in future version 1.3) **/bg2** (number) to use the hidden Platform backgrounds. Number must be between 1 and 44. Use /bg2 0 to get the list of these backgrounds.
+* (only in future version 1.3) **/bg2** (number) to use the hidden Platform backgrounds. Number must be between 1 and 45. Use /bg2 0 to get the list of these backgrounds.
 
   You need to be administrator of the chat room to use this command.
   
