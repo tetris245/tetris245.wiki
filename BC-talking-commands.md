@@ -23,3 +23,5 @@ Several commands are related to talking:
   Always disable the current mode before enabling another mode!
 
 * **/whisper** (targetname) to set whisper target
+
+You can also use the moaner command (integrated in QAM since version 1.3)- see [BC fun commands](https://github.com/tetris245/tetris245/wiki/BC-fun-commands).
