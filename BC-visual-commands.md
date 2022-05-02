@@ -16,11 +16,9 @@ Several commands are related to animations in the game or game background:
 
   You need to be administrator of the chat room to use this command, which does not modify the limited list of backgrounds available in your private room (to play with NPC) or in the asylum. 
 
-  **Important tip for BCX users** (https://github.com/Jomshir98/bondage-club-extended)
+  **Note for BCX users** (https://github.com/Jomshir98/bondage-club-extended)
 
-  BCX automatically adds most of the hidden backgrounds and puts them after the standard backgrounds with the [Hidden] tag. However, it ignores the asylum backgrounds and a few hidden backgrounds, such as the hypnotic backgrounds. What is worse is the removal of the asylum backgrounds by BCX if you activate it after the /background command.
-
-  For an optimal using of both BCX and QAM features about backgrounds, it is recommended to **activate BCX before using the /background command**.
+  BCX automatically adds most of the hidden backgrounds and puts them after the standard backgrounds with the [Hidden] tag. However, it ignores the asylum backgrounds and a few hidden backgrounds, such as the hypnotic backgrounds. Since version 1.3 of QAM, you must always enable BCX before loging, otherwise you will get a crash. The positive side of this situation is that you will always have the maximum of non-platform backgrounds when using the /bg1 command, without risk to see removal of asylum backgrounds by BCX (what happened in previous versions when BCX was enabled after the command).
 
 * (only in future version 1.3) **/bg2** (number) to use the hidden Platform backgrounds. Number must be between 1 and 45. Use /bg2 0 to get the list of these backgrounds.
 
