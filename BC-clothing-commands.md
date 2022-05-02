@@ -43,7 +43,7 @@ These options need to be used before activating the script with /diaper start:
 * **/diaper setmess2** (value between 0 and 2) for mess level of chastity diapers. Default is 0 
 
 
-## The outfit command
+## Outfit command
 
 This command has several options:
 
