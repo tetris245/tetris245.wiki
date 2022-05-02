@@ -1,5 +1,7 @@
 Several commands are related to fun, pain and pleasure:
 
+## Simple commands
+
 * **/arousal** (valuehere) to change your arousal level, even with a locked meter.
 
   The value must be between 0 and 100. When the value is 100, you will have an orgasm, even if you are in deny mode.
@@ -7,3 +9,41 @@ Several commands are related to fun, pain and pleasure:
 * **/cum** to have directly an orgasm, even if you are in deny mode.
 
 * (only in future version 1.3) **/superdice** (sides) to roll a superdice. Sides can vary between 2 and 999999999.
+
+
+## Moaner command
+
+The moaner command corresponds to a scriot written by Myrhanda and maintained by Kimei - see https://github.com/kimei-nishimura/moaner Thanks for the permission :) - This script applies moans in your chat when you're horny and stimulated. It also makes you moan when you're made to orgasm, whatever you want to be discreet or not. 
+
+This command always requires one or two parameters:
+
+* **/moaner on** to start all parts of the moaner (Note: It is the default status when you log with QAM integrating The Moaner script)
+* **/moaner off** to stop all parts of the moaner
+* **/moaner help** to display the main moaner help text and the current moaner status
+
+* **/moaner profile** to display the profiles help
+* **/moaner profile** (profilename) to select a moaning profile (7 profiles are available: default,neko,fox,dog,mouse,wildFox,pig)
+
+* **/moaner verbose on** to make the script verbose
+* **/moaner verbose off** to make the script not verbose 
+
+It is also possible to only partially use this script:
+
+* **/moaner talk on** to start the talk moan (If you're vibed, you will moan while speaking)
+* **/moaner talk off** to stop the talk moan 
+
+* **/moaner orgasm on** to start the orgasm moan (You will moan while cumming)
+ /moaner orgasm off: stop the orgasm moan
+
+* **/moaner vibe on** to start the vibes moan (If your vibrator's setting changes, you will moan)
+* **/moaner vibe off** to stop the vibes moan
+
+* **/moaner spank on** to start the spank moan (You will moan while being spanked)
+* **/moaner spank off** to stop the spank moan
+
+All your changes are saved automatically, so your settings will be used the next time you log in. 
+
+
+
+
+
