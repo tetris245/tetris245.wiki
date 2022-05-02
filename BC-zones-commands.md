@@ -24,7 +24,7 @@ Several commands allow to access specific BC zones while bypassing day/status co
 
   Without parameter, you will play the normal game. Available parameters:
   *  devious to toggle deviouschallenge 
-  *  cheat to start with cheats (note: the cheats are based on an old version - it is planned to update them while making them more 'flexible', what requires several apart commands in stead of a global command)
+  *  cheat to start with cheats (note: the cheats are based on an old version - it is planned to update them while making them more 'flexible', what requires several apart commands instead of a global command)
 
 * **/patreoncheats** to access the patreon cheats screen inside the club 
 
