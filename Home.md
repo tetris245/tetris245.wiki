@@ -1,6 +1,6 @@
 Welcome to the Quick-AccessMenu 2.1 wiki!
 
-# Important tip for BCX users
+# Tip for BCX users
 
   **Always enable BCX before loging**, otherwise you will get a crash with the Moaner script (integrated in QAM since version 1.3).
 
