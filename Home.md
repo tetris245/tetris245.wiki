@@ -47,11 +47,9 @@ Associated with the /unrestrict command - see [BC misc commands](https://github.
 
 Important: You need to select the "Return to chatrooms on relog" case in the Immersion settings. It can also be useful to select the "Auto-remake rooms" case.
 
-This feature is not equivalent to a page refresh or a complete log out/in (as when you leave the club and log in again). It keeps the BCX and BCE addons enabled if they were active before using it. Your QAM (in future version 1.3) or BCE nickname is also preserved.
+This feature is not equivalent to a page refresh or a complete log out/in (as when you leave the club and log in again). It keeps the BCX and BCE addons enabled if they were active before using it. Your QAM or BCE nickname is also preserved.
 
 It is also different from the BCE autorelog feature as it bypasses the Relog screen. For this reason, the BCE relog function will fail when you use QAM. Just don't enable it in the BCE settings!
-
-Note: This command does not work in version 1.2, it will be fixed in version 1.3.
 
 * **AutoPatreonCheats** - This feature enables all the official cheats, except the college uniform cheat, no matter you use a full release or a beta version.
 
