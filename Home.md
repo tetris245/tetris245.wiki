@@ -39,7 +39,7 @@ This wiki will guide you in the exploration and using of these commands. It is s
 
 * **AutoConnect** - This feature is activated when you click on a chat room, even when the room is full. You will enter the room as soon as it possible, without need to wait that a slot is free in the room.
 
-* **AutoDisableValidation** (only in future version 1.3) - This feature neutralizes validation only for yourself, it means that other players will not see your real full appearance, except if they use QAM too.
+* **AutoDisableValidation** - This feature neutralizes validation only for yourself, it means that other players will not see your real full appearance, except if they use QAM too.
 
 Associated with the /unrestrict command - see [BC misc commands](https://github.com/tetris245/tetris245/wiki/BC-misc-commands), it allows to combine items that are normally incompatible, such as toys under the futuristic training belt for example. 
 
