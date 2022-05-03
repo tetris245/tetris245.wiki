@@ -28,9 +28,11 @@ Three commands are related to log in/out:
 
 The unrestrict command is the most powerful QAM command. Its main goal is to make possible what is normally impossible. So many limitations are removed that it gives you a goddess power. It exists also in a limited version (recommended to submissives) and an experimental version that tries to recreate the removed limitations.
 
+Note that this mode has an effect on the possible sexual actions, because it removes barriers.
+
 To quit the unrestrict mode, you need to make a page refresh or a complete log out/in (as when you leave the club and log in again). If you use the relog  command, you will stay in this special mode.
 
-* **/unrestrict soft** is the version for submissives (but can also be used by dommes).
+* **/unrestrict soft** is the limited version for submissives (but can also be used by dommes).
 
   It removes the conditions to use items, so you can for example add or remove a toy without removing panties and/or chastity belt.
 
@@ -41,3 +43,8 @@ To quit the unrestrict mode, you need to make a page refresh or a complete log o
      - special items such as suitcase, wooden maid tray, wooden paddle can be used on yourself (note: the only item that can't be used, even in urestrict mode, is the Sleeping Pill)
      - when blindfolded, you still can use the examine feature, except if you have selected the Total sensory deprivation setting.
 
+* **/unrestrict total** is the full version for dommes (especially the switches).
+
+  Besides the /unrestrict soft effects, it allows to be domme and submissive at the same time, so you can act like an unbound person while being bound, and there are so many possibilities: change the item settings, bind other players, remove your bindings, etc...
+
+* **/unrestrict reset** is the experimental version that tries to recreate the limitations removed by the /unrestrict soft and /unrestrict total commands.
