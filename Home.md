@@ -39,6 +39,10 @@ This wiki will guide you in the exploration and using of these commands. It is s
 
 * **AutoConnect** - This feature is activated when you click on a chat room, even when the room is full. You will enter the room as soon as it possible, without need to wait that a slot is free in the room.
 
+* **AutoDisableValidation** (only in future version 1.3) - This feature neutralizes validation only for yourself, it means that other players will not see your real full appearance, except if they use QAM too.
+
+Combined with the /unrestrict command - see [BC misc commands](https://github.com/tetris245/tetris245/wiki/BC-misc-commands), it allows to combine items that are normally incompatible, such as toys under the futuristic training belt for example. 
+
 * **AutoRelog** - This feature is activated when you are disconnected from the server. The relog is automatic and bypasses the Relog screen, so no need to enter your data again! It is also used by the /relog command - see [BC misc commands](https://github.com/tetris245/tetris245/wiki/BC-misc-commands).
 
 Important: You need to select the "Return to chatrooms on relog" case in the Immersion settings. It can also be useful to select the "Auto-remake rooms" case.
@@ -48,10 +52,6 @@ This feature is not equivalent to a page refresh or a complete log out/in (as wh
 It is also different from the BCE autorelog feature as it bypasses the Relog screen. For this reason, the BCE relog function will fail when you use QAM. Just don't enable it in the BCE settings!
 
 Note: This command does not work in version 1.2, it will be fixed in version 1.3.
-
-* **AutoDisableValidation** (only in future version 1.3) - This feature neutralizes validation only for yourself, it means that other players will not see your real full appearance, except if they use QAM too.
-
-Combined with the /unrestrict command - see [BC misc commands](https://github.com/tetris245/tetris245/wiki/BC-misc-commands), it allows to combine items that are normally incompatible, such as toys under the futuristic training belt for example. 
 
 * **AutoPatreonCheats** - This feature enables all the official cheats, except the college uniform cheat, no matter you use a full release or a beta version.
 
