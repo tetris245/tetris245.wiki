@@ -12,7 +12,7 @@ Most of QAM features are controlled by commands that you can use only in a chat 
 
 Type first **/help** to get the complete list of available commands.
 
-This wiki will guide you in the exploration and using of these commands. It is structured in the same way as the help command:
+This wiki will guide you in the exploration and using of these commands. It is structured in the same way as the help command in future version 1.3:
 
 * [BC bondage commands](https://github.com/tetris245/tetris245/wiki/BC-bondage-commands)
 
@@ -37,7 +37,24 @@ This wiki will guide you in the exploration and using of these commands. It is s
 
 ## Other features
 
+* **AutoConnect** - this feature is activated when you click on a chat room, even when the room is full. You will enter the room as soon as it possible, without need to wait that a slot is free in the room.
+
+* **AutoRelog** - this feature is activated when you are disconnected from the server. The relog is automatic and bypasses the Relog screen, so no need to enter your data again! 
+
+Important: You need to select the "Return to chatrooms on relog" case in the Immersion settings. It can also be useful to select the "Auto-remake rooms" case.
+
+This feature is not equivalent to a page refresh or a complete log out/in (as when you leave the club and log in again). It keeps the BCX and BCE addons enabled if they were active before using it. Your QAM (in future version 1.3) or BCE nickname is also preserved.
+
+It is also different from the BCE autorelog feature as it bypasses the Relog screen. For this reason, the BCE relog function will fail when you use QAM. Just don't enable it in the BCE settings!
+
+Note: This command does not work in version 1.2, it will be fixed in version 1.3.
+
+* **AutoDisable Validation** (only in future version 1.3) - this feature neutralizes validation only for yourself, it means that other players will not see your real full appearance, except if they use QAM too.
+
 (...)
+
+Combined with the /unrestrict command, it allows to combine items that are normally incompatible, such as toys under the futuristic training belt for example. 
+
 
 
 
