@@ -19,8 +19,6 @@ Several commands are related to bondage:
 
 ## Lock command
 
-(only in future version 1.3)
-
 This command allows to add locks on all lockable items for yourself or another player. The lock type is specified by a number between 1 and 16.
 
 It will not change the lock on already locked items. It will not work on another player for lover locks if you are not lover or owner of the specified player. It will not work on another player for owner locks if you are not owner of the specified player.
