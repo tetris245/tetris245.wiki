@@ -39,7 +39,7 @@ This wiki will guide you in the exploration and using of these commands. It is s
 
 * **AutoConnect** - this feature is activated when you click on a chat room, even when the room is full. You will enter the room as soon as it possible, without need to wait that a slot is free in the room.
 
-* **AutoRelog** - this feature is activated when you are disconnected from the server. The relog is automatic and bypasses the Relog screen, so no need to enter your data again! 
+* **AutoRelog** - this feature is activated when you are disconnected from the server. The relog is automatic and bypasses the Relog screen, so no need to enter your data again! It is also used by the /relog command.
 
 Important: You need to select the "Return to chatrooms on relog" case in the Immersion settings. It can also be useful to select the "Auto-remake rooms" case.
 
@@ -51,9 +51,11 @@ Note: This command does not work in version 1.2, it will be fixed in version 1.3
 
 * **AutoDisable Validation** (only in future version 1.3) - this feature neutralizes validation only for yourself, it means that other players will not see your real full appearance, except if they use QAM too.
 
+Combined with the /unrestrict command - see [BC misc commands](https://github.com/tetris245/tetris245/wiki/BC-misc-commands), it allows to combine items that are normally incompatible, such as toys under the futuristic training belt for example. 
+
 (...)
 
-Combined with the /unrestrict command, it allows to combine items that are normally incompatible, such as toys under the futuristic training belt for example. 
+
 
 
 
