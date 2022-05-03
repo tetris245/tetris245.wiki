@@ -12,7 +12,7 @@ Most of QAM features are controlled by commands that you can use only in a chat 
 
 Type first **/help** to get the complete list of available commands.
 
-This wiki will guide you in the exploration and using of these commands. It is structured in the same way as the help command in future version 1.3:
+This wiki will guide you in the exploration and using of these commands. It is structured in the same way as the help command since version 1.3:
 
 * [BC bondage commands](https://github.com/tetris245/tetris245/wiki/BC-bondage-commands)
 
