@@ -16,7 +16,7 @@ Several commands allow to access specific BC zones while bypassing day/status co
 
   You need to click on the maid in the Maid Quarters for the cleaning, drinks and rhythm games.
 
-* (only in future version 1.3) **/ggts** (minutes) (level) to enter ggts training in asylum at some level for a specified time. More than 180 minutes is possible. Level must be between 1 and 6.
+* **/ggts** (minutes) (level) to enter ggts training in asylum at some level for a specified time. More than 180 minutes is possible. Level must be between 1 and 6.
 
 * **/keydeposit** (hours) to keep your keys safe in the vault. More than 7 days (168 hours) is possible.
 
@@ -30,10 +30,10 @@ Several commands allow to access specific BC zones while bypassing day/status co
 
   Note: After booting, all the official cheats are automatically enabled, except the college uniform cheat, no matter you use a full release or a beta version. 
 
-* (only in future version 1.3) **/prison** (minutes) to stay in Pandora prison for a specified time. More than 60 minutes is possible.
+* **/prison** (minutes) to stay in Pandora prison for a specified time. More than 60 minutes is possible.
 
 * **/store** to leave chatroom and go to store. You will be able to see and buy hidden items.
  
-* **/timercell** (minutes) to stay randomly tied in the isolation cell. More than 60 minutes is possible.
+* **/timercell** (minutes) to stay in the isolation cell. More than 60 minutes is possible.
 
-  Note: The random bondage will be removed in version 1.3. Tip: use bondage commands before!
+  Note: The random bondage has be removed since version 1.3. Tip: use bondage commands before!
