@@ -10,7 +10,7 @@ Several commands give a limited or extended help when you are helpless in the Bo
 
   The item will reappear if you leave the current chat room and enter another room, or when relogging.
 
-* (only in future version 1.3) **/friendlist** to have access to friendlist inside a chat room, with clickable links during 15 seconds.
+* **/friendlist** to have access to friendlist inside a chat room, with clickable links during 15 seconds.
 
   Note: it's also a way to leave the current room, even if it is locked or your bondage prevents this action!
 
@@ -44,6 +44,6 @@ Several commands give a limited or extended help when you are helpless in the Bo
 
   This command can't remove items protected by lover or owner locks, except if you use it on yourself or are the lover/owner. It can't remove the slave collar.
 
-* (only in future version 1.3) **/unlock** (targetname) (locktype) to remove all locks or only a specified type of lock on yourself or another player. The lock type is specified by a number between 1 and 16. 
+* **/unlock** (targetname) (locktype) to remove all locks or only a specified type of lock on yourself or another player. The lock type is specified by a number between 1 and 16. 
 
   This command can't remove lover or owner locks, except if you use it on yourself or are the lover/owner.
