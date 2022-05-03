@@ -6,7 +6,7 @@ Two help commands are available:
 
 * **/help** to display the list of QAM commands
   
-  (only in future version 1.3) Syntax becomes /help (category). Available categories: bondage, character, clothing, escape, misc, pleasure, talking, visual, zones.
+  (only in future version 1.3) Syntax becomes /help (category). Available categories: bondage, character, clothing, escape, fun, misc, pleasure, talking, visual, zones.
 
 ## Log commands
 
