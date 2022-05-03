@@ -10,9 +10,7 @@ Several commands are related to animations in the game or game background:
 
   Note: These anims are based and/or inspired by the BCE addon https://sidiousious.gitlab.io/bce/ - the name anim2 has been choosen to avoid conflict with this addon. The QAM anims are launched by a command, they are not triggered by a specific action or word.
 
-* **/background** to extend the list of backgrounds that can be used to create or change a chat room in the main part of the game. It includes the asylum backgrounds and many hidden backgrounds such as the Pandora backgrounds. However, the Platform backgrounds can't be used with this command.
-
-  Note: This command will be renamed **/bg1** in version 1.3.
+* **/bg1** to extend the list of backgrounds that can be used to create or change a chat room in the main part of the game. It includes the asylum backgrounds and many hidden backgrounds such as the Pandora backgrounds. However, the Platform backgrounds can't be used with this command.
 
   You need to be administrator of the chat room to use this command, which does not modify the limited list of backgrounds available in your private room (to play with NPC) or in the asylum. 
 
@@ -20,7 +18,7 @@ Several commands are related to animations in the game or game background:
 
   BCX automatically adds most of the hidden backgrounds and puts them after the standard backgrounds with the [Hidden] tag. However, it ignores the asylum backgrounds and a few hidden backgrounds, such as the hypnotic backgrounds. Since version 1.3 of QAM, you must always enable BCX before loging, otherwise you will get a crash. The positive side of this situation is that you will always have the maximum of non-platform backgrounds when using the /bg1 command, without risk to see removal of asylum backgrounds by BCX (what happened in previous versions when BCX was enabled after the command).
 
-* (only in future version 1.3) **/bg2** (number) to use the hidden Platform backgrounds. Number must be between 1 and 45. Use /bg2 0 to get the list of these backgrounds.
+* **/bg2** (number) to use the hidden Platform backgrounds. Number must be between 1 and 45. Use /bg2 0 to get the list of these backgrounds.
 
   You need to be administrator of the chat room to use this command.
   
