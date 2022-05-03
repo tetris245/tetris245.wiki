@@ -1,11 +1,12 @@
 Welcome to the Quick-AccessMenu 2.1 wiki!
 
-# Tip for BCX and BCE users
+## Tip for BCX and BCE users
 
   **Always enable BCX and BCE before loging**, otherwise you will get a BCX crash with the Moaner script (integrated in QAM since version 1.3) or some BCE features will not work correctly when this script is enabled.
 
 
-# Features with commands
+
+## Features with commands
 
 Most of QAM features are controlled by commands that you can use only in a chat room.
 
@@ -34,7 +35,7 @@ This wiki will guide you in the exploration and using of these commands. It is s
 * [BC zones commands](https://github.com/tetris245/tetris245/wiki/BC-zones-commands)
 
 
-# Other features
+## Other features
 
 (...)
 
