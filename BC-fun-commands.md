@@ -15,6 +15,8 @@ Several commands are related to fun, pain and pleasure:
 
 The moaner command corresponds to a script written by Myrhanda and maintained by Kimei - see https://github.com/kimei-nishimura/moaner Thanks for the permission :) - This script applies moans in your chat when you're horny and stimulated. It also makes you moan when you're made to orgasm, whatever you want to be discreet or not. 
 
+Note: In version 1.3, some characters of the moans are not correctly displayed. It will be fixed in future version 1.4.
+
 This command always requires one or two parameters:
 
 * **/moaner on** to start all parts of the moaner (Note: It is the default status when you log with QAM integrating The Moaner script)
