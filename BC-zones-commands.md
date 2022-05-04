@@ -36,4 +36,4 @@ Several commands allow to access specific BC zones while bypassing day/status co
  
 * **/timercell** (minutes) to stay in the isolation cell. More than 60 minutes is possible.
 
-  Note: The random bondage has be removed since version 1.3. Tip: use bondage commands before!
+  Note: The random bondage part has been removed since version 1.3. Tip: use bondage commands before!
