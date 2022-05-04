@@ -8,7 +8,7 @@ Two help commands are available:
 
 ## Log commands
 
-Three commands are related to log in/out:
+Two commands are related to log in/out:
 
 * **/login**  (accountname) (password) to log in another account corresponding to another character
 
