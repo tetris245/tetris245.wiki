@@ -37,11 +37,11 @@ This wiki will guide you in the exploration and using of these commands. It is s
 
 ## Other features
 
-* **AutoConnect** - This feature is activated when you click on a chat room, even when the room is full. You will enter the room as soon as it possible, without need to wait that a slot is free in the room.
-
 * **AutoDisableValidation** - This feature neutralizes validation only for yourself, it means that other players will not see your real full appearance, except if they use QAM too.
 
 Associated with the /unrestrict command - see [BC misc commands](https://github.com/tetris245/tetris245/wiki/BC-misc-commands), it allows to combine items that are normally incompatible, such as toys under the futuristic training belt for example. 
+
+* **AutoJoin** - This feature is activated when you click on a chat room, even when the room is full. You will enter the room as soon as it possible, without need to wait that a slot is free in the room.
 
 * **AutoRelog** - This feature is activated when you are disconnected from the server. The relog is automatic and bypasses the Relog screen, so no need to enter your data again! It is also used by the /relog command - see [BC misc commands](https://github.com/tetris245/tetris245/wiki/BC-misc-commands).
 
