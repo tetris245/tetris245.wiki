@@ -43,6 +43,10 @@ Associated with the /unrestrict command - see [BC misc commands](https://github.
 
 * **AutoJoin** - This feature is activated when you click on a chat room, even when the room is full. You will enter the room as soon as it possible, without need to wait that a slot is free in the room.
 
+* **AutoPatreonCheats** - This feature enables all the official cheats, except the college uniform cheat, no matter you use a full release or a beta version.
+
+You can change the settings by using the /patreoncheats command - see [BC zones commands](https://github.com/tetris245/tetris245/wiki/BC-zones-commands)
+
 * **AutoRelog** - This feature is activated when you are disconnected from the server. The relog is automatic and bypasses the Relog screen, so no need to enter your data again! It is also used by the /relog command - see [BC misc commands](https://github.com/tetris245/tetris245/wiki/BC-misc-commands).
 
 Important: You need to select the "Return to chatrooms on relog" case in the Immersion settings. It can also be useful to select the "Auto-remake rooms" case.
@@ -50,10 +54,6 @@ Important: You need to select the "Return to chatrooms on relog" case in the Imm
 This feature is not equivalent to a page refresh or a complete log out/in (as when you leave the club and log in again). It keeps the BCX and BCE addons enabled if they were active before using it. Your QAM or BCE nickname is also preserved.
 
 It is also different from the BCE autorelog feature as it bypasses the Relog screen. For this reason, the BCE relog function will fail when you use QAM. Just don't enable it in the BCE settings!
-
-* **AutoPatreonCheats** - This feature enables all the official cheats, except the college uniform cheat, no matter you use a full release or a beta version.
-
-You can change the settings by using the /patreoncheats command - see [BC zones commands](https://github.com/tetris245/tetris245/wiki/BC-zones-commands).
 
 * **AutoPictures+VideosInChat** - This feature allows to post pictures and YouTube videos inside a chat room, you just need to post the link, which will be converted into the corresponding picture or video.
 
