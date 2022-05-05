@@ -47,6 +47,10 @@ Associated with the /unrestrict command - see [BC misc commands](https://github.
 
 You can change the settings by using the /patreoncheats command - see [BC zones commands](https://github.com/tetris245/tetris245/wiki/BC-zones-commands)
 
+* **AutoPictures+VideosInChat** - This feature allows to post pictures and YouTube videos inside a chat room, you just need to post the link, which will be converted into the corresponding picture or video.
+
+Note: If the chat input zone becomes 'invisible' (black with a white theme, white with a black theme), change the zoom of the page to get a normal input zone back.
+
 * **AutoRelog** - This feature is activated when you are disconnected from the server. The relog is automatic and bypasses the Relog screen, so no need to enter your data again! It is also used by the /relog command - see [BC misc commands](https://github.com/tetris245/tetris245/wiki/BC-misc-commands).
 
 Important: You need to select the "Return to chatrooms on relog" case in the Immersion settings. It can also be useful to select the "Auto-remake rooms" case.
@@ -55,9 +59,7 @@ This feature is not equivalent to a page refresh or a complete log out/in (as wh
 
 It is also different from the BCE autorelog feature as it bypasses the Relog screen. For this reason, the BCE relog function will fail when you use QAM. Just don't enable it in the BCE settings!
 
-* **AutoPictures+VideosInChat** - This feature allows to post pictures and YouTube videos inside a chat room, you just need to post the link, which will be converted into the corresponding picture or video.
 
-Note: If the chat input zone becomes 'invisible' (black with a white theme, white with a black theme), change the zoom of the page to get a normal input zone back.
 
 
 
