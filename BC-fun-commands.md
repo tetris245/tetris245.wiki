@@ -31,17 +31,17 @@ This command always requires one or two parameters:
 
 It is also possible to only partially use this script:
 
-* **/moaner talk on** to start the talk moan (If you're vibed, you will moan while speaking)
-* **/moaner talk off** to stop the talk moan 
-
 * **/moaner orgasm on** to start the orgasm moan (You will moan while cumming)
  /moaner orgasm off: stop the orgasm moan
 
-* **/moaner vibe on** to start the vibes moan (If your vibrator's setting changes, you will moan)
-* **/moaner vibe off** to stop the vibes moan
-
 * **/moaner spank on** to start the spank moan (You will moan while being spanked)
 * **/moaner spank off** to stop the spank moan
+
+* **/moaner talk on** to start the talk moan (If you're vibed, you will moan while speaking)
+* **/moaner talk off** to stop the talk moan 
+
+* **/moaner vibe on** to start the vibes moan (If your vibrator's setting changes, you will moan)
+* **/moaner vibe off** to stop the vibes moan
 
 All your changes are saved automatically, so your settings will be used the next time you log in. 
 
