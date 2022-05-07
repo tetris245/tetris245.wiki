@@ -12,6 +12,8 @@ Several commands are related to talking:
 
 * **/gagtalk** to enable/disable decoding of gagged people talking
 
+* **/moaner** to apply specific moans when you're horny and stimulated. More info in [BC fun commands](https://github.com/tetris245/tetris245/wiki/BC-fun-commands).
+
 * **/talkbaby** to enable/disable talking like a baby
 
   Do not enable this mode when the talkgag light or heavy mode is activated, first disable the talkgag light/heavy mode.
@@ -24,4 +26,3 @@ Several commands are related to talking:
 
 * **/whisper** (targetname) to set whisper target
 
-You can also use the moaner command (integrated in QAM since version 1.3)- see [BC fun commands](https://github.com/tetris245/tetris245/wiki/BC-fun-commands).
