@@ -29,6 +29,8 @@ This command always requires one or two parameters:
 * **/moaner verbose on** to make the script verbose
 * **/moaner verbose off** to make the script not verbose 
 
+When verbose is off, /moaner help will not display the status and the other /moaner commands will be executed without displaying a message.
+
 It is also possible to only partially use this script:
 
 * **/moaner orgasm on** to start the orgasm moan (You will moan while cumming)
