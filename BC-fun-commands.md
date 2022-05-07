@@ -23,7 +23,7 @@ This command always requires one or two parameters:
 * **/moaner off** to stop all parts of the moaner
 
 * **/moaner help** to display the main moaner help text and the current moaner status (in future version 1.4: only the help)
-* (only in future version 1.4) **/moaner status** to display the current status and parameters of the moaner script
+* (only in future version 1.4) **/moaner status** to display the current status of the moaner script
 
 * **/moaner profile** to display the profiles help
 * **/moaner profile** (profilename) to select a moaning profile (7 profiles are available: default,neko,fox,dog,mouse,wildFox,pig)
