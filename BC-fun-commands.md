@@ -32,7 +32,7 @@ This command always requires one or two parameters:
 It is also possible to only partially use this script:
 
 * **/moaner orgasm on** to start the orgasm moan (You will moan while cumming)
-* **/moaner orgasm off**: stop the orgasm moan
+* **/moaner orgasm off** to stop the orgasm moan
 
 * **/moaner spank on** to start the spank moan (You will moan while being spanked)
 * **/moaner spank off** to stop the spank moan
