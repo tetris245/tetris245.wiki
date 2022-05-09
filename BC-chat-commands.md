@@ -14,8 +14,9 @@ Several commands give extra features in the chat room:
 
 * **/profile** (targetname) to have direct access to the profile description of any player in the chat room
 
-* **/search** (areaname) to open room search when you are in a chat room. You must specify the area (club, larp or asylum). 
+* **/search** (areaname) to open room search when you are in a chat room. 
+
+  You must specify the area (club, larp or asylum) - larp will give the same results as club.
 
   You have 15 seconds to enter a new room, otherwise the search screen will disappear and you will go back to the current chat room.
 
-  Larp will give the same results than club.
