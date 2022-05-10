@@ -20,9 +20,9 @@ Two commands are related to your inventory:
 
 **Important note for BCE users**
 
-  The QAM /name command can be combined with the similar BCE feature but
-  - a previous QAM name will be displayed by BCE as "Official name", what can be source of confusion (but also of fun in rp)
-  - avoid to use numbers in the QAM name, because it can lead to removal of numbers by BCE and even 'undefined' name after a soft relog. This problem will be resolved when BCE will accept numbers in the nickname.
+  The QAM /name command can be combined with the similar BCE feature but it is recommended to enable BCE before loging and using the QAM command. 
+
+  When BCE is enabled after loging. a previous QAM name will be displayed by BCE as "Official name", what can be source of confusion (but also of fun in rp). 
 
 ## Roles commands
 
