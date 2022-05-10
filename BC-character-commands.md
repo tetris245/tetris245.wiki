@@ -20,7 +20,7 @@ Two commands are related to your inventory:
 
 **Important note for BCE users**
 
-  The QAM /name command can be combined with the similar BCE feature but it is recommended to enable BCE before loging and using the QAM command. 
+  This command can be combined with the similar BCE feature but it is recommended to enable BCE before loging and using /name. 
 
   When BCE is enabled after loging. a previous QAM name will be displayed by BCE as "Official name", what can be source of confusion (but also of fun in rp). 
 
