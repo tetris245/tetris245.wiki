@@ -2,8 +2,9 @@ Welcome to the Quick-AccessMenu 2.1 wiki!
 
 ## Tip for BCX and BCE users
 
-  **Always enable BCX and BCE before loging**, otherwise you will get a BCX crash with the Moaner script (integrated in QAM since version 1.3) or some BCE features will not work correctly when this script is enabled.
+  **Always enable BCX before loging**, otherwise you will get a BCX crash with the Moaner script (integrated in QAM since version 1.3).
 
+  It is also recommended for the BCE addon, but optionally.
 
 
 ## Features with commands
