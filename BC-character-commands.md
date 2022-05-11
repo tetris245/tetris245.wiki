@@ -11,14 +11,15 @@ Two commands are related to your inventory:
    A warning is included, you need to confirm with /resetinventory yes
 
 ## Name command 
- 
-* **/name** (newnamehere) to change the name of your character in most chat messages corresponding to your actions.
+**Will work only in future version 1.4 with R80 and higher**
+
+* **/name** (newnamehere) to change the nickname of your character in most chat messages corresponding to your actions. 
 
   Normal characters (also from non-English alphabets), numbers and spaces are accepted by this command.
 
-  The new name will be preserved after a manual or automatic relog, but not after a page refresh or a complete log out/in (as when you leave the club and log in again). 
+  The new nickname will be preserved after a manual or automatic relog, but not after a page refresh or a complete log out/in (as when you leave the club and log in again), except if you have saved it by going in the title menu.
 
-  Note: In future version 1.4, it will actually change the nickname instead of the name. This change is temporary, except if you go in the title menu to save it. 
+  So, you can use this command to temporarily or definitely change your nickname.
  
 ## Roles commands
 
