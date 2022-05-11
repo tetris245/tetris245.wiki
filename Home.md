@@ -6,6 +6,7 @@ Welcome to the Quick-AccessMenu 2.1 wiki!
 
   It is also recommended for the BCE addon to get an optimal using of its features.
 
+  Note: The crash issue will be fixed in future version 1.4.
 
 ## Features with commands
 
