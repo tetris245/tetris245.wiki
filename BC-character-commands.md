@@ -16,16 +16,10 @@ Two commands are related to your inventory:
 
   Normal characters (also from non-English alphabets), numbers and spaces are accepted by this command.
 
-  The new name will be preserved after a manual or automatic relog, but not after a page refresh or a complete log out/in (as when you leave the club and log in again).
+  The new name will be preserved after a manual or automatic relog, but not after a page refresh or a complete log out/in (as when you leave the club and log in again). 
 
-  Note: In future version 1.4, it will actually change the nickname instead of the name.
-
-**Important note for BCE users**
-
-  This command can be combined with the similar BCE feature but it is recommended to enable BCE before loging and using /name. 
-
-  When BCE is enabled after loging. a previous QAM name will be displayed by BCE as "Official name", what can be source of confusion (but also of fun in rp). 
-
+  Note: In future version 1.4, it will actually change the nickname instead of the name. This change is temporary, except if you go in the title menu to save it. 
+ 
 ## Roles commands
 
 Four commands are related to the roles you want to play or quit in the Bondage Club, the changes can be checked in your profile:
