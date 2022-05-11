@@ -18,6 +18,8 @@ Two commands are related to your inventory:
 
   The new name will be preserved after a manual or automatic relog, but not after a page refresh or a complete log out/in (as when you leave the club and log in again).
 
+  Note: In future version 1.4, it will actually change the nickname instead of the name.
+
 **Important note for BCE users**
 
   This command can be combined with the similar BCE feature but it is recommended to enable BCE before loging and using /name. 
