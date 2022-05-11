@@ -20,7 +20,9 @@ Two commands are related to your inventory:
   The new nickname will be preserved after a manual or automatic relog, but not after a page refresh or a complete log out/in (as when you leave the club and log in again), except if you have saved it by going in the title menu.
 
   So, you can use this command to temporarily or definitely change your nickname.
- 
+
+  Note: You can also directly use the BC feature, without being limited to standard characters from the English alphabet and spaces!
+
 ## Roles commands
 
 Four commands are related to the roles you want to play or quit in the Bondage Club, the changes can be checked in your profile:
