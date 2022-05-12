@@ -19,7 +19,7 @@ Two commands are related to your inventory:
 
   The new nickname will be preserved after a manual or automatic relog, but not after a page refresh or a complete log out/in (as when you leave the club and log in again), which will reinstall the normal nickname.
 
-  If you want to make the change definitive, you need to use the title menu with the advantage that you will not be limited to standard characters from the English alphabet and spaces! Also appropriate messages have been added to this BC feature.
+  If you want to make the change definitive, you need to use the title menu with the advantage that you will not be limited to standard characters from the English alphabet and spaces! 
 
 ## Roles commands
 
