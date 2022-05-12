@@ -47,3 +47,5 @@ Several commands give a limited or extended help when you are helpless in the Bo
 * **/unlock** (targetname) (locktype) to remove all locks or only a specified type of lock on yourself or another player. The lock type is specified by a number between 1 and 16. 
 
   This command can't remove lover or owner locks, except if you use it on yourself or are the lover/owner.
+
+Note: The /unrestrict command can also help you to escape - see [BC misc commands](https://github.com/tetris245/tetris245/wiki/BC-misc-commands).
