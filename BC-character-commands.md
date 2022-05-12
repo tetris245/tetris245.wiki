@@ -13,15 +13,13 @@ Two commands are related to your inventory:
 ## Name command 
 **Will work only in future version 1.4 with R80 and higher**
 
-* **/name** (newnamehere) to change the nickname of your character in most chat messages corresponding to your actions. 
+* **/name** (newnamehere) to temporarily change the nickname of your character in most chat messages corresponding to your actions. 
 
   Normal characters (also from non-English alphabets), numbers and spaces are accepted by this command.
 
-  The new nickname will be preserved after a manual or automatic relog, but not after a page refresh or a complete log out/in (as when you leave the club and log in again), except if you have saved it by going in the title menu.
+  The new nickname will be preserved after a manual or automatic relog, but not after a page refresh or a complete log out/in (as when you leave the club and log in again), which will reinstall the normal nickname.
 
-  So, you can use this command to temporarily or definitely change your nickname.
-
-  Note: You can also directly use the BC feature, without being limited to standard characters from the English alphabet and spaces!
+  If you want to make the change definitive, you need to use the title menu with the advantage that you will not be limited to standard characters from the English alphabet and spaces! Also appropriate messages have been added to this BC feature.
 
 ## Roles commands
 
