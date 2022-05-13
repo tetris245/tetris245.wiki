@@ -10,7 +10,7 @@ Two commands are related to your inventory:
 
    A warning is included, you need to confirm with /resetinventory yes
 
-## Name command 
+## Name commands 
 **Will work only in future version 1.4 with R80 and higher**
 
 * **/name** (newnamehere) to temporarily change the nickname of your character in most chat messages corresponding to your actions. 
@@ -19,7 +19,9 @@ Two commands are related to your inventory:
 
   The new nickname will be preserved after a manual or automatic relog, but not after a page refresh or a complete log out/in (as when you leave the club and log in again), which will reinstall the normal nickname.
 
-  If you want to make the change definitive, you need to use the title menu with the advantage that you will not be limited to standard characters from the English alphabet and spaces! 
+* **/savename** to give a definitive status to a temporary nickname
+
+  After using of this command, your new nickname will not be lost after a page refresh or a complete log out/in.
 
 ## Roles commands
 
