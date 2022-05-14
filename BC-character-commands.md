@@ -19,6 +19,8 @@ Two commands are related to your inventory:
 
   The new nickname will be preserved after a manual or automatic relog, but not after a page refresh or a complete log out/in (as when you leave the club and log in again), which will reinstall the normal nickname.
 
+  Note: To preserve a temporary nickname, don't use the title menu if you want to change your title, but use the /title command (see below).
+
 * **/savename** to give a definitive status to a temporary nickname
 
   After using of this command, your new nickname will not be lost after a page refresh or a complete log out/in.
@@ -72,3 +74,15 @@ Two commands allow to increase your stats in the game, the changes can be checke
 * **/money** (valuehere) to change the value corresponding to the money you own. 
 
   Value can be positive or negative, but in the last case, you will not be able to buy new clothes or items, you will need to work to pay your debts and get enough money to get new things in the shop.
+
+## Title command 
+**Will work only in future version 1.4 with R80 and higher**
+
+* **/title** (newtitlehere) to choose a new title without using the title menu, when you want to preserve a temporary nickname. The change can be checked in your profile.
+
+   Only a few titles can be used without satisfying conditions: Angel, Bunny, Demon, Doll, Foxy, Kitten, Puppy, Succubus, Switch.
+
+   This command will also work in the future for the conditional titles, by handling the conditions.
+
+  
+
