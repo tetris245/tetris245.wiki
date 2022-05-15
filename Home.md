@@ -37,8 +37,8 @@ This wiki will guide you in the exploration and using of these commands. It is s
 * [BC zones commands](https://github.com/tetris245/tetris245/wiki/BC-zones-commands)
 
 Note: Several commands require to specify a targetname. 
-- It is normally the Player name, but in future version 1.4, it will also be possible to specify the current nickname.
-- These commands will fail if the targetname includes spaces. It is recommended that each player has at least his name or his nickname without spaces.
+- It is normally the character name, but in future version 1.4, it will also be possible to specify the current nickname.
+- These commands will fail if the targetname includes spaces. It is recommended that each character has at least his name or his nickname without spaces.
 
 ## Other features
 
