@@ -80,9 +80,16 @@ Two commands allow to increase your stats in the game, the changes can be checke
 
 * **/title** (newtitlehere) to choose a new title without using the title menu, when you want to preserve a temporary nickname. The change can be checked in your profile.
 
+  You will find below the titles that will be accepted, it's the official name in BC code, not the displayed title in many cases.
+
   By default, the 10 following titles can be used: Angel, Bunny, Demon, Doll, Foxy, Kitten, Patron, Puppy, Succubus, Switch.
 
-  If you use the /maxstatistics command, these titles become accessible: Baby, BondageBaby, CollegeStudent, DL (for Diaper Lover), Duchess, Houdini, LadyLuck, LittleOne, Nawashi.
+  If you use the /maxstatistics command, these titles become accessible: 
+  - Baby, BondageBaby, CollegeStudent, DL (for Diaper Lover), Duchess, Houdini, LadyLuck, LittleOne, Nawashi
+  - InfilrationSuperspy (because your Infiltration skill has been increased to 10)
+  - PonyAlicorn (because your Dressage skill has been increased to 10)
+  - PonyFoal (because you have both Dressage skill and ABDL reputation at least equal to 1)
+  
 
  (...)
 
