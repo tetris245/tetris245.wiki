@@ -91,6 +91,7 @@ Two commands allow to increase your stats in the game, the changes can be checke
   - PonyFoal (because you have both Dressage skill and ABDL reputation at least equal to 1)
   
   If you use the /roleplay command, you will have access to other titles (not all at the same time, as it is linked to the choosen role):
+  - ClubSlave, BondageMaid, HeadMaid, Mistress, 
 
  (...)
 
