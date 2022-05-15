@@ -86,7 +86,7 @@ Two commands allow to increase your stats in the game, the changes can be checke
 
   If you use the /maxstatistics command, these titles become accessible: 
   - Baby, BondageBaby, CollegeStudent, DL (for Diaper Lover), Duchess, Houdini, LadyLuck, LittleOne, Nawashi
-  - InfilrationSuperspy (because your Infiltration skill has been increased to 10) - note: one't' is missing in BC code
+  - InfilrationSuperspy (because your Infiltration skill has been increased to 10) - note: one 't' is missing in BC code
   - PonyAlicorn (because your Dressage skill has been increased to 10)
   - PonyFoal (because you have both Dressage skill and ABDL reputation at least equal to 1)
   
