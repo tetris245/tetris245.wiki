@@ -82,7 +82,7 @@ Two commands allow to increase your stats in the game, the changes can be checke
 
   By default, the 10 following titles can be used: Angel, Bunny, Demon, Doll, Foxy, Kitten, Patron, Puppy, Succubus, Switch.
 
-  If you use the /maxstatistics command, these titles become acessible: Baby, BondageBaby, CollegeStudent, DL (for Diaper Lover), Duchess, Houdini, LadyLuck, LittleOne, Nawashi.
+  If you use the /maxstatistics command, these titles become accessible: Baby, BondageBaby, CollegeStudent, DL (for Diaper Lover), Duchess, Houdini, LadyLuck, LittleOne, Nawashi.
 
  (...)
 
