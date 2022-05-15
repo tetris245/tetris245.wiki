@@ -53,7 +53,7 @@ Four commands are related to the roles you want to play or quit in the Bondage C
 
   Be careful with the clubslave role, you will be forced to complete the club slave contract.
 
-  Note: Future version 1.4 will use the correct names for the 8 magic roles, so the list will be:
+  Note: Future version 1.4 will use the correct names for the 8 magic roles, so the list will become:
   - clubmistress, clubslave, doctor, headmaid, kidnapper, maid, magician, magus, masterkidnapper
   - mistress, nurse, oracle, patient, permanentpatient, sage, sorcerer, warlock, witch, wizard
 
