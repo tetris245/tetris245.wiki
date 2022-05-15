@@ -84,13 +84,13 @@ Two commands allow to increase your stats in the game, the changes can be checke
 
   By default, the 10 following titles can be used: Angel, Bunny, Demon, Doll, Foxy, Kitten, Patron, Puppy, Succubus, Switch.
 
-  If you use the /maxstatistics command, these titles become accessible: 
+  If you have used the /maxstatistics command, these titles become accessible: 
   - Baby, BondageBaby, CollegeStudent, DL (for Diaper Lover), Duchess, Houdini, LadyLuck, LittleOne, Nawashi
   - InfilrationSuperspy (because your Infiltration skill has been increased to 10) - note: one 't' is missing in BC code
   - PonyAlicorn (because your Dressage skill has been increased to 10)
   - PonyFoal (because you have both Dressage skill and ABDL reputation at least equal to 1)
   
-  If you use the /roleplay command, you will have access to other titles (not all at the same time, as it is linked to the choosen role and can also be influenced by /maxstatistics):
+  If you have used the /roleplay command, you will have access to other titles (not all at the same time, as it is linked to the choosen role and can also be influenced by /maxstatistics):
   - BondageMaid, ClubSlave, HeadMaid, Kidnapper, Maid, MasterKidnapper, Mistress
   - Doctor, Nurse, Patient, PermanentPatient
   - MagicSchoolMagician, MagicSchoolMagus, MagicSchoolOracle, MagicSchoolSage 
