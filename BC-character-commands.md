@@ -80,9 +80,11 @@ Two commands allow to increase your stats in the game, the changes can be checke
 
 * **/title** (newtitlehere) to choose a new title without using the title menu, when you want to preserve a temporary nickname. The change can be checked in your profile.
 
-   Only a few titles can be used without satisfying conditions: Angel, Bunny, Demon, Doll, Foxy, Kitten, Puppy, Succubus, Switch.
+  By default, the 10 following titles can be used: Angel, Bunny, Demon, Doll, Foxy, Kitten, Patron, Puppy, Succubus, Switch.
 
-   This command will also work in the future for the conditional titles, by handling the conditions.
+  If you use the /maxstatistics command, these titles become acessible: Baby, BondageBaby, CollegeStudent, DL (for Diaper Lover), Duchess, Houdini, LadyLuck, LittleOne, Nawashi.
+
+ (...)
 
   
 
