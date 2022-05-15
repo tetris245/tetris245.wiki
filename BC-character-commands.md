@@ -95,7 +95,8 @@ Two commands allow to increase your stats in the game, the changes can be checke
   - Doctor, Nurse, Patient, PermanentPatient
   - MagicSchoolMagician, MagicSchoolMagus, MagicSchoolOracle, MagicSchoolSage 
   - MagicSchoolSorcerer, MagicSchoolWarlock, MagicSchoolWitch, MagicSchoolWizard
- (...)
+ 
+(...)
 
   
 
