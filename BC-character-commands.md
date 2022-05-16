@@ -90,23 +90,10 @@ Three commands allow to increase your stats in the game, the changes can be chec
 
 * **/title** (newtitlehere) to choose a new title without using the title menu, when you want to preserve a temporary nickname. The change can be checked in your profile.
 
-  You will find below the titles that will be accepted, it's the official name in BC code, not the displayed title in many cases.
+  This command will also change required parameters to get the specified title.
 
-  By default, the 10 following titles can be used: Angel, Bunny, Demon, Doll, Foxy, Kitten, Patron, Puppy, Succubus, Switch.
+  List of supported titles:
 
-  If you have used the /maxstatistics command, these titles become accessible: 
-  - Baby, BondageBaby, CollegeStudent, DL (for Diaper Lover), Duchess, Houdini, LadyLuck, LittleOne, Nawashi
-  - InfilrationSuperspy (because your Infiltration skill has been increased to 10) - note: one 't' is missing in BC code
-  - PonyAlicorn (because your Dressage skill has been increased to 10)
-  - PonyFoal (because you have both Dressage skill and ABDL reputation at least equal to 1)
-  
-  If you have used the /roleplay command, you will have access to other titles (not all at the same time, as it is linked to the choosen role and can also be influenced by /maxstatistics)
- 
-  If you have used the /skill command, the available Dressage and Infiltration titles will be different according your skill level.
-
-  The GGTS titles depend on your GGTS level.
-
-  Note: WIP - Many titles are really too long in BC code, it will be simplified for this commmand.
-
+  (...)
   
 
