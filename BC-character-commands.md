@@ -104,9 +104,9 @@ Three commands allow to increase your stats in the game, the changes can be chec
  
   If you have used the /skill command, the available Dressage and Infiltration titles will be different according your skill level.
 
-  The GGT5 titles depend on your GGTS level.
+  The GGTS titles depend on your GGTS level.
 
-  Note: WIP - Most of the titles are very too long, it will be simplified for this commmand.
+  Note: WIP - Many titles are really too long in BC code, it will be simplified for this commmand.
 
   
 
