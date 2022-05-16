@@ -79,6 +79,12 @@ Two commands allow to increase your stats in the game, the changes can be checke
 
   Value can be positive or negative, but in the last case, you will not be able to buy new clothes or items, you will need to work to pay your debts and get enough money to get new things in the shop.
 
+* (in future version 1.4) **/skill** (skill) (level) to change the level of a specified skill
+
+  Available skills: bondage, dressage, evasion, infiltration, lockpicking, selfbondage, willpower.
+
+  Level must be between 0 and 10.
+
 ## Title command 
 **Will work only in future version 1.4 with R80 and higher**
 
@@ -96,11 +102,11 @@ Two commands allow to increase your stats in the game, the changes can be checke
   
   If you have used the /roleplay command, you will have access to other titles (not all at the same time, as it is linked to the choosen role and can also be influenced by /maxstatistics)
  
- If you have used the /skill command, the available Dressage and Infiltration titles will be different according your skill level.
+  If you have used the /skill command, the available Dressage and Infiltration titles will be different according your skill level.
 
- The GGT5 titles depend on your GGTS level.
+  The GGT5 titles depend on your GGTS level.
 
-Note: WIP - Most of the titles are very too long, it will be simplified for this commmand.
+  Note: WIP - Most of the titles are very too long, it will be simplified for this commmand.
 
   
 
