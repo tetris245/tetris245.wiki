@@ -94,13 +94,13 @@ Two commands allow to increase your stats in the game, the changes can be checke
   - PonyAlicorn (because your Dressage skill has been increased to 10)
   - PonyFoal (because you have both Dressage skill and ABDL reputation at least equal to 1)
   
-  If you have used the /roleplay command, you will have access to other titles (not all at the same time, as it is linked to the choosen role and can also be influenced by /maxstatistics):
-  - BondageMaid, ClubSlave, HeadMaid, Kidnapper, Maid, MasterKidnapper, Mistress
-  - Doctor, Nurse, Patient, PermanentPatient
-  - MagicSchoolMagician, MagicSchoolMagus, MagicSchoolOracle, MagicSchoolSage 
-  - MagicSchoolSorcerer, MagicSchoolWarlock, MagicSchoolWitch, MagicSchoolWizard
+  If you have used the /roleplay command, you will have access to other titles (not all at the same time, as it is linked to the choosen role and can also be influenced by /maxstatistics)
  
-(...)
+ If you have used the /skill command, the available Dressage and Infiltration titles will be different according your skill level.
+
+ The GGT5 titles depend on your GGTS level.
+
+Note: WIP - Most of the titles are very too long, it will be simplified for this commmand.
 
   
 
