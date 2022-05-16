@@ -69,7 +69,7 @@ Four commands are related to the roles you want to play or quit in the Bondage C
 
 ## Stats commands
 
-Three commands allow to increase your stats in the game, the changes can be checked in your profile:
+Several commands allow to increase your stats in the game, the changes can be checked in your profile:
 
 * **/maxstatistics** to get max statistics, especially for your skills, reputation and money.
 
@@ -78,6 +78,12 @@ Three commands allow to increase your stats in the game, the changes can be chec
 * **/money** (valuehere) to change the value corresponding to the money you own. 
 
   Value can be positive or negative, but in the last case, you will not be able to buy new clothes or items, you will need to work to pay your debts and get enough money to get new things in the shop.
+
+* (in future version 1.4) **/reputation** (reputation) (level) to change the level of a specified reputation
+
+  Available reputations: abdl, gambling, gaming, kidnap, larp, maid.
+
+  Level must be between 0 and 100.
 
 * (in future version 1.4) **/skill** (skill) (level) to change the level of a specified skill
 
