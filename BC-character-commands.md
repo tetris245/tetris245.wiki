@@ -69,7 +69,7 @@ Four commands are related to the roles you want to play or quit in the Bondage C
 
 ## Stats commands
 
-Two commands allow to increase your stats in the game, the changes can be checked in your profile:
+Three commands allow to increase your stats in the game, the changes can be checked in your profile:
 
 * **/maxstatistics** to get max statistics, especially for your skills, reputation and money.
 
