@@ -14,6 +14,8 @@ Most of QAM features are controlled by commands that you can use only in a chat 
 
 Type first **/help** to get the complete list of available commands.
 
+Note: Several commands require to specify a targetname. **It must always be the real name**, not a nickname. These commands will fail if the targetname includes spaces. 
+
 This wiki will guide you in the exploration and using of these commands. It is structured in the same way as the help command since version 1.3:
 
 * [BC bondage commands](https://github.com/tetris245/tetris245/wiki/BC-bondage-commands)
@@ -35,8 +37,6 @@ This wiki will guide you in the exploration and using of these commands. It is s
 * [BC visual commands](https://github.com/tetris245/tetris245/wiki/BC-visual-commands)
 
 * [BC zones commands](https://github.com/tetris245/tetris245/wiki/BC-zones-commands)
-
-Note: Several commands require to specify a targetname. These commands will fail if the targetname includes spaces. 
 
 ## Other features
 
