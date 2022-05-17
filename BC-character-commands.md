@@ -96,7 +96,7 @@ Several commands allow to increase your stats in the game, the changes can be ch
 
 * **/title** (newtitlehere) to choose a new title without using the title menu, when you want to preserve a temporary nickname. The change can be checked in your profile.
 
-  This command will also change required parameters to get the specified title.
+  This command also changes required parameters to get the specified title. It means that it gives you more options than the title menu.
 
   List of supported titles:
 
