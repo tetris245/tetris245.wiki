@@ -13,7 +13,7 @@ Two commands are related to your inventory:
 ## Name commands 
 **Will work only in future version 1.4 with R80 and higher**
 
-* **/name** (newnamehere) to temporarily change the nickname of your character in most chat messages corresponding to your actions. 
+* **/name** (newnamehere) to temporarily change the nickname of your character in most chat messages corresponding to your actions. This temporary nickname will only partially be visible by the other players in the chat room, you must see it as an extra rp tool.
 
   Normal characters (also from non-English alphabets), numbers and spaces are accepted by this command.
 
