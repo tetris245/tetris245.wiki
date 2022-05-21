@@ -83,7 +83,7 @@ Several commands allow to increase your stats in the game, the changes can be ch
 
 * (in future version 1.4) **/reputation** (reputation) (level) to change the level of a specified reputation
 
-  Available reputations: abdl, amplector, corporis, gambling, gaming, kidnap, larp, maid, maiestas, vincula.
+  Available reputations: abdl, amplector, corporis, dominant, gambling, gaming, kidnap, larp, maid, maiestas, nurse, patient, submissive, vincula.
 
   Level must be between 0 and 100.
 
