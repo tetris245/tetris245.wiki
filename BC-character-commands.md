@@ -100,8 +100,12 @@ Several commands allow to increase your stats in the game, the changes can be ch
 
   This command also changes required parameters to get the specified title. It means that it gives you more options than the title menu.
 
-  List of supported titles:
-
-  (...)
+  Supported titles:
+  - agent, angel, baby, bondage baby, bondage maid, bunny, coldbloodhorse, clubslave, collegestudent
+  - demon, diaperlover, doctor, doll, drone, duchess, escapedpatient, farmhorse, flyingpegasus, foal, foxy
+  - goodgirl, goodslave, goodslavegirl, headmaid, hotbloodhorse, houdini, infiltrator, kidnapper, kitten
+  - ladyluck, littleone, magician, magus, maid, majesticalicorn, masterkidnapper, mistress, mole,
+  - nawashi, nurse, operative, oracle, patient, permanentpatient, patron, puppy, sage, shiningunicorn,
+  - sorcerer, succubus, superspy, switch, warlock, warmbloodhorse, wildmustang, wizard, witch
   
 
