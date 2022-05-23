@@ -64,6 +64,7 @@ Four commands are related to the roles you want to play or quit in the Bondage C
   Available options are:
   - asylum to cease being doctor, nurse, patient or permanent patient
   - clubslave to break the club slave contract
+  - (in future version 1.4) ggts to leave ggts training (back to level 0)
   - kidnapper to cease being kidnapper or master kidnapper
   - magician to cease one of the 8 magic roles
   - management or mistress to cease being mistress or club mistress
