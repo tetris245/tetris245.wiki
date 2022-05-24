@@ -44,6 +44,7 @@ Several commands are related to animations in the game or game background:
   - armsfree, boxtied, cuffed, elbowtied, exercise, kneel1, kneel2, legsclosed, legsfree, legsopen, onhorse
   - pet, sleep, spreadarms1, spreadarms2, spreadeagle1, spreadeagle2, spreadlegs, stand, suspension, tapedhands
   - Only on yourself: jump, roof
+  - Use /pose2 reset (targetname) to back to neutral pose
 
    Note: Many poses are based and/or inspired by the BCE addon https://sidiousious.gitlab.io/bce/ - the name pose2 has been choosen to avoid conflict with this addon. 
 
