@@ -47,7 +47,7 @@ It is also possible to only partially use this script:
 * **/moaner vibe on** to start the vibes moan (If your vibrator's setting changes, you will moan)
 * **/moaner vibe off** to stop the vibes moan
 
-All your changes are saved automatically, so your settings will be used the next time you log in. 
+All your changes are saved automatically, so your settings will be used the next time you log in if you don't have entirely closed the browser.
 
 
 
