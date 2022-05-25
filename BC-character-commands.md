@@ -106,11 +106,11 @@ Several commands allow to increase your stats in the game, the changes can be ch
 ## Title command 
 **Will work only in future version 1.4 with R80 and higher**
 
-* **/title** (newtitlehere) to choose a new title without using the title menu. 
+* **/title** (newtitlehere) to choose a new title without using the title menu. The change can be checked in your profile.
 
   It provides more options than this menu, because it also changes required parameters to get the specified title.
 
-  It's especially useful when you want change your title while preserve a temporary nickname. The change can be checked in your profile.
+  It's especially useful when you want change your title while preserve a temporary nickname. 
 
   Supported titles:
   - agent, angel, baby, bondage baby, bondage maid, bunny, coldbloodhorse, clubslave, collegestudent
