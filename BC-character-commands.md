@@ -110,7 +110,7 @@ Several commands allow to increase your stats in the game, the changes can be ch
 
   It provides more options than this menu, because it also changes required parameters to get the specified title.
 
-  It's especially useful when you want change your title while preserve a temporary nickname. 
+  It's especially useful when you want change your title while preserving a temporary nickname (what's not possible with the title menu).
 
   Supported titles:
   - agent, angel, baby, bondage baby, bondage maid, bunny, coldbloodhorse, clubslave, collegestudent
