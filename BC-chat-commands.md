@@ -6,6 +6,14 @@ Several commands give extra features in the chat room:
 
 * **/erase** to erase the chat. To get the chat icons back, change the zoom of the page.
 
+* (only in future version 1.4) **/font** (new font) (size) to change font type and size used in BC. The effect will be visible in the chat after an automatic relog.
+
+  The parameters are specified by a number. Size is optional.
+ 
+  Supported fonts: 0 Arial - 1 Times New Roman - 2 Papyrus - 3 Comic Sans - 4 Impact - 5 Helvetica Neue - 6 Verdana - 7 Century Gothic - 8 Georgia - 9 Courrier New - 10 Copperplate
+
+  Sizes: 0 Small - 1 Medium - 2 Large
+  
 * **/friendlist** to have access to friendlist inside a chat room, with clickable links during 15 seconds.
 
   Note: it's also a way to leave the current room, even if it is locked or your bondage prevents this action!
