@@ -1,3 +1,12 @@
+## Difficuly command
+**Will work only in future version 1.4 with R80 and higher**
+
+* /difficulty (number) to directly access a specified game difficulty screen. The number must be between 0 and 3:
+
+  0 = roleplay - 1 = regular - 2 = hardcore - 3 = extreme
+   
+  You still need to confirm your choice on the concerned screen.
+
 ## Inventory commands
 
 Two commands are related to your inventory:
