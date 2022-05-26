@@ -30,3 +30,7 @@ Several commands give extra features in the chat room:
 
   You have 15 seconds to enter a new room, otherwise the search screen will disappear and you will go back to the current chat room.
 
+* **/theme** (number) to change chat color theme after automatic relog. Number must be between 0 and 3.
+
+  0 and 2 are light color themes, 1 and 3 are dark color themes.
+
