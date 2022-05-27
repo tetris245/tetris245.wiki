@@ -1,5 +1,4 @@
 ## Difficulty command
-**Will work only in future version 1.4 with R80 and higher**
 
 * **/difficulty** (number) to directly access a specified game difficulty screen. The number must be between 0 and 3:
 
@@ -20,7 +19,6 @@ Two commands are related to your inventory:
    A warning is included, you need to confirm with /resetinventory yes
 
 ## Name commands 
-**Will work only in future version 1.4 with R80 and higher**
 
 * **/name** (newnamehere) to temporarily change the nickname of your character in most chat messages corresponding to your actions. 
 
@@ -55,25 +53,17 @@ Four commands are related to the roles you want to play or quit in the Bondage C
 * **/roleplay** (rolehere) to start a role
 
   Available roles are: 
-  - clubmistress, clubslave, doctor, headmaid, kidnapper, maid, masterkidnapper, mistress, nurse
-  - oraclea, oraclec, oraclem, oraclev, patient, permanentpatient, sagea, sagec, sagem, sagev
-
-  The last character for the oracle and sage roles corresponds to a specific magic school house: 
-  
-  a = House Amplector, c = House Corporis, m = House Maiestas, v = House Vincula
-
-  Be careful with the clubslave role, you will be forced to complete the club slave contract.
-
-  Note: Future version 1.4 will use the correct names for the 8 magic roles, so the list will become:
-  - clubmistress, clubslave, doctor, headmaid, kidnapper, maid, magician, magus, masterkidnapper
+  - clubmistress, clubslave, escapedpatient, doctor, headmaid, kidnapper, maid, magician, magus, masterkidnapper
   - mistress, nurse, oracle, patient, permanentpatient, sage, sorcerer, warlock, witch, wizard
+
+  Be careful with the clubslave role, you will be forced to complete the club slave contract. Similar remark for escaped patient!
 
 * **/rolequit** (role or clubarea here) to cease playing a role
 
   Available options are:
   - asylum to cease being doctor, nurse, patient or permanent patient
   - clubslave to break the club slave contract
-  - (in future version 1.4) ggts to leave ggts training (back to level 0)
+  - ggts to leave ggts training (back to level 0)
   - kidnapper to cease being kidnapper or master kidnapper
   - magician to cease one of the 8 magic roles
   - management or mistress to cease being mistress or club mistress
@@ -91,20 +81,19 @@ Several commands allow to increase your stats in the game, the changes can be ch
 
   Value can be positive or negative, but in the last case, you will not be able to buy new clothes or items, you will need to work to pay your debts and get enough money to get new things in the shop.
 
-* (in future version 1.4) **/reputation** (reputation) (level) to change the level of a specified reputation
+* **/reputation** (reputation) (level) to change the level of a specified reputation
 
   Available reputations: abdl, amplector, corporis, dominant, gambling, gaming, kidnap, larp, maid, maiestas, nurse, patient, submissive, vincula.
 
   Level must be between 0 and 100.
 
-* (in future version 1.4) **/skill** (skill) (level) to change the level of a specified skill
+* **/skill** (skill) (level) to change the level of a specified skill
 
   Available skills: bondage, dressage, evasion, infiltration, lockpicking, selfbondage, willpower.
 
   Level must be between 0 and 10.
 
 ## Title command 
-**Will work only in future version 1.4 with R80 and higher**
 
 * **/title** (newtitlehere) to choose a new title without using the title menu. The change can be checked in your profile.
 
