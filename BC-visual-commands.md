@@ -41,7 +41,7 @@ Several commands are related to animations in the game or game background:
   This command is also used for a series of poses with the exercise option. Some poses can be used only on yourself.
 
   Availables poses are:
-  - armsfree, boxtied, cuffed, elbowtied, exercise, kneel1, kneel2, legsclosed, legsfree (*), legsopen, onhorse (*) 
+  - armsfree, boxtied, cuffed, elbowtied, exercise, kneel1, kneel2, legsclosed, legsfree*, legsopen, onhorse*
   - pet, sleep (**), spreadarms1, spreadarms2, spreadeagle1, spreadeagle2, spreadlegs, stand, suspension, tapedhands
   - Only on yourself: jump, roof
   - Use /pose2 reset (targetname) to go back to neutral pose
