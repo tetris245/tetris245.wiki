@@ -15,7 +15,9 @@ Several commands are related to fun, pain and pleasure:
 
 The moaner command corresponds to a script written by Myrhanda and maintained by Kimei - see https://github.com/kimei-nishimura/moaner Thanks for the permission :) - This script applies moans in your chat when you're horny and stimulated. It also makes you moan when you're made to orgasm, whatever you want to be discreet or not. 
 
-Note: In version 1.3, some characters of the moans are not correctly displayed. It will be fixed in future version 1.4.
+The moaner is diabled by default. It will use a default moan profile if you don't select another profile. 
+
+All your changes are saved automatically, so your settings will be used the next time you log in, except whn you have entirely closed the browser.
 
 This command always requires one or two parameters:
 
@@ -47,7 +49,7 @@ It is also possible to only partially use this script:
 * **/moaner vibe on** to start the vibes moan (If your vibrator's setting changes, you will moan)
 * **/moaner vibe off** to stop the vibes moan
 
-All your changes are saved automatically, so your settings will be used the next time you log in if you don't have entirely closed the browser.
+
 
 
 
