@@ -10,11 +10,9 @@ Several commands give a limited or extended help when you are helpless in the Bo
 
   The item will reappear if you leave the current chat room and enter another room, or when relogging.
 
-* **/friendlist** to have access to friendlist inside a chat room, with clickable links during 15 seconds.
+* **/frlist** to have access to friendlist inside a chat room, with clickable links during 15 seconds.
 
   Note: it's also a way to leave the current room, even if it is locked or your bondage prevents this action!
-
-  Will become **/frlist** in future version 1.4
 
 * **/leave** to leave a room even if the room is locked or your bondage prevents this action.
 
