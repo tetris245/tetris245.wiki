@@ -44,7 +44,7 @@ Several commands are related to animations in the game or game background:
   - armsfree, boxtied, cuffed, elbowtied, exercise, kneel1, kneel2, legsclosed, legsfree (*), legsopen, onhorse (*) 
   - pet, sleep (**), spreadarms1, spreadarms2, spreadeagle1, spreadeagle2, spreadlegs, stand, suspension, tapedhands
   - Only on yourself: jump, roof
-  - Use /pose2 reset (targetname) to back to neutral pose
+  - Use /pose2 reset (targetname) to go back to neutral pose
 
   (*) removed in future version 1.4 - (**) belly in 1.4
 
