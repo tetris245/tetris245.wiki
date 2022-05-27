@@ -2,7 +2,7 @@ Welcome to the Quick-AccessMenu 2.1 wiki!
 
 ## Tip for BCX and BCE users
 
-  For a maximal using of the features included in the 3 addons, it is recommended to enable BCX and BCE before loging.
+  For an optimal using of the features included in the 3 addons, it is recommended to enable BCX and BCE before loging.
 
 ## Features with commands
 
