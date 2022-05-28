@@ -18,10 +18,8 @@ Several commands are related to animations in the game or game background:
 
   BCX automatically adds most of the hidden backgrounds and puts them after the standard backgrounds with the [Hidden] tag. However, it ignores the asylum backgrounds and a few hidden backgrounds, such as the hypnotic backgrounds. 
 
-   When using version 1.3 of QAM, you must always enable BCX before loging, otherwise you will get a crash. The positive side of this situation is that you will always have the maximum of non-platform backgrounds when using the /bg1 command, without risk to see removal of asylum backgrounds by BCX (what happened in previous versions when BCX was enabled after the command).
-
-   The crash issue will be fixed in version 1.4. For the reasons explained above, it will still be recommended to enable BCX before loging and using the /bg1 command.
-
+  It is recommended to enable BCX before loging and using the /bg1 command. By doing that, you will always have the maximum of non-platform backgrounds when using the /bg1 command, without risk to see removal of asylum backgrounds by BCX (what happens when BCX is enabled after the command).
+.
 * **/bg2** (number) to use the hidden Platform backgrounds. Number must be between 1 and 45. Use /bg2 0 to get the list of these backgrounds.
 
   You need to be administrator of the chat room to use this command.
