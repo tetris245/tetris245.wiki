@@ -6,6 +6,8 @@
    
   You still need to confirm your choice on the concerned screen.
 
+  Note: in future version 1.5, the change will be direct and automatic, even when a rule normally prevents it.
+
 ## Inventory commands
 
 Two commands are related to your inventory:
