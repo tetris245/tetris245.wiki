@@ -17,7 +17,7 @@ The moaner command corresponds to a script written by Myrhanda and maintained by
 
 The moaner is diabled by default. It will use a default moan profile if you don't select another profile. 
 
-All your changes are saved automatically, so your settings will be used the next time you log in, except whn you have entirely closed the browser.
+All your changes are saved automatically, so your settings will be used the next time you log in, except when you have entirely closed the browser.
 
 This command always requires one or two parameters:
 
