@@ -19,7 +19,7 @@ The moaner is diabled by default. It will use a default moan profile if you don'
 
 All your changes are saved automatically, so your settings will be used the next time you log in, except when you have entirely closed the browser.
 
-This command always requires one or two parameters:
+This command generally requires one or two parameters:
 
 * **/moaner on** to start all parts of the moaner (Note: It is the default status when you log with QAM integrating The Moaner script)
 * **/moaner off** to stop all parts of the moaner
