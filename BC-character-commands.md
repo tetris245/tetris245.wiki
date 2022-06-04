@@ -4,9 +4,7 @@
 
   0 = roleplay - 1 = regular - 2 = hardcore - 3 = extreme
    
-  You still need to confirm your choice on the concerned screen.
-
-  Note: in future version 1.5, the change will be direct and automatic, even when a rule normally prevents it.
+  5ince version 1.4.1, the change is direct and automatic, even when a rule normally prevents it.
 
 ## Inventory commands
 
