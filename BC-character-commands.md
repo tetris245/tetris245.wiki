@@ -101,7 +101,7 @@ Several commands allow to increase your stats in the game, the changes can be ch
 
   It's especially useful when you want change your title while preserving a temporary nickname (what's not possible with the title menu).
 
-  Supported titles:
+  Available titles:
   - agent, angel, baby, bondage baby, bondage maid, bunny, coldbloodhorse, clubslave, collegestudent
   - demon, diaperlover, doctor, doll, drone, duchess, escapedpatient, farmhorse, flyingpegasus, foal, foxy
   - goodgirl, goodslave, goodslavegirl, headmaid, hotbloodhorse, houdini, infiltrator, kidnapper, kitten
