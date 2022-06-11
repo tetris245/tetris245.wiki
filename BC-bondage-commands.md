@@ -4,6 +4,8 @@ Several commands are related to bondage:
 
 * **/pet** to become a fully restrained pet girl. The type of pet and bondage is random.
 
+  Note: It will become /pet (targetname) in next version.
+
 + **/randomize** (targetname) to put the specified player in random bondage, after having randomly changed underwear and clothes. 
 
   It is actually the combination of several commands: /restrain (see below), /naked, /underwear and /clothes (see [BC clothing commands](https://github.com/tetris245/tetris245/wiki/BC-clothing-commands)).
