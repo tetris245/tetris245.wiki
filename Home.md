@@ -42,6 +42,8 @@ Associated with the /unrestrict command - see [BC misc commands](https://github.
 
 * **AutoJoin** - This feature is activated when you click on a chat room, even when the room is full. You will enter the room as soon as it possible, without need to wait that a slot is free in the room.
 
+* **AutoMoreCharactersForNickname** - Contrary to BC, you are not limited to standard characters from the English alphabet and spaces when choosing a nickname. QAM allows you to use also numbers and standard characters from non-English alphabet. See also the /name and /savename commands in [BC character commands](https://github.com/tetris245/tetris245/wiki/BC-character-commands)
+
 * **AutoPatreonCheats** - This feature enables all the official cheats, except the college uniform cheat, no matter you use a full release or a beta version.
 
 You can change the settings by using the /patreoncheats command - see [BC zones commands](https://github.com/tetris245/tetris245/wiki/BC-zones-commands)
