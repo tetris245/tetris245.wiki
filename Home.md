@@ -8,7 +8,7 @@ Welcome to the Quick-AccessMenu 2.1 wiki!
 
 Most of QAM features are controlled by commands that you can use only in a chat room.
 
-Type first **/help** to get the complete list of available commands.
+Type first **/help** to get the complete list of available help categories, then explore the categories!
 
 Note: Several commands require to specify a targetname. **It must always be the real name**, not a nickname. These commands can fail if the targetname includes spaces. (In future new version, it will be possible to use the Member Number of the target)
 
