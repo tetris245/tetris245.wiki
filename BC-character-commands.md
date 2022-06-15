@@ -53,7 +53,7 @@ Four commands are related to the roles you want to play or quit in the Bondage C
 * **/roleplay** (rolehere) to start a role
 
   Available roles are: 
-  - clubmistress, clubslave, escapedpatient, doctor, headmaid, kidnapper, maid, magician, magus, masterkidnapper
+  - clubmistress, clubslave, doctor, escapedpatient, headmaid, kidnapper, maid, magician, magus, masterkidnapper
   - mistress, nurse, oracle, patient, permanentpatient, sage, sorcerer, warlock, witch, wizard
 
   Be careful with the clubslave role, you will be forced to complete the club slave contract. Similar remark for escaped patient!
