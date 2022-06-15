@@ -4,7 +4,7 @@ Several commands are related to bondage:
 
 * **/pet** to become a fully restrained pet girl. The type of pet and bondage is random.
 
-  Note: It will become /pet (targetname) in next version.
+  Note: It will become /pet (target) in next version.
 
 + **/randomize** (targetname) to put the specified player in random bondage, after having randomly changed underwear and clothes. 
 
