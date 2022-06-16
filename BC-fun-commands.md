@@ -21,7 +21,7 @@ All your changes are saved automatically, so your settings will be used the next
 
 This command generally requires one or two parameters:
 
-* **/moaner on** to start all parts of the moaner (Note: It is the default status when you log with QAM integrating The Moaner script)
+* **/moaner on** to start all parts of the moaner 
 * **/moaner off** to stop all parts of the moaner
 
 * **/moaner** to display the main moaner help text 
