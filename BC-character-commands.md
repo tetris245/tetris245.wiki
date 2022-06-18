@@ -106,7 +106,7 @@ Several commands allow to increase your stats in the game, the changes can be ch
   - demon, diaperlover, doctor, doll, drone, duchess, escapedpatient, farmhorse, flyingpegasus, foal, foxy
   - goodgirl, goodslave, goodslavegirl, headmaid, hotbloodhorse, houdini, infiltrator, kidnapper, kitten
   - ladyluck, littleone, magician, magus, maid, majesticalicorn, masterkidnapper, mistress, mole,
-  - nawashi, nurse, operative, oracle, patient, permanentpatient, patron, puppy, sage, shiningunicorn,
+  - nawashi, nurse, operative, oracle, patient, permanentpatient, patron, puppy, sage, shiningunicorn
   - sorcerer, succubus, superspy, switch, warlock, warmbloodhorse, wildmustang, wizard, witch
   
 
