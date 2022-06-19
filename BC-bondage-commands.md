@@ -6,11 +6,11 @@ Several commands are related to bondage:
 
   Note: It will become /pet (target) in next version.
 
-+ **/randomize** (targetname) to put the specified player in random bondage, after having randomly changed underwear and clothes. 
++ **/randomize** (target) to put the specified player in random bondage, after having randomly changed underwear and clothes. 
 
   It is actually the combination of several commands: /restrain (see below), /naked, /underwear and /clothes (see [BC clothing commands](https://github.com/tetris245/tetris245/wiki/BC-clothing-commands)).
 
-* **/restrain** (targetname) to put the specified player in random bondage without changing the clothes
+* **/restrain** (target) to put the specified player in random bondage without changing the clothes
 
 * **/solidity** (value) to change the solidity of your most current bindings. The value must be between 1 and 99. 
 
@@ -27,25 +27,25 @@ It will not change the lock on already locked items. It will not work on another
 
 The syntax is different according the used lock, as all concerned parameters (except the hint for locks with password) can be defined.
 
-* **/lock** (targetname) (locktype) for these 8 locks:
+* **/lock** (target) (locktype) for these 8 locks:
 
   1 Metal - 2 Exclusive - 3 Intricate - 4 High Security - 5 Pandora - 6 Mistress - 7 Lover - 8 Owner 
 
-* **/lock** (targetname) (locktype) (r) for this lock: 9 Five Minutes
+* **/lock** (target) (locktype) (r) for this lock: 9 Five Minutes
 
   The **r** parameter can be used to allow automatic removal of the item when the lock timer runs out. 
 
-* **/lock** (targetname) (locktype) (code) for this lock: 10 Combination
+* **/lock** (target) (locktype) (code) for this lock: 10 Combination
 
   The code must be between 0 and 9999.
 
-* **/lock** (targetname) (locktype) (password) (r) for these locks: 11 Safeword - 12 Password
+* **/lock** (target) (locktype) (password) (r) for these locks: 11 Safeword - 12 Password
 
   The password must use only standard characters from the English alphabet. Its length is limited to 8 characters.
 
   The **r** parameter can be used to allow automatic removal of the item when the correct password is entered. 
 
-* **/lock** (targetname) (locktype) (minutes) (h) (i) (r) for these locks:
+* **/lock** (target) (locktype) (minutes) (h) (i) (r) for these locks:
 
   13 Mistress Timer - 14 Lover Timer - 15 Owner Timer
 
@@ -57,7 +57,7 @@ The syntax is different according the used lock, as all concerned parameters (ex
 
   The **r** parameter can be used to allow automatic removal of the item when the lock timer runs out. 
 
-* **/lock** (targetname) (locktype) (password) (minutes) (h) (i) (r) for this lock: 16 Timer Password
+* **/lock** (target) (locktype) (password) (minutes) (h) (i) (r) for this lock: 16 Timer Password
 
   The password must use only standard characters from the English alphabet. Its length is limited to 8 characters.
 
