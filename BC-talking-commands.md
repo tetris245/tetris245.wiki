@@ -24,5 +24,5 @@ Several commands are related to talking:
 
   Always disable the current mode before enabling another mode!
 
-* **/whisper** (targetname) to set whisper target
+* **/whisper** (target) to set whisper target
 
