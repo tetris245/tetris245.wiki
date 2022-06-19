@@ -6,7 +6,7 @@ Two help commands are available:
 
 * **/help** (category) to display the list of QAM commands. Available categories: bondage, character, chat, clothing, escape, fun, misc, pleasure, talking, visual, zones. These categories correspond to the concerned pages of this wiki.
 
-   (in future version) Use **/help new ** to get info about changes in current QAM version.
+   (in future version) Use **/help new** to get info about changes in current QAM version.
 
 ## Log commands
 
