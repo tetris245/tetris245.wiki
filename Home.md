@@ -12,7 +12,9 @@ Type first **/help** to get the complete list of available help categories, then
 
 (in future version) Use **/help new** to get info about changes in current QAM version.
 
-Note: Several commands require to specify a targetname. **It must always be the real name**, not a nickname. These commands can fail if the targetname includes spaces. (In future version, it will be possible to use the Member Number of the target)
+Note: Several commands require to specify a target. It can be 
+- **the real name**, not a nickname. These commands can fail if the targetname includes spaces. 
+- **the Member Number** (since version 1.4.2) - this way is safe, no risk of a failed command.
 
 This wiki will guide you in the exploration and using of these commands. It is structured in the same way as the help command since version 1.3:
 
