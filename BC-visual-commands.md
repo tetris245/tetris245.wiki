@@ -34,7 +34,7 @@ Several commands are related to animations in the game or game background:
   - hair
   - reset or stop to stop the animation - note: the color does not back to its default value.
 
-* **/pose2** (posehere) (targetname) to change the pose of any player
+* **/pose2** (posehere) (target) to change the pose of any player
 
   This command is also used for a series of poses with the exercise option. Some poses can be used only on yourself.
 
@@ -42,7 +42,7 @@ Several commands are related to animations in the game or game background:
   - armsfree, belly, boxtied, cuffed, elbowtied, exercise, kneel1, kneel2, legsclosed, legsopen
   - pet, spreadarms1, spreadarms2, spreadeagle1, spreadeagle2, spreadlegs, stand, suspension, tapedhands
   - Only on yourself: jump, roof
-  - Use /pose2 reset (targetname) to go back to neutral pose
+  - Use /pose2 reset (target) to go back to neutral pose - if it fails on yourself when BCE ie enabled, use /pose baseupper
 
    Note: Many poses are based and/or inspired by the BCE addon https://sidiousious.gitlab.io/bce/ - the name pose2 has been choosen to avoid conflict with this addon. 
 
