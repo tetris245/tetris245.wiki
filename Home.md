@@ -10,7 +10,7 @@ Most of QAM features are controlled by commands that you can use only in a chat 
 
 Type first **/help** to get the complete list of available help categories, then explore the categories!
 
-(in future version) Use **/help new** to get info about changes in current QAM version
+(in future version) Use **/help new** to get info about changes in current QAM version.
 
 Note: Several commands require to specify a targetname. **It must always be the real name**, not a nickname. These commands can fail if the targetname includes spaces. (In future version, it will be possible to use the Member Number of the target)
 
