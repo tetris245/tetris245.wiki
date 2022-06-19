@@ -28,7 +28,7 @@ Several commands give a limited or extended help when you are helpless in the Bo
 
 ## Extended help
 
-* **/release** (targetname) to remove all bindings on a specified player.
+* **/release** (target) to remove all bindings on a specified player.
 
   This command can't remove items protected by lover or owner locks, except if you use it on yourself or are the lover/owner.
 
@@ -40,11 +40,11 @@ Several commands give a limited or extended help when you are helpless in the Bo
 
   To bypass this limitation, use the value 1, it will make disappear the futuristic crate if you are prisoner in this device.
 
-* **/totalrelease** (targetname) to remove all bindings, collar, harness, chastity, toys on a specified player.
+* **/totalrelease** (target) to remove all bindings, collar, harness, chastity, toys on a specified player.
 
   This command can't remove items protected by lover or owner locks, except if you use it on yourself or are the lover/owner. It can't remove the slave collar.
 
-* **/unlock** (targetname) (locktype) to remove all locks or only a specified type of lock on yourself or another player. The lock type is specified by a number between 1 and 16. 
+* **/unlock** (target) (locktype) to remove all locks or only a specified type of lock on yourself or another player. The lock type is specified by a number between 1 and 16. 
 
   This command can't remove lover or owner locks, except if you use it on yourself or are the lover/owner.
 
