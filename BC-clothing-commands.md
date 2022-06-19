@@ -2,13 +2,13 @@ Several commands are related to clothes.
 
 ## General commands
 
-* **/clothes** (targetname) to randomly change the clothes of a specified player
+* **/clothes** (target) to randomly change the clothes of a specified player
 
-* **/naked** (targetname) to remove all the clothes of a specified player
+* **/naked** (target) to remove all the clothes of a specified player
 
-* **/underwear** (targetname) to put the specified player in random underwear
+* **/underwear** (target) to put the specified player in random underwear
 
-* **/wardrobe** (targetname) to access the wardrobe of the specified player, even if your bondage or a rule prevents this action. Your own outfits can be used on this player when his permissions allow it, but you can also use the other features of the wardrobe, including the extra features added by BCX.
+* **/wardrobe** (target) to access the wardrobe of the specified player, even if your bondage or a rule prevents this action. Your own outfits can be used on this player when his permissions allow it, but you can also use the other features of the wardrobe, including the extra features added by BCX.
 
 ## Diaper command
 
@@ -21,9 +21,9 @@ Used without parameters, the command will give info about the most used options:
 * **/diaper stop** to disable the script
 * **/diaper tick** to force a tick
  
-* **/diaper change1** (targetname) to get new clean normal diapers
-* **/diaper change2** (targetname) to get new clean chastity diapers
-* **/diaper change3** (targetname) to get new clean normal and chastity diapers
+* **/diaper change1** (target) to get new clean normal diapers
+* **/diaper change2** (target) to get new clean chastity diapers
+* **/diaper change3** (target) to get new clean normal and chastity diapers
 
 Only the /diaper change commands can be used by other players than the diapered player.
 
