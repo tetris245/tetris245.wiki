@@ -1,10 +1,10 @@
 ## Difficulty command
 
-* **/difficulty** (number) to directly access a specified game difficulty screen. The number must be between 0 and 3:
+* **/difficulty** (number) to change the game difficulty while bypassing the screen asking for confirmation. The number must be between 0 and 3:
 
   0 = roleplay - 1 = regular - 2 = hardcore - 3 = extreme
    
-  5ince version 1.4.1, the change is direct and automatic, even when a rule normally prevents it.
+  The change is direct and automatic, even when a rule normally prevents it.
 
 ## Inventory commands
 
