@@ -14,6 +14,8 @@ Several commands are related to animations in the game or game background:
 
   You need to be administrator of the chat room to use this command, which does not modify the limited list of backgrounds available in your private room (to play with NPC) or in the asylum. 
 
+  Important: do not use a tag to search for a specific background, because you will lose the asylum backgrounds this way. You can use the search based on a name or just browse through the backgrounds until you find the one that interests you.
+
   **Note for BCX users** (https://github.com/Jomshir98/bondage-club-extended)
 
   BCX automatically adds most of the hidden backgrounds and puts them after the standard backgrounds with the [Hidden] tag. However, it ignores the asylum backgrounds and a few hidden backgrounds, such as the hypnotic backgrounds. 
