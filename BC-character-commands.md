@@ -4,7 +4,7 @@
 
   0 = roleplay - 1 = regular - 2 = hardcore - 3 = extreme
    
-  The change is direct and automatic, even when a rule normally prevents it.
+  The change is direct and automatic, even when a rule normally prevents it. It can happen you need to repeat the procedure during 7 days after relogging.
 
 ## Inventory commands
 
