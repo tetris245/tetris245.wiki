@@ -1,10 +1,15 @@
-## Difficulty command
+## Difficulty commands
 
 * **/difficulty** (number) to change the game difficulty while bypassing the screen asking for confirmation. The number must be between 0 and 3:
 
   0 = roleplay - 1 = regular - 2 = hardcore - 3 = extreme
    
   The change is direct and automatic, even when a rule normally prevents it. It can happen you need to repeat the procedure during 7 days after relogging.
+
+* IN FUTURE VERSION: **/permission** (number) to change your item permission. The number must be between 0 and 6:
+
+  - 0 Everyone, no exceptions - 1 Everyone, except blacklist - 2 Owner, Lover, whitelist & Dominants
+  - 3 Owner, Lover and whitelist only - 4 Owner and Lover only - 5 Owner only
 
 ## Inventory commands
 
