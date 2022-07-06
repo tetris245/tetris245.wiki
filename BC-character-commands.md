@@ -6,7 +6,7 @@
    
   The change is direct and automatic, even when a rule normally prevents it. It can happen you need to repeat the procedure during 7 days after relogging.
 
-* IN FUTURE VERSION: **/permission** (number) to change your item permission. The number must be between 0 and 6:
+* IN FUTURE VERSION: **/permission** (number) to change your item permission. The number must be between 0 and 5:
 
   - 0 Everyone, no exceptions - 1 Everyone, except blacklist - 2 Owner, Lover, whitelist & Dominants
   - 3 Owner, Lover and whitelist only - 4 Owner and Lover only - 5 Owner only
