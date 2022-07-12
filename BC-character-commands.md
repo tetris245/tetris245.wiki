@@ -8,7 +8,7 @@
 
 * IN FUTURE VERSION: **/npcpunish** to enable/disable npc punishments, no matter your game difficulty. 
 
-  Note that after login, the npc punishments are automatically disabled when you enter an existing room, and the QAM greeting message will confirm that.
+  Note that after login, the npc punishments are automatically disabled in the first existing room you enter, and the QAM greeting message will confirm that.
 
 * IN FUTURE VERSION: **/permission** (number) to change your item permission. The number must be between 0 and 5:
 
