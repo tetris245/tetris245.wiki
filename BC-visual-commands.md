@@ -22,7 +22,7 @@ Several commands are related to animations in the game or game background:
 
   It is recommended to enable BCX before loging and using the /bg1 command. By doing that, you will always have the maximum of non-platform backgrounds when using the /bg1 command, without risk to see removal of asylum backgrounds by BCX (what happens when BCX is enabled after the command).
 .
-* **/bg2** (number) to use the hidden Platform backgrounds. Number must be between 1 and 45 (54 IN FUTURE VERSION). Use /bg2 or /bg2 0 to get the list of these backgrounds.
+* **/bg2** (number) to use the hidden Platform backgrounds. Number must be between 1 and 45 (55 IN FUTURE VERSION). Use /bg2 or /bg2 0 to get the list of these backgrounds.
 
   You need to be administrator of the chat room to use this command.
   
