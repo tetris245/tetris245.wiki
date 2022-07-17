@@ -54,7 +54,7 @@ Associated with the /unrestrict command - see [BC misc commands](https://github.
 
 You can change the settings by using the /patreoncheats command - see [BC zones commands](https://github.com/tetris245/tetris245/wiki/BC-zones-commands)
 
-* **AutoPictures+VideosInChat** - This feature allows to post pictures and YouTube videos inside a chat room, you just need to post the link, which will be converted into the corresponding picture or video, for all QAM users in the room. (IN FUTURE VERSION: a non-clickable link is added under the picture or video, it's especially useful for non-QAM users)
+* **AutoPictures+VideosInChat** - This feature allows to post pictures and YouTube videos inside a chat room, you just need to post the link, which will be converted into the corresponding picture or video, for all QAM users in the room. A non-clickable link is added under the picture or video, it's especially useful for non-QAM users.
 
 Note: If the chat input zone becomes 'invisible' (black with a white theme, white with a black theme), change the zoom of the page to get a normal input zone back.
 
