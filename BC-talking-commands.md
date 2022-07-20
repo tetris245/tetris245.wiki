@@ -1,4 +1,4 @@
-Several commands are related to talking:
+Several commands are related to talking. Note that the different garbling commands have as effect that your messages are garbled before being sent to the server, they can't therefore be ungarbled by a cheat command or tool.
 
 * **/action** (stuffhere) or **/a** (stuffhere) to insert an action
 
@@ -23,6 +23,13 @@ Several commands are related to talking:
   Remember to only use one at a time! Besides, these modes are incompatible with the /talkbaby mode. 
 
   Always disable the current mode before enabling another mode!
+
+* IN NEXT VERSION: **/talk** (talkmode) which merges talkbaby and talkgag and gives more options of gag talk sent to the server.
+
+  Talkmode is a number between -1 and 8:
+
+  - -1 baby talk - 0 normal talk - 1 very light gag talk - 2 light gag talk - 3 easy gag talk
+  - 4 normal gag talk - 5 medium gag talk - 6 heavy gag talk - 7 very heavy gag talk - 8 total gag talk
 
 * **/whisper** (target) to set whisper target
 
