@@ -14,10 +14,10 @@ Several commands are related to talking. Note that the different garbling comman
 * **/gagtalk** to enable/disable decoding of gagged people talking
 
 
-IN NEXT VERSION:
-* the current /gagtalk command becomes /gagcheat
-* the current /gaglight and /gagheavy commands will be merged in a new version of the /gagtalk command - Syntax will be /gagtalk (talkmode) (stuffhere) 
-  Talkmode is a number between 1 and 8 (see new /talk command below)
+_IN NEXT VERSION:_
+_* the current /gagtalk command becomes /gagcheat_
+_* the current /gaglight and /gagheavy commands will be merged in a new version of the /gagtalk command - Syntax will be /gagtalk (talkmode) (stuffhere) _
+  _Talkmode is a number between 1 and 8 (see new /talk command below)_
 
 * **/moaner** to apply specific moans when you're horny and stimulated. More info in [BC fun commands](https://github.com/tetris245/tetris245/wiki/BC-fun-commands).
 
