@@ -4,6 +4,7 @@ Several commands are related to talking. Note that the different garbling comman
 
 * **/babytalk** (stuffhere) or **/b** (stuffhere) to speak once as a baby
 
+
 * **/gagheavy** (stuffhere) or **/gv** (stuffhere) to speak once in heavy gag talk
 
   Note: /gv has been choosen in stead of /gh to avoid conflict with the ghostadd/remove standard commands.
@@ -11,6 +12,12 @@ Several commands are related to talking. Note that the different garbling comman
 * **/gaglight** (stuffhere) or **/gl** (stuffhere) to speak once in light gag talk
 
 * **/gagtalk** to enable/disable decoding of gagged people talking
+
+
+IN NEXT VERSION:
+* the current /gagtalk command becomes /gagcheat
+* the current /gaglight and /gagheavy commands will be merged in a new version of the /gagtalk command - Syntax will be /gagtalk (talkmode) (stuffhere) 
+  Talkmode is a number between 1 and 8 (see new /talk command below)
 
 * **/moaner** to apply specific moans when you're horny and stimulated. More info in [BC fun commands](https://github.com/tetris245/tetris245/wiki/BC-fun-commands).
 
