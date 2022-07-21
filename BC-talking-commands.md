@@ -36,6 +36,6 @@ Several commands are related to talking. Note that the different garbling comman
 
 Notes - IN NEXT VERSION:
  * the current /gagtalk command becomes /gagcode and is improved by using lillyBC gagspeak function (https://github.com/lillyBC/bcTampermonkeys):
-  - works now also against deafness
-  - in decoder mode, displays now both versions of the message
+    - works now also against deafness
+    - in decoder mode, displays now both versions of the message
  * the current /gaglight and /gagheavy commands will be merged in a new version of the /gagtalk command - Syntax will be /gagtalk (talkmode) (stuffhere) - Talkmode is a number between 1 and 8 (see new /talk command)
