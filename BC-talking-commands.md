@@ -15,7 +15,7 @@ Several commands are related to talking. Note that the different garbling comman
 
 * IN NEXT VERSION: **/hear** (hearmode) to force a specified hearing mode, no matter you have items that make you deaf or not.
 
-  Hearmode is a number between 0 and 5:
+  Hearmode is a number between 0 and 4:
 
   - 0 normal hearing - 1 light deafness - 2 normal deafness - 3 heavy deafness - 4 total deafness
 
