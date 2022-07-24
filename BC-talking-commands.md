@@ -1,9 +1,10 @@
 Several commands are related to talking. Note that the different garbling commands have as effect that your messages are garbled before being sent to the server, they can't therefore be ungarbled by a cheat command or tool.
 
+## Temporary commands
+
 * **/action** (stuffhere) or **/a** (stuffhere) to insert an action
 
 * **/babytalk** (stuffhere) or **/b** (stuffhere) to speak once as a baby
-
 
 * **/gagheavy** (stuffhere) or **/gv** (stuffhere) to speak once in heavy gag talk
 
@@ -11,7 +12,20 @@ Several commands are related to talking. Note that the different garbling comman
 
 * **/gaglight** (stuffhere) or **/gl** (stuffhere) to speak once in light gag talk
 
-* **/gagtalk** to enable/disable decoding of gagged people talking
+   IN NEXT VERSION: The current /gaglight and /gagheavy commands will be merged in a new version of the /gagtalk command.
+
+   Syntax will be /gagtalk (talkmode) (stuffhere) - Talkmode is a number between 1 and 8:
+   - 1 very light gag talk - 2 light gag talk - 3 easy gag talk - 4 normal gag talk 
+   - 5 medium gag talk - 6 heavy gag talk - 7 very heavy gag talk - 8 total gag talk
+
+
+## Permanent commands
+
+* **/gagtalk** to enable/disable decoding of gagged people talking 
+
+  It will become /gagcode IN NEXT VERSION + improved by using lillyBC gagspeak function (https://github.com/lillyBC/bcTampermonkeys):
+  - works also against deafness
+  - in decoder mode, displays both versions of the message
 
 * IN NEXT VERSION: **/hear** (hearmode) to force a specified hearing mode, no matter you have items that make you deaf or not.
 
@@ -39,9 +53,3 @@ Several commands are related to talking. Note that the different garbling comman
   - 4 normal gag talk - 5 medium gag talk - 6 heavy gag talk - 7 very heavy gag talk - 8 total gag talk
 
 * **/whisper** (target) to set whisper target
-
-Notes - IN NEXT VERSION:
- * the current /gagtalk command becomes /gagcode and is improved by using lillyBC gagspeak function (https://github.com/lillyBC/bcTampermonkeys):
-    - works now also against deafness
-    - in decoder mode, displays now both versions of the message
- * the current /gaglight and /gagheavy commands will be merged in a new version of the /gagtalk command - Syntax will be /gagtalk (talkmode) (stuffhere) - Talkmode is a number between 1 and 8 (see new /talk command)
