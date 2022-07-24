@@ -13,6 +13,12 @@ Several commands are related to talking. Note that the different garbling comman
 
 * **/gagtalk** to enable/disable decoding of gagged people talking
 
+* IN NEXT VERSION: **/hear** (hearmode) to force a specified hearing mode, no matter you have items that make you deaf or not.
+
+  Hearmode is a number between 0 and 5:
+
+  - 0 normal hearing - 1 light deafness - 2 normal deafness - 3 heavy deafness - 4 total deafness
+
 * **/moaner** to apply specific moans when you're horny and stimulated. More info in [BC fun commands](https://github.com/tetris245/tetris245/wiki/BC-fun-commands).
 
 * **/talkbaby** to enable/disable talking like a baby
