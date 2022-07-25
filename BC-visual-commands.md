@@ -48,11 +48,13 @@ Several commands are related to animations in the game or game background:
 
    Note: Many poses are based and/or inspired by the BCE addon https://sidiousious.gitlab.io/bce/ - the name pose2 has been choosen to avoid conflict with this addon. 
 
-* IN NEXT VERSION: **/see** (visionmode) to force a specified vision mode, no matter you have items that make you blind or not.
+* IN NEXT VERSION: **/see** (visionmode) (blurlevel) to force a specified vision mode and optionnally a blur effect level, no matter you have items that make you blind or not, no matter your settings for the blur effect.
 
   Visionmode is a number between 0 and 3:
-
   - 0 normal vision - 1 light blindness - 2 normal blindness - 3 heavy blindness 
+
+  Blurlevel is a number between 0 and 4:
+  - 0 no blur effect - 1 light blur effect - 2 normal blur effect - 3 heavy blur effect - 4 total blur effect
 
 * **/speak** or **/mouth** or **/speech** to enable mouth animation when talking in chat
 
