@@ -57,7 +57,7 @@ IN NEXT VERSION, two new options:
 
 * **/outfit awsave** to save an outfit under the form of a code. You will have 5 seconds to click on target. If you are successful, the outfit will be saved, otherwise you need to retry. 
 
-You can copy/paste the provided code in a file. Note: this code is compatible with the BCG tool, used by Chinese BC users.
+   You can copy/paste the provided code in a file. Note: this code is compatible with the BCG tool, used by Chinese BC users.
 
 * **/outfit awload** to apply the code of an outfit on yourself or another player. You will have 5 seconds to click on target. If you are successful, the outfit will be loaded, otherwise you need to retry.
 
