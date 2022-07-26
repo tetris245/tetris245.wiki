@@ -18,6 +18,14 @@ Several commands are related to talking. Note that the different garbling comman
    - 1 very light gag talk - 2 light gag talk - 3 easy gag talk - 4 normal gag talk 
    - 5 medium gag talk - 6 heavy gag talk - 7 very heavy gag talk - 8 total gag talk
 
+* IN NEXT VERSION: **/s1** (stuffhere) to speak once in light stuttering mode
+
+* IN NEXT VERSION: **/s2** (stuffhere) to speak once in normal stuttering mode
+
+* IN NEXT VERSION: **/s3** (stuffhere) to speak once in heavy stuttering mode
+
+* IN NEXT VERSION: **/s4** (stuffhere) to speak once in total stuttering mode
+
 
 ## Permanent commands
 
