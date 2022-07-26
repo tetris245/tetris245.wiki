@@ -18,6 +18,8 @@ Several commands allow to access specific BC zones while bypassing day/status co
 
 * **/ggts** (minutes) (level) to enter ggts training in asylum at some level for a specified time. More than 180 minutes is possible. Level must be between 1 and 6.
 
+   Important: if you explore a specific level and want to try another level, first logout/login before using /ggts command again.
+
 * **/keydeposit** (hours) to keep your keys safe in the vault. More than 7 days (168 hours) is possible.
 
 * **/kinkydungeon** to launch the Kinky Dungeon game. Remember to wear VR headset if you want others to see you play.
