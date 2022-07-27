@@ -43,6 +43,12 @@ Several commands are related to talking. Note that the different garbling comman
 
 * **/moaner** to apply specific moans when you're horny and stimulated. More info in [BC fun commands](https://github.com/tetris245/tetris245/wiki/BC-fun-commands).
 
+* IN NEXT VERSION: **/stutter** (stuttermode) to force a specified stuttering mode, no matter you are vibed or not.
+
+  Stuttermode is a number between 0 and 4:
+
+  - 0 no stuttering - 1 light stuttering - 2 normal stuttering - 3 heavy stuttering - 4 total stuttering
+
 * **/talkbaby** to enable/disable talking like a baby
 
   Do not enable this mode when the talkgag light or heavy mode is activated, first disable the talkgag light/heavy mode.
