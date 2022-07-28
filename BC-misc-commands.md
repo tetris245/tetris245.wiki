@@ -38,7 +38,7 @@ To quit the unrestrict mode, you need to make a page refresh or a complete log o
 
   Other effects of the /unrestrict soft command:
      - all hidden items are added in your inventory
-     - special items such as suitcase, wooden maid tray, wooden paddle can be used on yourself (note: the only item that can't be used, even in unrestrict mode, is the Sleeping Pill)
+     - special items such as suitcase, wooden maid tray, wooden paddle can be used on yourself (note: the only item that can't be used, even in unrestrict mode, is the Sleeping Pill - however, IN NEXT VERSION, it will be usable with the /sleep command - see [BC fun commands](https://github.com/tetris245/tetris245/wiki/BC-fun-commands)
      - when blindfolded, you still can use the examine feature, except if you have selected the Total sensory deprivation setting.
 
 * **/unrestrict total** is the full version for dommes (especially the switches).
