@@ -2,15 +2,9 @@ Several commands are related to fun, pain and pleasure:
 
 ## Simple commands
 
-* THIS COMMAND WILL BE REMOVED IN NEXT VERSION **/arousal** (valuehere) to change your arousal level, even with a locked meter.
-
-  The value must be between 0 and 100. When the value is 100, you will have an orgasm, even if you are in deny mode.
-
-  DON'T USE IT - It does not work as intended and can lead to a crash.
-
 * **/cum** to have directly an orgasm, even if you are in deny mode.
 
-* IN NEXT VERSION * **/sleep** (target) to use the sleeping pill on yourself or another player.
+* **/sleep** (target) to use the sleeping pill on yourself or another player.
 
   Note: This command is only for the fun, as in most cases, when used on other players, the sleeping pill will be rejected by the server.
 
