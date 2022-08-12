@@ -32,6 +32,3 @@ Several commands give extra features in the chat room:
 
   0 and 2 are light color themes, 1 and 3 are dark color themes.
 
-* IN NEXT VERSION **/z1** to switch to Activity mode
-
-* IN NEXT VERSION **/z2** to switch to Restraints mode
