@@ -31,7 +31,7 @@ Two commands are related to your inventory:
 
 * **/name** (newnamehere) to temporarily change the nickname of your character in most chat messages corresponding to your actions. 
 
-  IN NEXT VERSION: if you don't specify a newname, your real name will be used.
+  If you don't specify a newname, your real name will be used.
 
   This temporary nickname will only partially be visible by the other players in the chat room, you must see it as an extra rp tool.
 
