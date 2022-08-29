@@ -4,9 +4,11 @@ Several commands are related to talking. Note that the different garbling comman
 
 * **/action** (stuffhere) or **/a** (stuffhere) to insert an action
 
-* **/babytalk** (stuffhere) or **/b** (stuffhere) to speak once as a baby (IN NEXT VERSION: it will be extended to whispers)
+_IN NEXT VERSION: all the temporary commands below will be extended to whispers_
 
-* **/gagtalk** (talkmode) (stuffhere) to speak once in gag talk (IN NEXT VERSION: it will be extended to whispers)
+* **/babytalk** (stuffhere) or **/b** (stuffhere) to speak once as a baby 
+
+* **/gagtalk** (talkmode) (stuffhere) to speak once in gag talk 
 
    Talkmode is a number between 1 and 8:
    - 1 very light gag talk - 2 light gag talk - 3 easy gag talk - 4 normal gag talk 
