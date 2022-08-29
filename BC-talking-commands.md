@@ -4,7 +4,7 @@ Several commands are related to talking. Note that the different garbling comman
 
 * **/action** (stuffhere) or **/a** (stuffhere) to insert an action
 
-* **/babytalk** (stuffhere) or **/b** (stuffhere) to speak once as a baby
+* **/babytalk** (stuffhere) or **/b** (stuffhere) to speak once as a baby (IN NEXT VERSION: it will be extended to whispers)
 
 * **/gagtalk** (talkmode) (stuffhere) to speak once in gag talk (IN NEXT VERSION: it will be extended to whispers)
 
