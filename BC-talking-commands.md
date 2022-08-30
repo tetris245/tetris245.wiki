@@ -2,9 +2,7 @@ Several commands are related to talking. Note that the different garbling comman
 
 ## Temporary commands
 
-* **/action** (stuffhere) or **/a** (stuffhere) to insert an action
-
-_IN NEXT VERSION: all the temporary commands below will be extended to whispers_
+_IN NEXT VERSION: all these commands will be extended to whispers_
 
 * **/babytalk** (stuffhere) or **/b** (stuffhere) to speak once as a baby 
 
