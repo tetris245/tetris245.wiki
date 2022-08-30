@@ -1,5 +1,7 @@
 Several commands give extra features in the chat room:
 
+* **/action** (stuffhere) or **/a** (stuffhere) to insert an action
+
 * **/autokick** to enable/disable an automatic kicking of too recent new players corresponding to 0 day old accounts
 
   You need to be administrator of the chat room to use this command.
