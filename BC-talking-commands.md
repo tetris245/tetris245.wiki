@@ -1,4 +1,6 @@
-Several commands are related to talking. Note that the different garbling commands have as effect that your messages are garbled before being sent to the server, they can't therefore be ungarbled by a cheat command or tool.
+Several commands are related to talking. 
+
+Note that the different garbling commands have as effect that your messages are garbled before being sent to the server, they can't therefore be ungarbled by a cheat command or tool.
 
 ## Temporary commands
 
