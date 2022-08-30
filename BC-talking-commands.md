@@ -30,6 +30,7 @@ _IN NEXT VERSION: all these commands will be extended to whispers_
   Since version 1.5.0, this command is improved by using lillyBC gagspeak function (https://github.com/lillyBC/bcTampermonkeys):
   - works also against deafness
   - in decoder mode, displays both versions of the message (only when the original message sent to the server was ungarbled)
+  - can't currently display both versions of whispers
 
 * **/hear** (hearmode) to force a specified hearing mode, no matter you have items that make you deaf or not.
 
