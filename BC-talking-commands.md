@@ -39,7 +39,8 @@ _IN NEXT VERSION: all these commands will be extended to whispers_
 
 * **/moaner** to apply specific moans when you're horny and stimulated. More info in [BC fun commands](https://github.com/tetris245/tetris245/wiki/BC-fun-commands).
 
-* **/stutter** (stuttermode) to force a specified stuttering mode, no matter you are vibed or not. 
+* **/stutter** (stuttermode) to force a specified stuttering mode, no matter you are vibed or not.
+ 
   _IN NEXT VERSION: will be extended to whispers_
 
   Stuttermode is a number between 0 and 4:
@@ -47,6 +48,7 @@ _IN NEXT VERSION: all these commands will be extended to whispers_
   - 0 no stuttering - 1 light stuttering - 2 normal stuttering - 3 heavy stuttering - 4 total stuttering
 
 * **/talk** (talkmode) to enable/disable a specific talk mode, no matter you are gagged or not.
+
   _IN NEXT VERSION: will be extended to whispers_
 
   Talkmode is a number between -1 and 8:
