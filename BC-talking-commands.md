@@ -61,8 +61,8 @@ _IN NEXT VERSION: all these commands will be extended to whispers_
 
   _- IN NEXT VERSION: 9 real gag talk (the gaglevel is based on worn items) - Notes:_
 
-      _the /talk 9 command needs to be used again when gagging items have been added or removed_
+  _the /talk 9 command needs to be used again when gagging items have been added or removed_
 
-      _the effect will be doubled in real baby talk (but not in real baby whispers)_
+  _the effect will be doubled in real baby talk (but not in real baby whispers)_
 
 * **/whisper** (target) to set whisper target
