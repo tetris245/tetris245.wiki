@@ -13,6 +13,7 @@ _IN NEXT VERSION: all these commands will be extended to whispers_
    Talkmode is a number between 1 and 8:
    - 1 very light gag talk - 2 light gag talk - 3 easy gag talk - 4 normal gag talk 
    - 5 medium gag talk - 6 heavy gag talk - 7 very heavy gag talk - 8 total gag talk
+   _- IN NEXT VERSION: 9 real gag talk (the gaglevel is based on worn items)_
 
 * **/s1** (stuffhere) to speak once in light stuttering mode
 
