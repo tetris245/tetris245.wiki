@@ -32,7 +32,7 @@ _IN NEXT VERSION: all these commands will be extended to whispers_
   Since version 1.5.0, this command is improved by using lillyBC gagspeak function (https://github.com/lillyBC/bcTampermonkeys):
   - works also against deafness
   - in decoder mode, displays both versions of the message (only when the original message sent to the server was ungarbled)
-  - can't currently display both versions of whispers
+  - can't display both versions of whispers
 
 * **/hear** (hearmode) to force a specified hearing mode, no matter you have items that make you deaf or not.
 
@@ -58,5 +58,11 @@ _IN NEXT VERSION: all these commands will be extended to whispers_
 
   - -1 baby talk - 0 normal talk - 1 very light gag talk - 2 light gag talk - 3 easy gag talk
   - 4 normal gag talk - 5 medium gag talk - 6 heavy gag talk - 7 very heavy gag talk - 8 total gag talk
+
+  _- IN NEXT VERSION: 9 real gag talk (the gaglevel is based on worn items) - Notes:_
+
+      _* the /talk 9 command needs to be used again when gagging items have been added or removed_
+
+      _* the effect will be doubled in real baby talk (but not in real baby whispers)_
 
 * **/whisper** (target) to set whisper target
