@@ -14,13 +14,13 @@ Several commands are related to animations in the game or game background:
 
   You need to be administrator of the chat room to use this command, which does not modify the limited list of backgrounds available in your private room (to play with NPC) or in the asylum. 
 
-  Important: do not use a tag to search for a specific background, because you will lose the asylum backgrounds this way. You can use the search based on a name or just browse through the backgrounds until you find the one that interests you.
+  Important: do not use a tag to search for a specific background, because you will lose the asylum backgrounds this way (except if you use also BCX). You can use the search based on a name or just browse through the backgrounds until you find the one that interests you.
 
   **Note for BCX users** (https://github.com/Jomshir98/bondage-club-extended)
 
-  BCX automatically adds most of the hidden backgrounds and puts them after the standard backgrounds with the [Hidden] tag. However, it ignores the asylum backgrounds and a few hidden backgrounds, such as the hypnotic backgrounds. 
+  BCX automatically adds most of the hidden backgrounds and puts them after the standard backgrounds with the [Hidden] tag. However, it ignores a few hidden backgrounds, such as the hypnotic backgrounds and does not remove duplicated backgrounds.
 
-  It is recommended to enable BCX before loging and using the /bg1 command. By doing that, you will always have the maximum of non-platform backgrounds when using the /bg1 command, without risk to see removal of asylum backgrounds by BCX (what happens when BCX is enabled after the command).
+  It is recommended to enable BCX before loging and using the /bg1 command. By doing that, you will always have the maximum of non-platform backgrounds when using the /bg1 command. QAM will remove all duplicated backgrounds and add all missing backgrounds.
 .
 * **/colorchanger** (option) to generate an animation with color changing on a part of any character. Only one target can be active at a time. 
 
