@@ -40,7 +40,7 @@ Several commands give a limited or extended help when you are helpless in the Bo
 
   To bypass this limitation, use the value 1, it will make disappear some special devices in which you are prisoner. Supported devices:
   - futuristic crate
-  _- IN NEXT VERSION: wooden rack_
+  - wooden rack
 
 * **/totalrelease** (target) to remove all bindings, collar, harness, chastity, toys on a specified player.
 
