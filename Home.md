@@ -62,7 +62,7 @@ Note: If the chat input zone becomes 'invisible' (black with a white theme, whit
 
 Important: You need to select the "Return to chatrooms on relog" case in the Immersion settings. It can also be useful to select the "Auto-remake rooms" case.
 
-This feature is not equivalent to a page refresh or a complete log out/in (as when you leave the club and log in again). It keeps the BCX and BCE addons enabled if they were active before using it. Your QAM or BCE nickname is also preserved.
+This feature is not equivalent to a page refresh or a complete log out/in (as when you leave the club and log in again). It keeps the BCX and BCE addons enabled if they were active before using it. Your QAM, BCX or BCE nickname is also preserved.
 
 It is also different from the BCE autorelog feature as it bypasses the Relog screen. For this reason, the BCE relog function will fail when you use QAM. Just don't enable it in the BCE settings!
 
