@@ -4,9 +4,11 @@ Several commands are related to fun, pain and pleasure:
 
 * **/cum** to have directly an orgasm, even if you are in edge or deny mode.
 
-* **/invisible** to become completely invisible (anal hook needs to be allowed and BCX curses must be disabled, otherwise it wil not work).
+* **/invisible** to become completely invisible (anal hook needs to be allowed, otherwise it wil not work).
 
-  Note: to quit the invisibility mode, you need to remove the anal hook. Fastest way is by using /release followed by your real name or member number (see [BC escape commands](https://github.com/tetris245/tetris245/wiki/BC-escape-commands)).
+  Notes: 
+  - This command will fail when BCE is active. If BCE is active, log out/in without activating BCE before using this command.
+  - To quit the invisibility mode, you need to remove the anal hook. Fastest way is by using /release followed by your real name or member number (see [BC escape commands](https://github.com/tetris245/tetris245/wiki/BC-escape-commands)).
 
 * **/sleep** (target) to use the sleeping pill on yourself or another player.
 
