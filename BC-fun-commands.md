@@ -2,7 +2,7 @@ Several commands are related to fun, pain and pleasure:
 
 ## Simple commands
 
-* **/cum** to have directly an orgasm, even if you are in deny mode.
+* **/cum** to have directly an orgasm, even if you are in edge or deny mode.
 
 * **/invisible** to become completely invisible (anal hook needs to be allowed, otherwise it wil not work).
 
