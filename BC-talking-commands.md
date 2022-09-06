@@ -45,7 +45,7 @@ Note that the different garbling commands have as effect that your messages are 
 
   - 0 no stuttering - 1 light stuttering - 2 normal stuttering - 3 heavy stuttering - 4 total stuttering
 
-* **/talk** (talkmode) to enable/disable a specific talk or whisper mode, no matter you are gagged or not.
+* **/talk** (talkmode) to enable a specific talk or whisper mode, no matter you are gagged or not.
 
   Talkmode is a number between -1 and 9:
 
