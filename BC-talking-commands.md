@@ -8,7 +8,7 @@ Note that the different garbling commands have as effect that your messages are 
 
 * **/gagtalk** (talkmode) (stuffhere) to speak or whisper once in gag talk 
 
-   Talkmode is a number between 1 and 8:
+   Talkmode is a number between 1 and 9:
    - 1 very light gag talk - 2 light gag talk - 3 easy gag talk - 4 normal gag talk 
    - 5 medium gag talk - 6 heavy gag talk - 7 very heavy gag talk - 8 total gag talk
    - 9 real gag talk (the gaglevel is based on worn items)
@@ -47,7 +47,7 @@ Note that the different garbling commands have as effect that your messages are 
 
 * **/talk** (talkmode) to enable/disable a specific talk or whisper mode, no matter you are gagged or not.
 
-  Talkmode is a number between -1 and 8:
+  Talkmode is a number between -1 and 9:
 
   - -1 baby talk - 0 normal talk - 1 very light gag talk - 2 light gag talk - 3 easy gag talk
   - 4 normal gag talk - 5 medium gag talk - 6 heavy gag talk - 7 very heavy gag talk - 8 total gag talk
