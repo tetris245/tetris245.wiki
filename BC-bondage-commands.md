@@ -18,6 +18,9 @@ Several commands are related to bondage:
 
   Note: this command does not change the solidity of some modular items whose the difficulty is actually the sum of hardcoded values for each module.
 
+You can also 
+- use the several options of the /outfit command, which always include the restraints - see [BC-clothing-commands](https://github.com/tetris245/tetris245/wiki/BC-clothing-commands)
+- then use the /lock command, explained below.
 
 ## Lock command
 
