@@ -46,7 +46,7 @@ This wiki will guide you in the exploration and using of these commands. It is s
 
 Associated with the /unrestrict command - see [BC misc commands](https://github.com/tetris245/tetris245/wiki/BC-misc-commands), it allows to combine items that are normally incompatible, such as toys under the futuristic training belt for example. 
 
-_IN NEXT VERSION: * **Auto Extra Buttons In Wardrobe** - QAM Export and QAM Import - note: the Export button can be used only when you come from a chat room - more info in  [BC bondage commands](https://github.com/tetris245/tetris245/wiki/BC-bondage-commands)_
+_IN NEXT VERSION: * **Auto Extra Buttons In Wardrobe** - QAM Export and QAM Import for outfit + restraints - Note: the Export button can be used only when you come from a chat room - more info in  [BC bondage commands](https://github.com/tetris245/tetris245/wiki/BC-bondage-commands)_
 
 * **Auto-Join** - This feature is activated when you click on a chat room, even when the room is full. You will enter the room as soon as it possible, without need to wait that a slot is free in the room.
 
