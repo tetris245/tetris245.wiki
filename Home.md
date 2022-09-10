@@ -46,11 +46,13 @@ This wiki will guide you in the exploration and using of these commands. It is s
 
 Associated with the /unrestrict command - see [BC misc commands](https://github.com/tetris245/tetris245/wiki/BC-misc-commands), it allows to combine items that are normally incompatible, such as toys under the futuristic training belt for example. 
 
-_IN NEXT VERSION: * **Auto Extra Buttons In Wardrobe** - QAM Export and QAM Import - more info in  [BC bondage commands](https://github.com/tetris245/tetris245/wiki/BC-bondage-commands)_
+_IN NEXT VERSION: * **Auto Extra Buttons In Wardrobe** - QAM Export and QAM Import - note: the Export button can be used only when you come from a chat room - more info in  [BC bondage commands](https://github.com/tetris245/tetris245/wiki/BC-bondage-commands)_
 
 * **Auto-Join** - This feature is activated when you click on a chat room, even when the room is full. You will enter the room as soon as it possible, without need to wait that a slot is free in the room.
 
 * **Auto More Characters For Nickname** - Contrary to BC, you are not limited to standard characters from the English alphabet and spaces when choosing a nickname. QAM allows you to use also numbers and standard characters from non-English alphabets. See also the /name and /savename commands in [BC character commands](https://github.com/tetris245/tetris245/wiki/BC-character-commands)
+
+_IN NEXT VERSION: * **Auto More Items Are Craftable** - Contrary to BC, you can also craft the items in ItemMisc and the Spanking Toys. However, only items such as maid tray can be fully used. For locks, keys and spanking toys, you need to pretend you have a crafted version and rp!_
 
 * **Auto Patreon Cheats** - This feature enables all the official cheats, except the college uniform cheat, no matter you use a full release or a beta version.
 
