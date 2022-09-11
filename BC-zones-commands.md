@@ -24,12 +24,6 @@ Several commands allow to access specific BC zones while bypassing day/status co
 
 * **/keydeposit** (hours) to keep your keys safe in the vault. More than 7 days (168 hours) is possible.
 
-* **/kinkydungeon** to launch the Kinky Dungeon game. Remember to wear VR headset if you want others to see you play.
-
-  Without parameter, you will play the normal game. Available parameters:
-  *  devious to toggle deviouschallenge 
-  *  cheat to start with cheats (note: the cheats are based on an old version - it is planned to update them while making them more 'flexible', what requires several apart commands instead of a global command)
-
 * **/patreoncheats** to access the patreon cheats screen inside the club, when you want to change the settings.
 
   Note: After booting, all the official cheats are automatically enabled, except the college uniform cheat, no matter you use a full release or a beta version. 
