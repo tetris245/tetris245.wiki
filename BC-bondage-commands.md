@@ -26,12 +26,15 @@ You can also
 
 _IN NEXT VERSION: 2 extra buttons in the Wardrobe give easy access to the awsave/awload outfit options without need to use a command:_
 
-_- QAM Export to get the code corresponding to an outfit, including the restraints (click on the button, then leave the wardrobe, you will find the code in the chat and you can copy it in a file and/or the clipboard. _
-    _Notes: _
-   _* The Export button can be used only when you come from a chat room _
-   _* This code is compatible with the BCG tool, used by Chinese BC users.)_
+  _* QAM Export to get the code corresponding to an outfit, including the restraints (click on the button, then leave the wardrobe, you will find the code in the chat and you can copy it in a file and/or the clipboard._
 
-_- QAM Import to apply this code to yourself or another player (click on the button, then copy the code in the prompt, press 'Ok', then leave the wardrobe)_
+   _Notes:_
+
+   _- The Export button can be used only when you come from a chat room_
+
+   _- This code is compatible with the BCG tool, used by Chinese BC users.)_
+
+_* QAM Import to apply this code to yourself or another player (click on the button, then copy the code in the prompt, press 'Ok', then leave the wardrobe)_
 
 ## Lock command
 
