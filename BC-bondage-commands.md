@@ -22,9 +22,11 @@ You can also
 - use the several options of the /outfit command, which always include the restraints - see [BC-clothing-commands](https://github.com/tetris245/tetris245/wiki/BC-clothing-commands)
 - then use the /lock command, explained below.
 
+## Extra buttons in wardrobe
+
 _IN NEXT VERSION: 2 extra buttons in the Wardrobe give easy access to the awsave/awload outfit options without need to use a command:_
 
-_- QAM Export to get the code corresponding to an outfit, including the restraints (click on the button, then leave the wardrobe, you will find the code in the chat and you can copy/paste it in a file. Note: this code is compatible with the BCG tool, used by Chinese BC users.)_
+_- QAM Export to get the code corresponding to an outfit, including the restraints (click on the button, then leave the wardrobe, you will find the code in the chat and you can copy it in a file and/or the clipboard. Note: this code is compatible with the BCG tool, used by Chinese BC users.)_
 
 _- QAM Import to apply this code to yourself or another player (click on the button, then copy the code in the prompt, press 'Ok', then leave the wardrobe)_
 
