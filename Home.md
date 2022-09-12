@@ -61,8 +61,8 @@ You can change the settings by using the /patreoncheats command - see [BC zones 
 * **Auto Pictures + YouTube Videos In Chat** - This feature allows to post pictures and YouTube videos inside a chat room, you just need to post the link, which will be converted into the corresponding picture or video, for all QAM users in the room. A non-clickable link is added under the picture or video, it's especially useful for non-QAM users.
 
   Notes: 
-  - If you don't want to embed the picture or video in the chat room for some reason, use the /a command followed by the link.
   - If the chat input zone becomes 'invisible' (black with a white theme, white with a black theme), change the zoom of the page to get a normal input zone back.
+  - If you don't want to embed the picture or video in the chat room for some reason, use the /a command followed by the link.
 
 * **Auto-Relog** - This feature is activated when you are disconnected from the server. The relog is automatic and bypasses the Relog screen, so no need to enter your data again! It is also used by the /relog command - see [BC misc commands](https://github.com/tetris245/tetris245/wiki/BC-misc-commands).
 
