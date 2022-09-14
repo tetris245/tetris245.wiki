@@ -6,7 +6,7 @@ Several commands are related to fun, pain and pleasure:
 
 * **/invisible** to become completely invisible (anal hook needs to be allowed, otherwise it wil not work).
 
-  IN NEXT VERSION: wil become /invisible1
+  _IN NEXT VERSION: wil become /invisible1_
 
   Notes: 
   - This command will fail when BCE is active. If BCE is active, log out/in without activating BCE before using this command.
