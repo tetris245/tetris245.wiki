@@ -42,6 +42,8 @@ _* IN NEXT VERSION: [KD command](https://github.com/tetris245/tetris245/wiki/KD-
 
 ## Other features
 
+See [BC features](https://github.com/tetris245/tetris245/wiki/BC-features)
+
 * **Auto-Disable NPC Punishments** - After login, the NPC punishments are automatically disabled in the first existing room you enter, and the QAM greeting message will confirm that. It's not the case if you create a room or when a room is auto-remaked by BC. See also the /npcpunish command in [BC character commands](https://github.com/tetris245/tetris245/wiki/BC-character-commands)
 
 * **Auto-Disable Validation** - This feature neutralizes validation only for yourself, it means that other players will not see your real full appearance, except if they use QAM too.
