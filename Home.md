@@ -38,6 +38,8 @@ This wiki will guide you in the exploration and using of these commands. It is s
 
 * [BC zones commands](https://github.com/tetris245/tetris245/wiki/BC-zones-commands)
 
+_* IN NEXT VERSION: [KD command](https://github.com/tetris245/tetris245/wiki/KD-command)_
+
 ## Other features
 
 * **Auto-Disable NPC Punishments** - After login, the NPC punishments are automatically disabled in the first existing room you enter, and the QAM greeting message will confirm that. It's not the case if you create a room or when a room is auto-remaked by BC. See also the /npcpunish command in [BC character commands](https://github.com/tetris245/tetris245/wiki/BC-character-commands)
