@@ -12,7 +12,7 @@ Several commands are related to fun, pain and pleasure:
   - If other players seem to still see you, use the /relog command _(IN NEXT VERSION: the command will work in all cases)_
   - To quit this invisibility mode, you need to remove the anal hook. Fastest way is by using /release followed by your real name or member number (see [BC escape commands](https://github.com/tetris245/tetris245/wiki/BC-escape-commands)).
 
-_IN NEXT VERSION: * /invisible2 to become completely invisible (glitter mask must be usable, otherwise it will not work)_
+_IN NEXT VERSION: * **/invisible2** to become completely invisible (glitter mask must be usable, otherwise it will not work)_
 
 * **/sleep** (target) to use the sleeping pill on yourself or another player.
 
@@ -20,6 +20,7 @@ _IN NEXT VERSION: * /invisible2 to become completely invisible (glitter mask mus
 
 * **/superdice** (sides) to roll a superdice. Sides can vary between 2 and 999999999.
 
+_IN NEXT VERSION: ***/visible** to go back to visible state after using of an invisible command_
 
 ## Moaner command
 
