@@ -18,29 +18,29 @@ Note: Several commands require to specify a target. It can be
 
 This wiki will guide you in the exploration and using of these commands and features. It is structured in the same way as the help command since version 1.3:
 
-* [BC bondage commands](https://github.com/tetris245/tetris245/wiki/BC-bondage-commands)
+* [BC bondage commands](https://github.com/tetris245/tetris245/wiki/BC-bondage-commands) - info by using **/help bondage**
 
-* [BC character commands](https://github.com/tetris245/tetris245/wiki/BC-character-commands)
+* [BC character commands](https://github.com/tetris245/tetris245/wiki/BC-character-commands) - info by using **/help character**
 
-* [BC chat commands](https://github.com/tetris245/tetris245/wiki/BC-chat-commands)
+* [BC chat commands](https://github.com/tetris245/tetris245/wiki/BC-chat-commands) - info by using **/help chat**
 
-* [BC clothing commands](https://github.com/tetris245/tetris245/wiki/BC-clothing-commands)
+* [BC clothing commands](https://github.com/tetris245/tetris245/wiki/BC-clothing-commands) - info by using **/help clothing**
 
-* [BC escape commands](https://github.com/tetris245/tetris245/wiki/BC-escape-commands)
+* [BC escape commands](https://github.com/tetris245/tetris245/wiki/BC-escape-commands) - info by using **/help escape**
 
-_* IN NEXT VERSION: [BC features (automatic)](https://github.com/tetris245/tetris245/wiki/BC-features-(automatic)) - info by using /help features_
+_* IN NEXT VERSION: [BC features (automatic)](https://github.com/tetris245/tetris245/wiki/BC-features-(automatic)) - info by using **/help features**_
 
-* [BC fun commands](https://github.com/tetris245/tetris245/wiki/BC-fun-commands)
+* [BC fun commands](https://github.com/tetris245/tetris245/wiki/BC-fun-commands) - info by using **/help fun**
 
-_* IN NEXT VERSION: [BC kd command](https://github.com/tetris245/tetris245/wiki/BC-kd-command)_
+_* IN NEXT VERSION: [BC kd command](https://github.com/tetris245/tetris245/wiki/BC-kd-command) - info by using **/help kd**_
 
-* [BC misc commands](https://github.com/tetris245/tetris245/wiki/BC-misc-commands)
+* [BC misc commands](https://github.com/tetris245/tetris245/wiki/BC-misc-commands) - info by using **/help misc**
 
-* [BC talking commands](https://github.com/tetris245/tetris245/wiki/BC-talking-commands)
+* [BC talking commands](https://github.com/tetris245/tetris245/wiki/BC-talking-commands) - info by using **/help talking**
 
-* [BC visual commands](https://github.com/tetris245/tetris245/wiki/BC-visual-commands)
+* [BC visual commands](https://github.com/tetris245/tetris245/wiki/BC-visual-commands) - info by using **/help visual**
 
-* [BC zones commands](https://github.com/tetris245/tetris245/wiki/BC-zones-commands)
+* [BC zones commands](https://github.com/tetris245/tetris245/wiki/BC-zones-commands) - info by using **/help zones**
 
 
 
