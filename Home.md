@@ -16,7 +16,7 @@ Note: Several commands require to specify a target. It can be
 - **the real name**, not a nickname. These commands can fail if the targetname includes spaces. 
 - **the Member Number** (since version 1.4.2) - this way is safe, no risk of a failed command.
 
-This wiki will guide you in the exploration and using of these commands. It is structured in the same way as the help command since version 1.3:
+This wiki will guide you in the exploration and using of these commands and features. It is structured in the same way as the help command since version 1.3:
 
 * [BC bondage commands](https://github.com/tetris245/tetris245/wiki/BC-bondage-commands)
 
