@@ -28,6 +28,8 @@ This wiki will guide you in the exploration and using of these commands. It is s
 
 * [BC escape commands](https://github.com/tetris245/tetris245/wiki/BC-escape-commands)
 
+_* IN NEXT VERSION: [BC features (automatic)](https://github.com/tetris245/tetris245/wiki/BC-features-(automatic)) - info by using /help _
+
 * [BC fun commands](https://github.com/tetris245/tetris245/wiki/BC-fun-commands)
 
 * [BC misc commands](https://github.com/tetris245/tetris245/wiki/BC-misc-commands)
