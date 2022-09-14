@@ -6,9 +6,13 @@ Several commands are related to fun, pain and pleasure:
 
 * **/invisible** to become completely invisible (anal hook needs to be allowed, otherwise it wil not work).
 
+  IN NEXT VERSION: wil become /invisible1
+
   Notes: 
   - This command will fail when BCE is active. If BCE is active, log out/in without activating BCE before using this command.
-  - To quit the invisibility mode, you need to remove the anal hook. Fastest way is by using /release followed by your real name or member number (see [BC escape commands](https://github.com/tetris245/tetris245/wiki/BC-escape-commands)).
+  - To quit this invisibility mode, you need to remove the anal hook. Fastest way is by using /release followed by your real name or member number (see [BC escape commands](https://github.com/tetris245/tetris245/wiki/BC-escape-commands)).
+
+_IN NEXT VERSION: * /invisible2 to become completely invisible (glitter mask must be usable, otherwise it will not work)_
 
 * **/sleep** (target) to use the sleeping pill on yourself or another player.
 
