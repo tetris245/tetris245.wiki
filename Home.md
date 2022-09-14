@@ -4,7 +4,7 @@ Welcome to the Quick-AccessMenu 2.1 wiki!
 
   For an optimal using of the features included in the 3 addons, it is recommended to enable BCX and BCE before loging.
 
-## Features with commands
+## Commands and features
 
 Most of QAM features are controlled by commands that you can use only in a chat room.
 
