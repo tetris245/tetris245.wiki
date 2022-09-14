@@ -32,6 +32,8 @@ _* IN NEXT VERSION: [BC features (automatic)](https://github.com/tetris245/tetri
 
 * [BC fun commands](https://github.com/tetris245/tetris245/wiki/BC-fun-commands)
 
+_* IN NEXT VERSION: [BC kd command](https://github.com/tetris245/tetris245/wiki/BC-kd-command)_
+
 * [BC misc commands](https://github.com/tetris245/tetris245/wiki/BC-misc-commands)
 
 * [BC talking commands](https://github.com/tetris245/tetris245/wiki/BC-talking-commands)
@@ -40,5 +42,5 @@ _* IN NEXT VERSION: [BC features (automatic)](https://github.com/tetris245/tetri
 
 * [BC zones commands](https://github.com/tetris245/tetris245/wiki/BC-zones-commands)
 
-_* IN NEXT VERSION: [KD command](https://github.com/tetris245/tetris245/wiki/KD-command)_
+
 
