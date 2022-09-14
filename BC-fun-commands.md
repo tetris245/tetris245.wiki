@@ -9,7 +9,7 @@ Several commands are related to fun, pain and pleasure:
   _IN NEXT VERSION: wil become /invisible1_
 
   Notes: 
-  - If other players seem to still see you, use the /relog command to fix the issue
+  - If other players seem to still see you, use the /relog command _(IN NEXT VERSION: the command will work in all cases)_
   - To quit this invisibility mode, you need to remove the anal hook. Fastest way is by using /release followed by your real name or member number (see [BC escape commands](https://github.com/tetris245/tetris245/wiki/BC-escape-commands)).
 
 _IN NEXT VERSION: * /invisible2 to become completely invisible (glitter mask must be usable, otherwise it will not work)_
