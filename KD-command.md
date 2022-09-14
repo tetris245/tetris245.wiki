@@ -22,4 +22,4 @@ _3 - After launching of the game, you can click on the Exit button to go back to
 
  _**/kd weapons** to get all weapons_
 
-(WIP)
+
