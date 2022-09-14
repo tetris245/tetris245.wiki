@@ -22,4 +22,7 @@ _3 - After launching of the game, you can click on the Exit button to go back to
 
  _**/kd weapons** to get all weapons_
 
+_4 - Check the cheat effect on the game before repeating step 3 for another cheat_
+
+
 
