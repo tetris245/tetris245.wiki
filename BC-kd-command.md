@@ -18,6 +18,8 @@ _3 - After launching of the game, you can click on the Exit button to go back to
 
  _**/kd moreitems** to get all extra items_
 
+ _**/kd outfits** to get all outfits_
+
  _**/kd spells** to get special spells for extra slots and improved stats_
 
  _**/kd weapons** to get all weapons_
