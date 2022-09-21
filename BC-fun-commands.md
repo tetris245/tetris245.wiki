@@ -14,7 +14,7 @@ Several commands are related to fun, pain and pleasure:
 
 * **/superdice** (sides) to roll a superdice. Sides can vary between 2 and 999999999.
 
-***/visible** to go back to visible state after using of an invisible command
+* **/visible** to go back to visible state after using of an invisible command
 
   Note: To use again an invisible command after an invisible-visible sequence, you need first to log out/in.
 
