@@ -59,4 +59,4 @@ This command has several options, which always include the restraints:
 
 * **/outfit awload** to apply the code of an outfit on yourself or another player. You will have 5 seconds to click on target. If you are successful, the outfit will be loaded, otherwise you need to retry.
 
-_IN NEXT VERSION: * **Auto Extra Buttons In Wardrobe** - QAM Export and QAM Import (that can be used more easily than the awsave/awload outfit options) - more info in  [BC bondage commands](https://github.com/tetris245/tetris245/wiki/BC-bondage-commands)_
+Note: You have also * **Auto Extra Buttons In Wardrobe** - QAM Export and QAM Import (that can be used more easily than the awsave/awload outfit options) - more info in  [BC bondage commands](https://github.com/tetris245/tetris245/wiki/BC-bondage-commands)
