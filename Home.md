@@ -28,11 +28,11 @@ This wiki will guide you in the exploration and using of these commands and feat
 
 * [BC escape commands](https://github.com/tetris245/tetris245/wiki/BC-escape-commands) - info by using **/help escape**
 
-_* IN NEXT VERSION: [BC features (automatic)](https://github.com/tetris245/tetris245/wiki/BC-features-(automatic)) - info by using **/help features**_
+* IN NEXT VERSION: [BC features (automatic)](https://github.com/tetris245/tetris245/wiki/BC-features-(automatic)) - info by using **/help features**
 
 * [BC fun commands](https://github.com/tetris245/tetris245/wiki/BC-fun-commands) - info by using **/help fun**
 
-_* IN NEXT VERSION: [BC kd command](https://github.com/tetris245/tetris245/wiki/BC-kd-command) - info by using **/help kd**_
+* IN NEXT VERSION: [BC kd command](https://github.com/tetris245/tetris245/wiki/BC-kd-command) - info by using **/help kd**
 
 * [BC misc commands](https://github.com/tetris245/tetris245/wiki/BC-misc-commands) - info by using **/help misc**
 
