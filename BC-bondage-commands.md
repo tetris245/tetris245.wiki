@@ -28,11 +28,9 @@ You can also
 
   * QAM Export to get the code corresponding to an outfit, including the restraints (click on the button, then leave the wardrobe, you will find the code in the chat and you can copy it in a file and/or the clipboard._
 
-   Notes:
-
-   - The Export button can be used only when you come from a chat room
-
-   - This code is compatible with the BCG tool, used by Chinese BC users.)
+     Notes:
+      - The Export button can be used only when you come from a chat room
+      - This code is compatible with the BCG tool, used by Chinese BC users.
 
   * QAM Import to apply this code to yourself or another player (click on the button, then copy the code in the prompt, press 'Ok', then leave the wardrobe)
 
