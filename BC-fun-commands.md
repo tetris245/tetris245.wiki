@@ -4,15 +4,9 @@ Several commands are related to fun, pain and pleasure:
 
 * **/cum** to have directly an orgasm, even if you are in edge or deny mode.
 
-* **/invisible** to become completely invisible (anal hook needs to be allowed, otherwise it wil not work).
+* **/invisible1** to become completely invisible (anal hook needs to be allowed, otherwise it wil not work).
 
-  _IN NEXT VERSION: wil become /invisible1_
-
-  Notes: 
-  - If other players seem to still see you, use the /relog command _(IN NEXT VERSION: the command will work in all cases)_
-  - To quit this invisibility mode, you need to remove the anal hook. Fastest way is by using /release followed by your real name or member number (see [BC escape commands](https://github.com/tetris245/tetris245/wiki/BC-escape-commands)).
-
-_IN NEXT VERSION: * **/invisible2** to become completely invisible (glitter mask must be usable, otherwise it will not work)_
+* **/invisible2** to become completely invisible (glitter mask must be usable, otherwise it will not work)
 
 * **/sleep** (target) to use the sleeping pill on yourself or another player.
 
@@ -20,9 +14,9 @@ _IN NEXT VERSION: * **/invisible2** to become completely invisible (glitter mask
 
 * **/superdice** (sides) to roll a superdice. Sides can vary between 2 and 999999999.
 
-_IN NEXT VERSION: ***/visible** to go back to visible state after using of an invisible command_
+***/visible** to go back to visible state after using of an invisible command
 
-_Note: To use again an invisible command after an invisible-visible sequence, you need first to log out/in._
+  Note: To use again an invisible command after an invisible-visible sequence, you need first to log out/in.
 
 ## Moaner command
 
