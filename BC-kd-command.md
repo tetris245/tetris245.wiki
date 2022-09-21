@@ -1,4 +1,4 @@
-This command will lauch the Kinky Dungeon game from a chat room. You need to use it as explained below:
+This command will launch the Kinky Dungeon game from a chat room. You need to use it as explained below:
 
 1 - Optionally, use **/kd devious** to toggle the Devious Challenge mode
 
