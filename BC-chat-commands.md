@@ -28,6 +28,8 @@ Several commands give extra features in the chat room:
 
 * **/profile** (target) to have direct access to the profile description of any player in the chat room
 
+_IN NEXT VERSION: will become /bio_
+
 * **/search** (areaname) to open room search when you are in a chat room. 
 
   You must specify the area (club, larp or asylum) - larp will give the same results as club.
