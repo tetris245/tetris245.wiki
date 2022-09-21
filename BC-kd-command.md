@@ -6,17 +6,17 @@ This command will lauch the Kinky Dungeon game from a chat room. You need to use
 
 3 - After launching of the game, you can click on the Exit button to go back to the chatroom and use a command with cheat:
 
-  -**/kd maxstats** to get high stats and many potions
+  * **/kd maxstats** to get high stats and many potions
 
-  -**/kd moreitems** to get all extra items
+  * **/kd moreitems** to get all extra items
 
-  -**/kd outfits** to get all outfits
+  * **/kd outfits** to get all outfits
 
-  -**/kd restraints** to get all restraints
+  * **/kd restraints** to get all restraints
 
-   -**/kd spells** to get special spells for extra slots and improved stats
+  * **/kd spells** to get special spells for extra slots and improved stats
 
-   -**/kd weapons** to get all weapons
+   * **/kd weapons** to get all weapons
 
 4 - Check the cheat effect on the game before repeating step 3 for another cheat
 
