@@ -26,7 +26,7 @@ You can also
 
 2 extra buttons in the Wardrobe give easy access to the awsave/awload outfit options without need to use a command:
 
-  * QAM Export to get the code corresponding to an outfit, including the restraints (click on the button, then leave the wardrobe, you will find the code in the chat and you can copy it in a file and/or the clipboard._
+  * QAM Export to get the code corresponding to an outfit, including the restraints (click on the button, then leave the wardrobe, you will find the code in the chat and you can copy it in a file and/or the clipboard.
 
      Notes:
       - The Export button can be used only when you come from a chat room
