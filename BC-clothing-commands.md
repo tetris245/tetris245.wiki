@@ -61,4 +61,4 @@ This command has several options, which always include the restraints:
 
 Note: You have also * **Auto Extra Buttons In Wardrobe** - QAM Export and QAM Import (that can be used more easily than the awsave/awload outfit options) - more info in  [BC bondage commands](https://github.com/tetris245/tetris245/wiki/BC-bondage-commands)
 
-**IN NEXT VERSION: the awsave and awload options will be removed, as these features can be more easily accessed with the extra buttons in the wardrobe**
+_IN NEXT VERSION: the awsave and awload options will be removed, as these features can be more easily accessed with the extra buttons in the wardrobe_
