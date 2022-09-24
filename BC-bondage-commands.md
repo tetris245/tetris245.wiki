@@ -24,7 +24,7 @@ You can also
 
 ## Extra buttons in wardrobe
 
-2 extra buttons in the Wardrobe give easy access to options previously available as commands:
+2 extra buttons in the wardrobe give easy access to options previously available as commands:
 
   * QAM Export to get the code corresponding to an outfit, including the restraints (click on the button, then leave the wardrobe, you will find the code in the chat and you can copy it in a file and/or the clipboard.
 
