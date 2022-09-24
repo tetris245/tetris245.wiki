@@ -28,11 +28,21 @@ You can also
 
   * QAM Export to get the code corresponding to an outfit, including the restraints (click on the button, then leave the wardrobe, you will find the code in the chat and you can copy it in a file and/or the clipboard.
 
+    _IN NEXT VERSION: will be renamed "Export'_
+
      Notes:
       - The Export button can be used only when you come from a chat room
       - This code is compatible with the BCG tool, used by Chinese BC users.
 
   * QAM Import to apply this code to yourself or another player (click on the button, then copy the code in the prompt, press 'Ok', then leave the wardrobe)
+
+    _IN NEXT VERSION: will be replaced by 3 buttons:_
+
+    _- Import1 = only clothing + restraints_
+
+    _- Import2 = clothing + restraints + cosplay items correponding to HairAccessory1, TailStraps and Wings (note: cosplay items can also be used in several other slots, but are viewed as normal clothing)_
+
+    _- Import3 = full import including body changes (Eyes, Hair, Mouth, etc.)_
 
 ## Lock command
 
