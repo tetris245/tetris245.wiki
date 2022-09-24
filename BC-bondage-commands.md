@@ -44,6 +44,8 @@ You can also
 
     _- Import3 = full import including body changes (Eyes, Hair, Mouth, etc.)_
 
+Note: If you don't have direct access to the wardrobe, use the /wardrobe (target) command. See [BC-clothing-commands](https://github.com/tetris245/tetris245/wiki/BC-clothing-commands)
+
 ## Lock command
 
 This command allows to add locks on all lockable items for yourself or another player. The lock type is specified by a number between 1 and 16.
