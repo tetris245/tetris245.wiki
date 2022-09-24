@@ -40,7 +40,7 @@ You can also
 
     _- Import1 = only clothing + restraints_
 
-    _- Import2 = clothing + restraints + cosplay items correponding to HairAccessory1, TailStraps and Wings (note: cosplay items can also be used in several other slots, but are there viewed as normal clothing)_
+    _- Import2 = clothing + restraints + cosplay items correponding to HairAccessory1, HairAccessory2, TailStraps and Wings_
 
     _- Import3 = full import including body changes (Eyes, Hair, Mouth, etc.)_
 
