@@ -44,6 +44,8 @@ You can also
 
     _- Import3 = full import including body changes (Eyes, Hair, Mouth, etc.)_
 
+    _Besides, the import will not be allowed to a locked slot (it implies you need to remove the lock if you want a more complete import)_
+
 Notes: 
 
 - If you don't have direct access to the wardrobe, use the /wardrobe (target) command. See [BC-clothing-commands](https://github.com/tetris245/tetris245/wiki/BC-clothing-commands)
