@@ -44,7 +44,7 @@ You can also
 
     _- Import3 = full import including body changes (Eyes, Hair, Mouth, etc.)_
 
-    _Besides, the import will not be allowed to a locked slot (it implies you need to remove the lock if you want a more complete import)_
+    _Besides, the import will not be allowed to a locked slot (it implies you need first to remove the locks if you want a more complete import)_
 
 Notes: 
 
