@@ -42,7 +42,7 @@ Several commands are related to animations in the game or game background:
   - Only on yourself: jump, roof
   - Use /pose2 reset (target) to go back to neutral pose - if it fails on yourself when BCE ie enabled, use /pose baseupper
 
-   Note: Many poses are based and/or inspired by the BCE addon https://sidiousious.gitlab.io/bce/ - the name pose2 has been choosen to avoid conflict with this addon. 
+   Note: Many poses are based and/or inspired by the FBC addon https://sidiousious.gitlab.io/bce/ - the name pose2 has been choosen to avoid conflict with this addon. 
 
 * **/see** (visionmode) (blurlevel) to force a specified vision mode and optionally a blur effect level, no matter you have items that make you blind or not, or your settings for the blur effect.
 
