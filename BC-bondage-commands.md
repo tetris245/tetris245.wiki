@@ -51,7 +51,7 @@ You can also
 Notes: 
 
 - If you don't have direct access to the wardrobe, use the /wardrobe (target) command. See [BC-clothing-commands](https://github.com/tetris245/tetris245/wiki/BC-clothing-commands)
-- BCX and BCE options inside the wardrobe are without any effect on QAM export/import.
+- BCX and FBC options inside the wardrobe are without any effect on QAM export/import.
 
 ## Lock command
 
