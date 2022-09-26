@@ -40,7 +40,7 @@ Several commands are related to animations in the game or game background:
   - armsfree, belly, boxtied, cuffed, elbowtied, exercise, kneel1, kneel2, legsclosed, legsopen
   - pet, spreadarms1, spreadarms2, spreadeagle1, spreadeagle2, spreadlegs, stand, suspension, tapedhands
   - Only on yourself: jump, roof
-  - Use /pose2 reset (target) to go back to neutral pose - if it fails on yourself when BCE ie enabled, use /pose baseupper
+  - Use /pose2 reset (target) to go back to neutral pose - if it fails on yourself when FBC ie enabled, use /pose baseupper
 
    Note: Many poses are based and/or inspired by the FBC addon https://sidiousious.gitlab.io/bce/ - the name pose2 has been choosen to avoid conflict with this addon. 
 
