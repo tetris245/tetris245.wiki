@@ -46,8 +46,6 @@ You can also
 
     _Besides, the import will not be allowed to a locked slot (it implies you need first to remove the locks if you want a more complete import)_
 
-    _This operation wil not remove clothes and items that are not replaced._ 
-
 Notes: 
 
 - If you don't have direct access to the wardrobe, use the /wardrobe (target) command. See [BC-clothing-commands](https://github.com/tetris245/tetris245/wiki/BC-clothing-commands)
