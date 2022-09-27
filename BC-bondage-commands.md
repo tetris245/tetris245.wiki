@@ -46,6 +46,8 @@ You can also
 
     _Besides, the import will not be allowed to a locked slot (it implies you need first to remove the locks if you want a more complete import)_
 
+    _Collar, harness, chastity, toys are removed only if they are replaced by the import operation._
+
 Notes: 
 
 - If you don't have direct access to the wardrobe, use the /wardrobe (target) command. See [BC-clothing-commands](https://github.com/tetris245/tetris245/wiki/BC-clothing-commands)
