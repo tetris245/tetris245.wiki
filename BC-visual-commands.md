@@ -49,6 +49,8 @@ Several commands are related to animations in the game or game background:
   Visionmode is a number between 0 and 3:
   - 0 normal vision - 1 light blindness - 2 normal blindness - 3 heavy blindness 
 
+  _IN NEXT VERSION: /see 0 will also cancels the VR Headset effects_
+
   Blurlevel is a number between 0 and 4:
   - 0 no blur effect - 1 light blur effect - 2 normal blur effect - 3 heavy blur effect - 4 total blur effect
 
