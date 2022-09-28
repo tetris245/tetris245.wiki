@@ -18,9 +18,9 @@ Several commands are related to bondage:
 
   Note: this command does not change the solidity of some modular items whose the difficulty is actually the sum of hardcoded values for each module.
 
-You can also 
-- use the several options of the /outfit command, which always include the restraints - see [BC-clothing-commands](https://github.com/tetris245/tetris245/wiki/BC-clothing-commands)
-- then use the /lock command, explained below.
+You can also use
+- the several options of the /outfit command, which always include the restraints - see [BC-clothing-commands](https://github.com/tetris245/tetris245/wiki/BC-clothing-commands)
+- the extra buttons in wardrobe and the /lock command (see below)
 
 ## Extra buttons in wardrobe
 
@@ -52,6 +52,8 @@ Notes:
 
 - If you don't have direct access to the wardrobe, use the /wardrobe (target) command. See [BC-clothing-commands](https://github.com/tetris245/tetris245/wiki/BC-clothing-commands)
 - BCX and FBC options inside the wardrobe are without any effect on QAM export/import.
+- The items with several options are always imported in their default state, you need to manually change the settings
+- QAM export/import does not handle the keys, you can use the /lock command (see below)
 
 ## Lock command
 
