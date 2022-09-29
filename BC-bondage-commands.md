@@ -44,11 +44,11 @@ You can also use
 
     _- Import3 = full import including body changes (Eyes, Hair, Mouth, etc.)_
 
-    _Besides, the import will not be allowed to a locked slot (it implies you need first to remove the locks if you want a more complete import - see /unlock command in (https://github.com/tetris245/tetris245/wiki/BC-escape-commands))_
+    _Besides, the import will not be allowed to a locked slot (it implies you need first to remove the locks if you want a more complete import - see /unlock command in [BC escape commands] https://github.com/tetris245/tetris245/wiki/BC-escape-commands)_
 
     _Collar, harness, chastity, toys are removed only if they are replaced by the import operation._
 
-Notes: 
+Notes:  
 
 - If you don't have direct access to the wardrobe, use the /wardrobe (target) command. See [BC-clothing-commands](https://github.com/tetris245/tetris245/wiki/BC-clothing-commands)
 - BCX and FBC options inside the wardrobe are without any effect on QAM export/import.
