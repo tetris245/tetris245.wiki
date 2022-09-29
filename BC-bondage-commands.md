@@ -44,7 +44,7 @@ You can also use
 
     _- Import3 = full import including body changes (Eyes, Hair, Mouth, etc.)_
 
-    _Besides, the import will not be allowed to a locked slot (it implies you need first to remove the locks if you want a more complete import)_
+    _Besides, the import will not be allowed to a locked slot (it implies you need first to remove the locks if you want a more complete import - see /unlock command in (https://github.com/tetris245/tetris245/wiki/BC-escape-commands))_
 
     _Collar, harness, chastity, toys are removed only if they are replaced by the import operation._
 
