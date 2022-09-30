@@ -66,7 +66,7 @@ _0 no module - 1 light - 2 heavy - 3 noise-cancelling_
  
 _Available options for chin strap:_
 
-_0 No chin strap ^1 chin strap_
+_0 No chin strap - 1 chin strap_
 
 _IN NEXT VERSION: * **/vrsee** (background) (mode) (game) to change the settings of a worn VR Headset, even when you are bound_
 
