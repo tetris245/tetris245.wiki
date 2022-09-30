@@ -56,5 +56,16 @@ Several commands are related to animations in the game or game background:
 
 * **/speak** or **/mouth** or **/speech** to enable mouth animation when talking in chat
 
-  
+_IN NEXT VERSION: * **/vrsee** (background) (mode) (game) to change the settings of a worn VR Headset, even when you are bound_
 
+_Available backgrounds:_
+
+_0 No background - 1 Virtual World - 2 Dungeon - 3 High-Tech - 4 Ancient Ruins - 5 Trance_
+ 
+_Available modes:_
+
+_0 Passthrough - 1 VR off - 2 VR on - 3 VR on + Hide restraints_
+ 
+_Available games:_
+
+_0 No game - 1 Kinky Dungeon_
