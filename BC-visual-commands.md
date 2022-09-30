@@ -54,6 +54,20 @@ Several commands are related to animations in the game or game background:
 
 * **/speak** or **/mouth** or **/speech** to enable mouth animation when talking in chat
 
+_IN NEXT VERSION: * **/trsee** (visor) (deafening module) (chin strap) to change the settings of a worn Techno Helmet, even when you are bound_
+
+_Available visors:_
+
+_0 No visor - 1 transparent - 2 light tinted - 3 heavy tinted - 4 opaque - 5 hypnotic_
+ 
+_Available deafening modules:_
+
+_0 no module - 1 light - 2 heavy - 3 noise-cancelling_
+ 
+_Available options for chin strap:_
+
+_0 No chin strap ^1 chin strap_
+
 _IN NEXT VERSION: * **/vrsee** (background) (mode) (game) to change the settings of a worn VR Headset, even when you are bound_
 
 _Available backgrounds:_
