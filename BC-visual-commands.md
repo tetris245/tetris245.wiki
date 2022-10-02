@@ -21,6 +21,10 @@ Several commands are related to animations in the game or game background:
   BCX automatically adds most of the hidden backgrounds and puts them after the standard backgrounds with the [Hidden] tag. However, it ignores a few hidden backgrounds, such as the hypnotic backgrounds and does not remove duplicated backgrounds.
 
   It is recommended to enable BCX before loging and using the /bg1 command. By doing that, you will always have the maximum of non-platform backgrounds. QAM will remove all duplicated backgrounds and add all missing backgrounds.
+
+_IN NEXT VERSION: * **/bg2** (number) to use the hidden Platform backgrounds. Number must be between 1 and 86. Use /bg2 or /bg2 0 to get the list of these backgrounds._
+
+_You need to be administrator of the chat room to use this command._
 .
 * **/colorchanger** (option) to generate an animation with color changing on a part of any character. Only one target can be active at a time. 
 
