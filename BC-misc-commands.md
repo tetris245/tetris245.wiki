@@ -4,7 +4,7 @@ Two help commands are available:
 
 * **/clubhelp** to display the list of standard BC commands (+ the FBC commands https://sidiousious.gitlab.io/bce/ if you have enabled this addon)
 
-* **/help** (category) to display the list of QAM commands. Available categories: bondage, character, chat, clothing, escape, fun, misc, pleasure, talking, visual, zones. These categories correspond to the concerned pages of this wiki.
+* **/help** (category) to display the list of QAM commands. Available categories: bondage, character, chat, clothing, escape, features, fun, kd, misc, pleasure, talking, visual, zones. These categories correspond to the concerned pages of this wiki.
 
   Use **/help new** to get info about changes in current QAM version.
 
