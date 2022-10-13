@@ -12,7 +12,7 @@ Associated with the /unrestrict command - see [BC misc commands](https://github.
 
 * **Auto More Characters For Nickname** - Contrary to BC, you are not limited to standard characters from the English alphabet and spaces when choosing a nickname. QAM allows you to use also numbers and standard characters from non-English alphabets. See also the /name and /savename commands in [BC character commands](https://github.com/tetris245/tetris245/wiki/BC-character-commands)
 
-* **Auto More Items Are Craftable** - Contrary to BC, you can also craft the items in ItemMisc and the Spanking Toys. However, only a few extra items such as serving tray can be fully used. For locks and keys, you need to pretend you have a crafted version and rp! Also, don't forget that some items require the QAM unrestrict mode to be used.
+* **Auto More Items Are Craftable** - Contrary to BC, you can also craft the items in ItemMisc and the Spanking Toys. However, only a few extra items such as serving tray can be fully used. For locks, keys and the category 'spanking toys', you need to pretend you have a crafted version and rp! Also, don't forget that some items require the QAM unrestrict mode to be used.
 
 * **Auto Patreon Cheats** - This feature enables all the official cheats, except the college uniform cheat, no matter you use a full release or a beta version.
 
