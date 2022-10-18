@@ -44,7 +44,7 @@ You can also use
 
     Worn collar, harness, chastity, toys are removed only if they are replaced by the import operation.
     
-    The items with several options are always imported in their default state, you need to manually change the settings
+    The items with several options are always imported in their default state, you need to manually change the settings.
 
 Notes:  
 
