@@ -22,9 +22,9 @@ Several commands are related to animations in the game or game background:
 
   It is recommended to enable BCX before loging and using the /bg1 command. By doing that, you will always have the maximum of non-platform backgrounds. QAM will remove all duplicated backgrounds and add all missing backgrounds.
 
-_IN NEXT VERSION: * **/bg2** (number) to use the hidden Platform backgrounds. Number must be between 1 and 86. Use /bg2 or /bg2 0 to get the list of these backgrounds._
+* **/bg2** (number) to use the hidden Platform backgrounds. Number must be between 1 and 86. Use /bg2 or /bg2 0 to get the list of these backgrounds._
 
-_You need to be administrator of the chat room to use this command._
+  You need to be administrator of the chat room to use this command.
 .
 * **/colorchanger** (option) to generate an animation with color changing on a part of any character. Only one target can be active at a time. 
 
@@ -58,30 +58,30 @@ _You need to be administrator of the chat room to use this command._
 
 * **/speak** or **/mouth** or **/speech** to enable mouth animation when talking in chat
 
-_IN NEXT VERSION: * **/trsee** (visor) (deafening module) (chin strap) to change the settings of a worn Techno Helmet, even when you are bound_
+* **/trsee** (visor) (deafening module) (chin strap) to change the settings of a worn Techno Helmet, even when you are bound
 
-_Available visors:_
+  Available visors:
 
-_0 No visor - 1 transparent - 2 light tinted - 3 heavy tinted - 4 opaque - 5 hypnotic_
+  0 No visor - 1 transparent - 2 light tinted - 3 heavy tinted - 4 opaque - 5 hypnotic
  
-_Available deafening modules:_
+  Available deafening modules:
 
-_0 no module - 1 light - 2 heavy - 3 noise-cancelling_
+  0 no module - 1 light - 2 heavy - 3 noise-cancelling
  
-_Available options for chin strap:_
+  Available options for chin strap:
 
-_0 No chin strap - 1 chin strap_
+  0 No chin strap - 1 chin strap
 
-_IN NEXT VERSION: * **/vrsee** (background) (mode) (game) to change the settings of a worn VR Headset, even when you are bound_
+* **/vrsee** (background) (mode) (game) to change the settings of a worn VR Headset, even when you are bound
 
-_Available backgrounds:_
+  Available backgrounds:
 
-_0 No background - 1 Virtual World - 2 Dungeon - 3 High-Tech - 4 Ancient Ruins - 5 Trance_
+  0 No background - 1 Virtual World - 2 Dungeon - 3 High-Tech - 4 Ancient Ruins - 5 Trance
  
-_Available modes:_
+  Available modes:
 
-_0 Passthrough - 1 VR off - 2 VR on - 3 VR on + Hide restraints_
+  0 Passthrough - 1 VR off - 2 VR on - 3 VR on + Hide restraints
  
-_Available games:_
+  Available games:
 
-_0 No game - 1 Kinky Dungeon_
+  0 No game - 1 Kinky Dungeon
