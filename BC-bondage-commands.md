@@ -24,35 +24,32 @@ You can also use
 
 ## Extra buttons in wardrobe
 
-2 extra buttons in the wardrobe give easy access to options previously available as commands:
+4 extra buttons in the wardrobe give easy access to options previously available as commands:
 
-  * QAM Export to get the code corresponding to an outfit, including the restraints (click on the button, then leave the wardrobe, you will find the code in the chat and you can copy it in a file and/or the clipboard.
-
-    _IN NEXT VERSION: will be renamed "Export'_
+  * Export button to get the code corresponding to an outfit, including the restraints (click on the button, then leave the wardrobe, you will find the code in the chat and you can copy it in a file and/or the clipboard.
 
      Notes:
       - The Export button can be used only when you come from a chat room
       - This code is compatible with the BCG tool, used by Chinese BC users.
 
-  * QAM Import to apply this code to yourself or another player (click on the button, then copy the code in the prompt, press 'Ok', then leave the wardrobe)
+  * 3 Import buttons to apply this code to yourself or another player (click on the button, then copy the code in the prompt, press 'Ok', then leave the wardrobe)
 
-    _IN NEXT VERSION: will be replaced by 3 buttons:_
+    - Import1 = only clothing + restraints
 
-    _- Import1 = only clothing + restraints_
+    - Import2 = clothing + restraints + cosplay items correponding to HairAccessory1, HairAccessory2, TailStraps and Wings
 
-    _- Import2 = clothing + restraints + cosplay items correponding to HairAccessory1, HairAccessory2, TailStraps and Wings_
+    - Import3 = full import including body changes (Eyes, Hair, Mouth, etc.)
 
-    _- Import3 = full import including body changes (Eyes, Hair, Mouth, etc.)_
+    The import is not allowed to a locked slot (it implies you need first to remove the locks if you want a more complete import - see /unlock command in [BC escape commands](https://github.com/tetris245/tetris245/wiki/BC-escape-commands))
 
-    _Besides, the import will not be allowed to a locked slot (it implies you need first to remove the locks if you want a more complete import - see /unlock command in [BC escape commands](https://github.com/tetris245/tetris245/wiki/BC-escape-commands))_
-
-    _Collar, harness, chastity, toys are removed only if they are replaced by the import operation._
+    Worn collar, harness, chastity, toys are removed only if they are replaced by the import operation.
+    
+    The items with several options are always imported in their default state, you need to manually change the settings
 
 Notes:  
 
 - If you don't have direct access to the wardrobe, use the /wardrobe (target) command. See [BC clothing commands](https://github.com/tetris245/tetris245/wiki/BC-clothing-commands)
 - BCX and FBC options inside the wardrobe are without any effect on QAM export/import.
-- The items with several options are always imported in their default state, you need to manually change the settings
 - QAM export/import does not handle the keys, you can use the /lock command (see below)
 
 ## Lock command
