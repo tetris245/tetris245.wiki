@@ -53,12 +53,4 @@ This command has several options, which always include the restraints:
 
 * **/outfit load1** or **/outfit load2** or **/outfit load3** to apply the corresponding saved outfit on yourself or another player. You will have 5 seconds to click on target. If you are successful, the outfit will be loaded, otherwise you need to retry.
 
-* **/outfit awsave** to save an outfit under the form of a code. You will have 5 seconds to click on target. If you are successful, the outfit will be saved, otherwise you need to retry. 
-
-   You can copy the provided code in a file and/or the clipboard. Note: this code is compatible with the BCG tool, used by Chinese BC users.
-
-* **/outfit awload** to apply the code of an outfit on yourself or another player. You will have 5 seconds to click on target. If you are successful, the outfit will be loaded, otherwise you need to retry.
-
-Note: You have also * **Auto Extra Buttons In Wardrobe** - QAM Export and QAM Import (that can be used more easily than the awsave/awload outfit options) - more info in  [BC bondage commands](https://github.com/tetris245/tetris245/wiki/BC-bondage-commands)
-
-_IN NEXT VERSION: the awsave and awload options will be removed, as these features can be more easily accessed with the extra buttons in the wardrobe_
+Note: You have also * **Auto Extra Buttons In Wardrobe** - Export and Import (based on removed awsave/awload options) - more info in  [BC bondage commands](https://github.com/tetris245/tetris245/wiki/BC-bondage-commands)
