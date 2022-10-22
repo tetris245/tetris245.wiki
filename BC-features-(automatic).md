@@ -24,6 +24,8 @@ You can change the settings by using the /patreoncheats command - see [BC zones 
   - If the chat input zone becomes 'invisible' (black with a white theme, white with a black theme), change the zoom of the page to get a normal input zone back.
   - If you don't want to embed the picture or video in the chat room for some reason, use the /a command followed by the link.
 
+_IN NEXT VERSION: * **Auto Pose Menu Available Everywhere** - When you click on yourself, the pose menu will always be available (contrary to BC, it is not limited to chat rooms and Photographic room)_
+
 * **Auto-Relog** - This feature is activated when you are disconnected from the server. The relog is automatic and bypasses the Relog screen, so no need to enter your data again! It is also used by the /relog command - see [BC misc commands](https://github.com/tetris245/tetris245/wiki/BC-misc-commands).
 
 Important: You need to select the "Return to chatrooms on relog" case in the Immersion settings. It can also be useful to select the "Auto-remake rooms" case.
