@@ -32,6 +32,8 @@ Several commands give a limited or extended help when you are helpless in the Bo
 
   This command can't remove items protected by lover or owner locks, except if you use it on yourself or are the lover/owner.
 
+_IN NEXT VERSION: will be renamed **/untie**_
+
 * **/solidity** (value) to change the solidity of your most current bindings. The value must be between 1 and 99. 
 
   Use low values to make your escape more easy, because high values will make it impossible!
