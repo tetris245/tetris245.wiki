@@ -8,6 +8,8 @@ Associated with the /unrestrict command - see [BC misc commands](https://github.
 
 * **Auto Extra Buttons In Wardrobe** - Export and Import for outfit + restraints - Note: the Export button can be used only when you come from a chat room - more info in  [BC bondage commands](https://github.com/tetris245/tetris245/wiki/BC-bondage-commands)
 
+_IN NEXT VERSION: * **Auto General Availability of Pose Menu** - When you click on yourself, the pose menu will always be available (contrary to BC, it is not limited to chat rooms and Photographic room)_
+
 * **Auto-Join** - This feature is activated when you click on a chat room, even when the room is full. You will enter the room as soon as it possible, without need to wait that a slot is free in the room.
 
 * **Auto More Characters For Nickname** - Contrary to BC, you are not limited to standard characters from the English alphabet and spaces when choosing a nickname. QAM allows you to use also numbers and standard characters from non-English alphabets. See also the /name and /savename commands in [BC character commands](https://github.com/tetris245/tetris245/wiki/BC-character-commands)
@@ -24,7 +26,7 @@ You can change the settings by using the /patreoncheats command - see [BC zones 
   - If the chat input zone becomes 'invisible' (black with a white theme, white with a black theme), change the zoom of the page to get a normal input zone back.
   - If you don't want to embed the picture or video in the chat room for some reason, use the /a command followed by the link.
 
-_IN NEXT VERSION: * **Auto Pose Menu Available Everywhere** - When you click on yourself, the pose menu will always be available (contrary to BC, it is not limited to chat rooms and Photographic room)_
+_IN NEXT VERSION: * **Auto Priority to Pose Menu** when you click on yourself (instead of Facial Expression menu)_
 
 * **Auto-Relog** - This feature is activated when you are disconnected from the server. The relog is automatic and bypasses the Relog screen, so no need to enter your data again! It is also used by the /relog command - see [BC misc commands](https://github.com/tetris245/tetris245/wiki/BC-misc-commands).
 
