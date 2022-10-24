@@ -1,5 +1,7 @@
 Several automatic features are provided by QAM:
 
+_IN NEXT VERSION: * **Auto Access to Pose and Facial Expressions menus on Any Player** (however, the effect on facial expressions is limited)_
+
 * **Auto-Disable NPC Punishments** - After login, the NPC punishments are automatically disabled in the first existing room you enter, and the QAM greeting message will confirm that. It's not the case if you create a room or when a room is auto-remaked by BC. See also the /npcpunish command in [BC character commands](https://github.com/tetris245/tetris245/wiki/BC-character-commands)
 
 * **Auto-Disable Validation** - This feature neutralizes validation only for yourself, it means that other players will not see your real full appearance, except if they use QAM too.
@@ -8,7 +10,7 @@ Associated with the /unrestrict command - see [BC misc commands](https://github.
 
 * **Auto Extra Buttons In Wardrobe** - Export and Import for outfit + restraints - Note: the Export button can be used only when you come from a chat room - more info in  [BC bondage commands](https://github.com/tetris245/tetris245/wiki/BC-bondage-commands)
 
-_IN NEXT VERSION: * **Auto General Availability of Pose Menu** - When you click on yourself, the pose menu will always be available (contrary to BC, it is not limited to chat rooms and Photographic room)_
+_IN NEXT VERSION: * **Auto General Availability of Pose Menu** - When you click on yourself or any other player, the pose menu will always be available (contrary to BC, it is not limited to chat rooms and Photographic room)_
 
 * **Auto-Join** - This feature is activated when you click on a chat room, even when the room is full. You will enter the room as soon as it possible, without need to wait that a slot is free in the room.
 
