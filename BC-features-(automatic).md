@@ -22,7 +22,7 @@ _IN NEXT VERSION: * **Auto General Availability of Pose Menu** - When you click 
 
 You can change the settings by using the /patreoncheats command - see [BC zones commands](https://github.com/tetris245/tetris245/wiki/BC-zones-commands)
 
-* **Auto Pictures + YouTube Videos In Chat** - This feature allows to post pictures and YouTube videos inside a chat room, you just need to post the link, which will be converted into the corresponding picture or video, for all QAM users in the room. A non-clickable link is added under the picture or video, it's especially useful for non-QAM users.
+* _Will be removed in NEXT VERSION_ **Auto Pictures + YouTube Videos In Chat** - This feature allows to post pictures and YouTube videos inside a chat room, you just need to post the link, which will be converted into the corresponding picture or video, for all QAM users in the room. A non-clickable link is added under the picture or video, it's especially useful for non-QAM users.
 
   Notes: 
   - If the chat input zone becomes 'invisible' (black with a white theme, white with a black theme), change the zoom of the page to get a normal input zone back.
