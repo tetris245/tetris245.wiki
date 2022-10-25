@@ -1,6 +1,6 @@
 Several automatic features are provided by QAM:
 
-_IN NEXT VERSION: * **Auto Access to Pose and Facial Expressions menus on Any Player**_
+_IN NEXT VERSION: * **Auto Access to Pose and Facial Expressions menus on Any Player** - Besides, the Pose menu is improved by messages if you use it when being in a chat room._
 
 * **Auto-Disable NPC Punishments** - After login, the NPC punishments are automatically disabled in the first existing room you enter, and the QAM greeting message will confirm that. It's not the case if you create a room or when a room is auto-remaked by BC. See also the /npcpunish command in [BC character commands](https://github.com/tetris245/tetris245/wiki/BC-character-commands)
 
