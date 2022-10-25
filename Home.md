@@ -2,7 +2,7 @@ Welcome to the Quick-AccessMenu 2.1 wiki!
 
 ## Tip for BCX and FBC users
 
-  For an optimal using of the features included in the 3 addons, it is generaly recommended to enable BCX and FBC before loging.
+  For an optimal using of the features included in the 3 add-ons, it is generaly recommended to enable BCX and FBC before loging.
 
 ## Commands and features
 
