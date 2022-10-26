@@ -48,8 +48,6 @@ Several commands are related to animations in the game or game background:
 
    Note: Many poses are based and/or inspired by the FBC addon https://sidiousious.gitlab.io/bce/ - the name pose2 has been choosen to avoid conflict with this addon. 
 
-_IN NEXT VERSION, the list of available poses will be limited (as many poses are available in the improved pose menu)._
-
 * **/see** (visionmode) (blurlevel) to force a specified vision mode and optionally a blur effect level, no matter you have items that make you blind or not, or your settings for the blur effect.
 
   Visionmode is a number between 0 and 3:
