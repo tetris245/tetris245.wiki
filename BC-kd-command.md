@@ -18,6 +18,8 @@ This command will launch the Kinky Dungeon game from a chat room. You need to us
 
    * **/kd weapons** to get all weapons
 
+   _IN NEXT VERSION: * **/kd remove** to remove one layer of restraints_
+
 4 - Check the cheat effect on the game before repeating step 3 for another cheat
 
 
