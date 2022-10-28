@@ -2,9 +2,9 @@ This command will launch the Kinky Dungeon game from a chat room. You need to us
 
 1 - Optionally, use   
 
-    * _IN NEXT VERSION **/kd debug** to enable the Debug Mode_
+  * _IN NEXT VERSION **/kd debug** to enable the Debug Mode_
 
-    * **/kd devious** to toggle the Devious Challenge
+  * **/kd devious** to toggle the Devious Challenge
 
 2 - Use **/kd** without any option to launch the game without cheat
 
