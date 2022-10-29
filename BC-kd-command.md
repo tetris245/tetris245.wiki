@@ -16,14 +16,13 @@ This command will launch the Kinky Dungeon game from a chat room. You need to us
 
   * **/kd outfits** to get all outfits
 
+  * **/kd remove** to remove one layer of restraints
+
   * **/kd restraints** to get all restraints
 
   * **/kd spells** to get special spells for extra slots and improved stats
 
    * **/kd weapons** to get all weapons
-
-
-   * **/kd remove** to remove one layer of restraints
 
 4 - Check the cheat effect on the game before repeating step 3 for another cheat
 
