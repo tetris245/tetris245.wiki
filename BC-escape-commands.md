@@ -28,12 +28,6 @@ Several commands give a limited or extended help when you are helpless in the Bo
 
 ## Extended help
 
-* **/release** (target) to remove all bindings on a specified player.
-
-  This command can't remove items protected by lover or owner locks, except if you use it on yourself or are the lover/owner.
-
-_IN NEXT VERSION: will be renamed **/untie**_
-
 * **/solidity** (value) to change the solidity of your most current bindings. The value must be between 1 and 99. 
 
   Use low values to make your escape more easy, because high values will make it impossible!
@@ -43,6 +37,10 @@ _IN NEXT VERSION: will be renamed **/untie**_
   To bypass this limitation, use the value 1, it will make disappear some special devices in which you are prisoner. Supported devices:
   - futuristic crate
   - wooden rack
+
+* **/tie** (target) to remove all bindings on a specified player.
+
+  This command can't remove items protected by lover or owner locks, except if you use it on yourself or are the lover/owner.
 
 * **/totalrelease** (target) to remove all bindings, collar, harness, chastity, toys on a specified player.
 
