@@ -2,7 +2,7 @@ This command will launch the Kinky Dungeon game from a chat room. You need to us
 
 1 - Optionally, use   
 
-  * _IN NEXT VERSION **/kd debug** to enable the Debug Mode_
+  * **/kd debug** to enable the Debug Mode
 
   * **/kd devious** to toggle the Devious Challenge
 
@@ -22,7 +22,8 @@ This command will launch the Kinky Dungeon game from a chat room. You need to us
 
    * **/kd weapons** to get all weapons
 
-   _IN NEXT VERSION: * **/kd remove** to remove one layer of restraints_
+
+   * **/kd remove** to remove one layer of restraints
 
 4 - Check the cheat effect on the game before repeating step 3 for another cheat
 
