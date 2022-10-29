@@ -6,8 +6,6 @@ Several automatic features are provided by QAM:
 
 Associated with the /unrestrict command - see [BC misc commands](https://github.com/tetris245/tetris245/wiki/BC-misc-commands), it allows to combine items that are normally incompatible, such as toys under the futuristic training belt for example. 
 
-_IN NEXT VERSION: * **Auto Access to Pose Menu on Any Player** , if you have access to her items - Besides, the Pose menu is improved by messages if you use it when being in a chat room._
-
 * **Auto Extra Buttons In Wardrobe** - Export and Import for outfit + restraints - Note: the Export button can be used only when you come from a chat room - more info in  [BC bondage commands](https://github.com/tetris245/tetris245/wiki/BC-bondage-commands)
 
 _IN NEXT VERSION: * **Auto Extended Availability of Pose Menu** , everywhere in BC, and also when clicking on another player, if you have access to her items. Besides, this menu has priority over the Facial Expression menu and generates messages when used in a chat room._
