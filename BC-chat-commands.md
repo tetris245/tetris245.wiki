@@ -2,8 +2,6 @@ Several commands give extra features in the chat room:
 
 * **/action** (stuffhere) or **/a** (stuffhere) to insert an action
 
-  The action can be replaced by a link when you want to send a link to a picture or YouTube video without automatic embedding in the chat room.
-
 * **/autokick** to enable/disable an automatic kicking of too recent new players corresponding to 0 day old accounts
 
   You need to be administrator of the chat room to use this command.
