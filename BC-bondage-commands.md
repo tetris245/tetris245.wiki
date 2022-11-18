@@ -2,7 +2,7 @@ Several commands are related to bondage:
 
 ## Simple commands
 
-* **/pet** (target) to become a fully restrained pet girl. 
+* **/pet** (target) to become a fully restrained pet. 
 
   The type of pet and bondage is random, but with more options and any player as target, by comparison with the BC minigame.
 
