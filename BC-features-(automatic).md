@@ -16,10 +16,6 @@ Associated with the /unrestrict command - see [BC misc commands](https://github.
 
 * **Auto More Items Are Craftable** - Contrary to BC, you can also craft the items in ItemMisc. However, only a few extra items such as serving tray can be fully used. For locks and keys, you need to pretend you have a crafted version and rp! Also, don't forget that some items require the QAM unrestrict mode to be used.
 
-* **Auto Patreon Cheats** - This feature enables all the official cheats, except the college uniform cheat, no matter you use a full release or a beta version.
-
-You can change the settings by using the /patreoncheats command - see [BC zones commands](https://github.com/tetris245/tetris245/wiki/BC-zones-commands)
-
 * **Auto-Relog** - This feature is activated when you are disconnected from the server. The relog is automatic and bypasses the Relog screen, so no need to enter your data again! It is also used by the /relog command - see [BC misc commands](https://github.com/tetris245/tetris245/wiki/BC-misc-commands).
 
 Important: You need to select the "Return to chatrooms on relog" case in the Immersion settings. It can also be useful to select the "Auto-remake rooms" case.
