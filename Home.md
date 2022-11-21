@@ -12,9 +12,18 @@ Type first **/help** to get the complete list of available help categories, then
 
 Use **/help new** to get info about changes in current QAM version.
 
-Note: Several commands require to specify a target. It can be 
+## Commands with target
+
+Several commands require to specify a target. It can be 
 - **the real name**, not a nickname. These commands can fail if the targetname includes spaces. 
 - **the Member Number** (since version 1.4.2) - this way is safe, no risk of a failed command.
+
+With most concerned commands, it's possible not to specify the target. In this case, the command is executed on the player.
+(this feature was hidden and undocumented because buggy, it will work correctly IN NEXT VERSION)
+
+However, specifying the target is mandatory in a few commands: /lock, /unlock, /wardrobe and /whisper.
+
+## Wiki and help command
 
 This wiki will guide you in the exploration and using of these commands and features. It is structured in the same way as the help command since version 1.3:
 
