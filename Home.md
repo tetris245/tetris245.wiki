@@ -21,7 +21,7 @@ Several commands require to specify a target. It can be
 With most concerned commands, it's possible not to specify the target. In this case, the command is executed on the player.
 (this feature was hidden and undocumented because buggy, it will work correctly IN NEXT VERSION)
 
-However, specifying the target is mandatory in a few commands: /lock, /unlock, /wardrobe and /whisper.
+However, specifying the target is mandatory in a few commands: /lock, /unlock and /whisper.
 
 ## Wiki and help command
 
