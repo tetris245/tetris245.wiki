@@ -23,6 +23,8 @@ With most concerned commands, it's possible not to specify the target. In this c
 
 However, specifying the target is mandatory in a few commands: /lock, /unlock and /whisper.
 
+Note: Be sure to interact with the target before using the command. It can be a kiss, a pet, cuddles, etc... or just a simple click! It is required since conditions related to global items permission have been added.
+
 ## Wiki and help command
 
 This wiki will guide you in the exploration and using of these commands and features. It is structured in the same way as the help command since version 1.3:
