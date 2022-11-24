@@ -52,11 +52,11 @@ Notes:
 - BCX and FBC options inside the wardrobe are without any effect on QAM export/import.
 - QAM export/import does not handle the keys, you can use the /lock command (see below)
 
-_IN NEXT VERSION ## Itemcolor command_
+## Itemcolor command
 
-_* **/itemcolor** (colorcode) (target)_
+* **/itemcolor** (colorcode) (target)
 
-_This command allows to change the color of all current bindings. The color code must be in the format #000000._
+This command allows to change the color of all current bindings. The color code must be in the format #000000.
 
 ## Lock command
 
