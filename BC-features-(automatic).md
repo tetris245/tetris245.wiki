@@ -1,10 +1,14 @@
 Several automatic features are provided by QAM:
 
+_IN NEXT VERSION: * **Auto Easy Access To Chat Rooms** by extra buttons in Main Hall, Chat Room Search and Friendlist, allowing to switch between lobbies    + back to main hall when leaving search screen corresponding to a lobby_
+
 * **Auto-Disable NPC Punishments** - After login, the NPC punishments are automatically disabled in the first existing room you enter, and the QAM greeting message will confirm that. It's not the case if you create a room or when a room is auto-remaked by BC. See also the /npcpunish command in [BC character commands](https://github.com/tetris245/tetris245/wiki/BC-character-commands)
 
 * **Auto-Disable Validation** - This feature neutralizes validation only for yourself, it means that other players will not see your real full appearance, except if they use QAM too.
 
 Associated with the /unrestrict command - see [BC misc commands](https://github.com/tetris245/tetris245/wiki/BC-misc-commands), it allows to combine items that are normally incompatible, such as toys under the futuristic training belt for example. 
+
+_IN NEXT VERSION: This feature will be removed as next BC beta will come with an improved validation system, allowing to disable it_
 
 * **Auto Extra Buttons In Wardrobe** - Export and Import for outfit + restraints - Note: the Export button can be used only when you come from a chat room - more info in  [BC bondage commands](https://github.com/tetris245/tetris245/wiki/BC-bondage-commands)
 
