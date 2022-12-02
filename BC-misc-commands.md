@@ -34,7 +34,7 @@ To quit the unrestrict mode, you need to make a page refresh or a complete log o
 
   It removes the conditions to use items, so you can for example add or remove a toy without removing panties and/or chastity belt.
 
-  Associated with the AutoDisableValidation feature, it allows to combine items that are normally incompatible, such as toys under the futuristic training belt for example, but you can do that only on yourself: it implies that other players will not see your real full appearance, except if they use QAM too.
+  When new BC validation is disabled (in next BC beta), it allows to combine items that are normally incompatible, such as toys under the futuristic training belt for example.
 
   Other effects of the /unrestrict soft command:
      - all hidden items are added in your inventory
