@@ -1,7 +1,6 @@
 Several automatic features are provided by QAM:
 
-* **Auto Easy Access To Chat Rooms** by extra buttons in Main Hall, Chat Room Search and Friendlist, allowing to switch between lobbies    
-  + back to main hall when leaving search screen corresponding to a lobby
+* **Auto Easy Access To Chat Rooms** by extra buttons in Main Hall, Chat Room Search and Friendlist, allowing to switch between lobbies + back to main hall when leaving search screen corresponding to a lobby
 
 * **Auto-Disable NPC Punishments** - After login, the NPC punishments are automatically disabled in the first existing room you enter, and the QAM greeting message will confirm that. It's not the case if you create a room or when a room is auto-remaked by BC. See also the /npcpunish command in [BC character commands](https://github.com/tetris245/tetris245/wiki/BC-character-commands)
 
