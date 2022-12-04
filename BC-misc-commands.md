@@ -14,13 +14,7 @@ Two commands are related to log in/out:
 
 * **/login**  (accountname) (password) to log in another account corresponding to another character
 
-+ **/relog** to relog in the current room by using the built-in AutoRelog/AntiDisconnect QAM feature
-
-  Important: You need to select the "Return to chatrooms on relog" case in the Immersion settings. It can also be useful to select the "Auto-remake rooms" case.
-
-  This relog procedure is not equivalent to a page refresh or a complete log out/in (as when you leave the club and log in again). It keeps the BCX and FBC addons enabled if they were active before using it. Your QAM, BCX or FBC nickname is also preserved.
-
-  It is also different from the FBC relog function as it bypasses the Relog screen. For this reason, the FBC relog function will fail when you use QAM. Just don't enable it in the FBC settings!
++ **/relog** to relog in the current room 
 
 ## Unrestrict command
 
