@@ -10,14 +10,4 @@ Several automatic features are provided by QAM:
 
 * **Auto-Join** - This feature is activated when you click on a chat room, even when the room is full. You will enter the room as soon as it possible, without need to wait that a slot is free in the room.
 
-* **Auto More Characters For Nickname** - Contrary to BC, you are not limited to standard characters from the English alphabet and spaces when choosing a nickname. QAM allows you to use also numbers and standard characters from non-English alphabets. See also the /name and /savename commands in [BC character commands](https://github.com/tetris245/tetris245/wiki/BC-character-commands)
-
 * **Auto More Items Are Craftable** - Contrary to BC, you can also craft the items in ItemMisc. However, only a few extra items such as serving tray can be fully used. For locks and keys, you need to pretend you have a crafted version and rp! Also, don't forget that some items require the QAM unrestrict mode to be used.
-
-* **Auto-Relog** - This feature is activated when you are disconnected from the server. The relog is automatic and bypasses the Relog screen, so no need to enter your data again! It is also used by the /relog command - see [BC misc commands](https://github.com/tetris245/tetris245/wiki/BC-misc-commands).
-
-Important: You need to select the "Return to chatrooms on relog" case in the Immersion settings. It can also be useful to select the "Auto-remake rooms" case.
-
-This feature is not equivalent to a page refresh or a complete log out/in (as when you leave the club and log in again). It keeps the BCX and FBC addons enabled if they were active before using it. Your QAM, BCX or FBC nickname is also preserved.
-
-It is also different from the FBC autorelog feature as it bypasses the Relog screen. For this reason, the FBC relog function will fail when you use QAM. Just don't enable it in the FBC settings!
