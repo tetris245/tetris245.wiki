@@ -24,13 +24,6 @@ Note that the different garbling commands have as effect that your messages are 
 
 ## Permanent commands
 
-* **/gagcode** to enable/disable decoding of gagged people talking 
-
-  Since version 1.5.0, this command is improved by using lillyBC gagspeak function (https://github.com/lillyBC/bcTampermonkeys):
-  - works also against deafness
-  - in decoder mode, displays both versions of the message (only when the original message sent to the server was ungarbled)
-  - can't display both versions of whispers as they are not decoded
-
 * **/hear** (hearmode) to force a specified hearing mode, no matter you have items that make you deaf or not.
 
   Hearmode is a number between 0 and 4:
