@@ -58,6 +58,8 @@ Notes:
 
 This command allows to change the color of all current bindings. The color code must be in the format #000000.
 
+Note: After the use of this command, the items will also be in default settings.
+
 ## Lock command
 
 This command allows to add locks on all lockable items for yourself or another player. The lock type is specified by a number between 1 and 16. Specifying the target is mandatory.
