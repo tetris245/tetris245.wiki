@@ -58,7 +58,7 @@ Notes:
 
 This command allows to change the color of all current bindings. The color code must be in the format #000000.
 
-Note: After the use of this command, the items will also be in default settings.
+Note: After use of this command, the items will also be in default settings.
 
 ## Lock command
 
