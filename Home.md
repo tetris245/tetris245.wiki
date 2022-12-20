@@ -12,6 +12,8 @@ Type first **/help** to get the complete list of available help categories, then
 
 Use **/help new** to get info about changes in current QAM version.
 
+Use **/help message** to see a special message.
+
 ## Commands with target
 
 Several commands require to specify a target. It can be 
