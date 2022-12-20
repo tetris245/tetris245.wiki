@@ -27,24 +27,6 @@ Two commands are related to your inventory:
 
    A warning is included, you need to confirm with /resetinventory yes
 
-## Name commands 
-
-* **/name** (newnamehere) to temporarily change the nickname of your character in most chat messages corresponding to your actions. 
-
-  If you don't specify a newname, your real name will be used.
-
-  This temporary nickname will only partially be visible by the other players in the chat room, you must see it as an extra rp tool.
-
-  Normal characters (also from non-English alphabets), numbers and spaces are accepted by this command.
-
-  The new nickname will be preserved after a manual or automatic relog, but not after a page refresh or a complete log out/in (as when you leave the club and log in again), which will reinstall the normal nickname.
-
-  Note: To preserve a temporary nickname, don't use the title menu if you want to change your title, but use the /title command (see below).
-
-* **/savename** to give a definitive status to a temporary nickname
-
-  After using of this command, your new nickname will not be lost after a page refresh or a complete log out/in.
-
 ## Roles commands
 
 Four commands are related to the roles you want to play or quit in the Bondage Club, the changes can be checked in your profile:
