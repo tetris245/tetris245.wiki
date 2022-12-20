@@ -8,6 +8,8 @@ Two help commands are available:
 
   Use **/help new** to get info about changes in current QAM version.
 
+  Use **/help message** to see a special message.
+
 ## Log commands
 
 Two commands are related to log in/out:
