@@ -1,6 +1,6 @@
 Several commands give extra features in the chat room:
 
-* **/action** (stuffhere) or **/a** (stuffhere) to insert an action
+* **/a** (stuffhere) to insert an action
 
 * **/autokick** to enable/disable an automatic kicking of too recent new players corresponding to 0 day old accounts
 
@@ -18,7 +18,9 @@ Several commands give extra features in the chat room:
 
   Sizes: 0 Small - 1 Medium - 2 Large
   
-* **/frlist** to have access to friendlist inside a chat room, with clickable links during 15 seconds.
+* **/frlist** (lobby) to have access to friendlist inside a chat room, with clickable links during 15 seconds.
+
+  You need to specify the lobby for which you want to have clickable links - the options are the same as for the search command: asylum, fclub, mclub, xclub
 
   Note: it's also a way to leave the current room, even if it is locked or your bondage prevents this action!
 
@@ -26,9 +28,9 @@ Several commands give extra features in the chat room:
 
 * /**poof** (action) to leave the club very fast by disconnecting directly from the chat room. Action is optional (default = poofs away).
 
-* **/search** (areaname) to open room search when you are in a chat room. 
+* **/search** (lobby) to open room search when you are in a chat room. 
 
-  You must specify the area (asylum, fclub, mclub, xclub).
+  You must specify the lobby (asylum, fclub, mclub, xclub).
 
   You have 15 seconds to enter a new room, otherwise the search screen will disappear and you will go back to the current chat room.
 
