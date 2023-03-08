@@ -56,7 +56,7 @@ Several commands are related to animations in the game or game background:
   Blurlevel is a number between 0 and 4:
   - 0 no blur effect - 1 light blur effect - 2 normal blur effect - 3 heavy blur effect - 4 total blur effect
 
-* **/speak** or **/mouth** or **/speech** to enable mouth animation when talking in chat
+* **/speak** to enable mouth animation when talking in chat
 
 * **/trsee** (visor) (deafening module) (chin strap) to change the settings of a worn Techno Helmet, even when you are bound
 
