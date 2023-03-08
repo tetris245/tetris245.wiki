@@ -4,7 +4,7 @@ Note that the different garbling commands have as effect that your messages are 
 
 ## Temporary commands
 
-* **/babytalk** (stuffhere) or **/b** (stuffhere) to speak or whisper once as a baby 
+* **/b** (stuffhere) to speak or whisper once as a baby 
 
 * **/gagtalk** (talkmode) (stuffhere) to speak or whisper once in gag talk 
 
