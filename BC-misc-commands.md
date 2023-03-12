@@ -22,7 +22,7 @@ Two commands are related to log in/out:
 
 The unrestrict command is the most powerful QAM command. Its main goal is to make possible what is normally impossible. So many limitations are removed that it gives you a goddess power. It exists also in a limited version (recommended to submissives) and an experimental version that tries to recreate the removed limitations.
 
-Note that this mode has an effect on the possible sexual actions, because it removes barriers.
+Note that this mode has an effect on the possible sexual actions, because it bypasses barriers.
 
 To quit the unrestrict mode, you need to make a page refresh or a complete log out/in (as when you leave the club and log in again). If you use the relog  command, you will stay in this special mode.
 
