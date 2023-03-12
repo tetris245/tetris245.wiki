@@ -6,7 +6,7 @@ Note that the different garbling commands have as effect that your messages are 
 
 * **/btalk** (stuffhere) to speak or whisper once as a baby 
 
-* **/gagtalk** (talkmode) (stuffhere) to speak or whisper once in gag talk 
+* **/gtalk** (talkmode) (stuffhere) to speak or whisper once in gag talk 
 
    Talkmode is a number between 1 and 9:
    - 1 very light gag talk - 2 light gag talk - 3 easy gag talk - 4 normal gag talk 
